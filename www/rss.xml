@@ -6,7 +6,30 @@
     <description>Unconcurrent's blog for in-depth technical articles, interesting libraries and general programming.</description>
     <language>en</language>
     <generator>UnconcurrentBlog</generator>
-    <lastBuildDate>Fri, 24 Jul 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Sep 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>SoloDB vs LiteDB vs MongoDB</title>
+      <link>https://unconcurrent.com/articles/SoloDBvsLiteDBAndMongoDB.html</link>
+      <description>Three document databases from C#: ordinary and optimized queries, 200,000 events, native updates, file storage, and checked results.</description>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://unconcurrent.com/articles/SoloDBvsLiteDBAndMongoDB.html</guid>
+      <category>SoloDB</category>
+      <category>LiteDB</category>
+      <category>MongoDB</category>
+      <category>Benchmark</category>
+      <category>Performance</category>
+    </item>
+    <item>
+      <title>Beating C++ with F# at Its Own Game</title>
+      <link>https://unconcurrent.com/articles/BeatingCppWithFsharp.html</link>
+      <description>How a memory-mapped F# implementation of the One Billion Row Challenge reached 1.650 seconds, beat an independent C++ version, and then met its Clang rematch.</description>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://unconcurrent.com/articles/BeatingCppWithFsharp.html</guid>
+      <category>F#</category>
+      <category>Performance</category>
+      <category>C++</category>
+      <category>JIT</category>
+    </item>
     <item>
       <title>Agentic Echo Chamber</title>
       <link>https://unconcurrent.com/articles/CommonUndergroundII.html</link>

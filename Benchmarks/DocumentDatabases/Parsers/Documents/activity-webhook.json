@@ -1,0 +1,64 @@
+{
+  "id": "evt-98143",
+  "occurredAt": "2026-09-17T15:42:01.250Z",
+  "type": "shipment.delivered",
+  "schemaVersion": 2,
+  "tenantId": "workspace-12",
+  "actor": {
+    "type": "service",
+    "id": "shipping-integration"
+  },
+  "subject": {
+    "type": "order",
+    "id": 10483
+  },
+  "request": {
+    "id": "req-5413",
+    "method": "POST",
+    "path": "/hooks/shipping",
+    "remoteAddress": "198.51.100.12",
+    "headers": {
+      "content-type": "application/json",
+      "x-delivery-id": "delivery-10483"
+    }
+  },
+  "changes": [
+    {
+      "path": "status",
+      "before": "shipped",
+      "after": "delivered"
+    },
+    {
+      "path": "shipment.deliveredAt",
+      "before": null,
+      "after": "2026-09-17T15:40:00Z"
+    }
+  ],
+  "delivery": {
+    "attempt": 2,
+    "previousAttempts": [
+      {
+        "at": "2026-09-17T15:41:01Z",
+        "statusCode": 503,
+        "durationMs": 1002
+      }
+    ],
+    "statusCode": 200,
+    "durationMs": 38,
+    "retryAt": null
+  },
+  "metadata": {
+    "carrier": "Example Parcel",
+    "trackingNumber": "TRACK-10483",
+    "destination": {
+      "city": "Chișinău",
+      "country": "MD"
+    }
+  },
+  "message": "Delivery confirmed; customer notification queued.",
+  "tags": [
+    "shipping",
+    "webhook"
+  ],
+  "error": null
+}

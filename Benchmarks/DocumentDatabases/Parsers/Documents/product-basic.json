@@ -1,0 +1,17 @@
+{
+  "id": 42,
+  "sku": "KEY-104-BLK",
+  "name": "Compact keyboard",
+  "description": "A quiet keyboard with a detachable USB cable.",
+  "price": 59.9,
+  "currency": "EUR",
+  "stock": 24,
+  "active": true,
+  "category": "Accessories",
+  "tags": [
+    "keyboard",
+    "usb"
+  ],
+  "image": "https://example.com/images/keyboard.jpg",
+  "salePrice": null
+}

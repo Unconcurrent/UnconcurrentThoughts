@@ -1,0 +1,13 @@
+{
+  "id": "evt-98142",
+  "occurredAt": "2026-09-17T11:26:00.125Z",
+  "type": "user.login",
+  "actorId": 732,
+  "tenantId": "workspace-12",
+  "success": true,
+  "ipAddress": "192.0.2.10",
+  "userAgent": "ExampleApp/2.4",
+  "requestId": "req-5412",
+  "durationMs": 24,
+  "error": null
+}

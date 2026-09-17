@@ -4,9 +4,11 @@
 #load "Authors.fsx"
 #load "ArticleTools.fsx"
 #load "ArticlePreprocessor.fsx"
+#load "Articles/ArticleBeatingCppWithFsharp.fsx"
 #load "Articles/ArticleCommonUndergroundII.fsx"
 #load "Articles/ArticleCommonUnderground.fsx"
 #load "Articles/ArticleTypeProvider.fsx"
+#load "Articles/ArticleSoloDBvsLiteDBAndMongoDB.fsx"
 #load "Articles/ArticleSoloDB120.fsx"
 #load "Articles/ArticleSoloDB110.fsx"
 #load "Articles/ArticleSoloDBvsLiteDB.fsx"
@@ -15,6 +17,8 @@
 #endif
 
 let internal allArticles = [
+    ArticleSoloDBvsLiteDBAndMongoDB.get()
+    ArticleBeatingCppWithFsharp.get()
     ArticleCommonUndergroundII.get()
     ArticleCommonUnderground.get()
     ArticleSoloDB120.get()
@@ -27,4 +31,5 @@ let internal allArticles = [
 
 let internal staticFiles = [
     yield! ArticleCommonUnderground.staticFiles
+    yield! ArticleSoloDBvsLiteDBAndMongoDB.staticFiles
 ]

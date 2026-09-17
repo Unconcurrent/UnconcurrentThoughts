@@ -1,0 +1,95 @@
+{
+  "id": 501,
+  "slug": "everyday-backpack",
+  "name": "Everyday backpack",
+  "description": "A lightweight backpack for commuting and short trips. The padded compartment fits a 14-inch laptop; the front pocket keeps small essentials close at hand.\nWipe clean with a damp cloth.",
+  "translations": {
+    "fr": {
+      "name": "Sac à dos quotidien",
+      "description": "Un sac léger pour les trajets quotidiens."
+    },
+    "ja": {
+      "name": "デイリーバックパック",
+      "description": "通勤や短い旅行に便利な軽量バッグ。"
+    }
+  },
+  "brand": "Example Outdoors",
+  "categories": [
+    "Bags",
+    "Travel"
+  ],
+  "active": true,
+  "publishedAt": "2026-06-01T00:00:00Z",
+  "attributes": {
+    "capacityLitres": 18,
+    "weightKg": 0.65,
+    "material": "recycled polyester",
+    "waterResistant": true,
+    "dimensionsCm": {
+      "height": 42,
+      "width": 28,
+      "depth": 14
+    }
+  },
+  "variants": [
+    {
+      "sku": "BAG-18-BLK",
+      "color": "black",
+      "price": 69.5,
+      "currency": "EUR",
+      "stock": {
+        "warehouse": 18,
+        "shop": 3
+      },
+      "available": true
+    },
+    {
+      "sku": "BAG-18-BLU",
+      "color": "blue",
+      "price": 69.5,
+      "currency": "EUR",
+      "stock": {
+        "warehouse": 7,
+        "shop": 2
+      },
+      "available": true
+    },
+    {
+      "sku": "BAG-18-GRN",
+      "color": "green",
+      "price": 74.5,
+      "currency": "EUR",
+      "stock": {
+        "warehouse": 0,
+        "shop": 0
+      },
+      "available": false
+    }
+  ],
+  "images": [
+    {
+      "url": "https://example.com/images/bag-front.jpg",
+      "alt": "Backpack, front view",
+      "position": 0
+    },
+    {
+      "url": "https://example.com/images/bag-inside.jpg",
+      "alt": "Open laptop compartment",
+      "position": 1
+    }
+  ],
+  "rating": {
+    "average": 4.5,
+    "count": 84
+  },
+  "relatedProductIds": [
+    502,
+    510,
+    612
+  ],
+  "seo": {
+    "title": "Everyday backpack — Example Outdoors",
+    "description": "An 18-litre daypack with a padded laptop compartment."
+  },
+  "discontinuedAt": null
+}

@@ -1,0 +1,2960 @@
+{
+  "blocks": [
+    {
+      "engine": "solo",
+      "rows": 200000,
+      "iterations": 3,
+      "sameApiOperations": [],
+      "indexMs": 727.037,
+      "runtime": "9.0.19",
+      "logicalCpus": 4,
+      "bodyChars": {
+        "min": 620,
+        "max": 925
+      },
+      "inserts": [
+        {
+          "ms": 2293.813,
+          "managedBytes": 2090234952
+        },
+        {
+          "ms": 2233.338,
+          "managedBytes": 2090234952
+        },
+        {
+          "ms": 2234.6002,
+          "managedBytes": 2090234952
+        }
+      ],
+      "compile": {
+        "ms": 136.7081
+      },
+      "measurements": [
+        {
+          "name": "Count0.ordinary",
+          "medianMs": 0.3687,
+          "samples": [
+            {
+              "ms": 0.3687,
+              "managedBytes": 19544
+            },
+            {
+              "ms": 0.3436,
+              "managedBytes": 19544
+            },
+            {
+              "ms": 0.4206,
+              "managedBytes": 19544
+            }
+          ]
+        },
+        {
+          "name": "Count0.optimized",
+          "medianMs": 0.1957,
+          "samples": [
+            {
+              "ms": 0.2143,
+              "managedBytes": 3464
+            },
+            {
+              "ms": 0.1848,
+              "managedBytes": 3440
+            },
+            {
+              "ms": 0.1957,
+              "managedBytes": 3464
+            }
+          ]
+        },
+        {
+          "name": "Count1.ordinary",
+          "medianMs": 3.1623,
+          "samples": [
+            {
+              "ms": 3.1623,
+              "managedBytes": 69720
+            },
+            {
+              "ms": 3.0953,
+              "managedBytes": 69720
+            },
+            {
+              "ms": 3.1839,
+              "managedBytes": 69720
+            }
+          ]
+        },
+        {
+          "name": "Count1.optimized",
+          "medianMs": 2.9891,
+          "samples": [
+            {
+              "ms": 3.1638,
+              "managedBytes": 4224
+            },
+            {
+              "ms": 2.9891,
+              "managedBytes": 4184
+            },
+            {
+              "ms": 2.742,
+              "managedBytes": 4184
+            }
+          ]
+        },
+        {
+          "name": "Count2.ordinary",
+          "medianMs": 38.7095,
+          "samples": [
+            {
+              "ms": 38.8308,
+              "managedBytes": 130984
+            },
+            {
+              "ms": 38.7095,
+              "managedBytes": 130984
+            },
+            {
+              "ms": 38.6999,
+              "managedBytes": 130984
+            }
+          ]
+        },
+        {
+          "name": "Count2.optimized",
+          "medianMs": 38.1018,
+          "samples": [
+            {
+              "ms": 38.1018,
+              "managedBytes": 4864
+            },
+            {
+              "ms": 37.9045,
+              "managedBytes": 4808
+            },
+            {
+              "ms": 38.5294,
+              "managedBytes": 4808
+            }
+          ]
+        },
+        {
+          "name": "Count3.ordinary",
+          "medianMs": 101.7234,
+          "samples": [
+            {
+              "ms": 101.1355,
+              "managedBytes": 28976
+            },
+            {
+              "ms": 101.7234,
+              "managedBytes": 28976
+            },
+            {
+              "ms": 102.0071,
+              "managedBytes": 28976
+            }
+          ]
+        },
+        {
+          "name": "Count3.optimized",
+          "medianMs": 101.7514,
+          "samples": [
+            {
+              "ms": 100.3923,
+              "managedBytes": 3824
+            },
+            {
+              "ms": 102.305,
+              "managedBytes": 3792
+            },
+            {
+              "ms": 101.7514,
+              "managedBytes": 3792
+            }
+          ]
+        },
+        {
+          "name": "Page0.ordinary",
+          "medianMs": 5.9492,
+          "samples": [
+            {
+              "ms": 6.1446,
+              "managedBytes": 1319384
+            },
+            {
+              "ms": 5.9348,
+              "managedBytes": 1319232
+            },
+            {
+              "ms": 5.9492,
+              "managedBytes": 1319232
+            }
+          ]
+        },
+        {
+          "name": "Page0.optimized",
+          "medianMs": 5.5499,
+          "samples": [
+            {
+              "ms": 5.5499,
+              "managedBytes": 1133864
+            },
+            {
+              "ms": 6.1921,
+              "managedBytes": 1133808
+            },
+            {
+              "ms": 5.3672,
+              "managedBytes": 1133808
+            }
+          ]
+        },
+        {
+          "name": "Page5000.ordinary",
+          "medianMs": 14.6347,
+          "samples": [
+            {
+              "ms": 14.6347,
+              "managedBytes": 1320776
+            },
+            {
+              "ms": 14.6274,
+              "managedBytes": 1320776
+            },
+            {
+              "ms": 14.822,
+              "managedBytes": 1320776
+            }
+          ]
+        },
+        {
+          "name": "Page5000.optimized",
+          "medianMs": 14.072,
+          "samples": [
+            {
+              "ms": 14.0304,
+              "managedBytes": 1136408
+            },
+            {
+              "ms": 14.072,
+              "managedBytes": 1136408
+            },
+            {
+              "ms": 14.1109,
+              "managedBytes": 1136408
+            }
+          ]
+        },
+        {
+          "name": "Sequential10Pages.ordinary",
+          "medianMs": 79.7383,
+          "samples": [
+            {
+              "ms": 82.6707,
+              "managedBytes": 13185600
+            },
+            {
+              "ms": 79.7383,
+              "managedBytes": 13175536
+            },
+            {
+              "ms": 51.5717,
+              "managedBytes": 13172880
+            }
+          ]
+        },
+        {
+          "name": "Sequential10Pages.optimized",
+          "medianMs": 77.4252,
+          "samples": [
+            {
+              "ms": 77.8307,
+              "managedBytes": 11348480
+            },
+            {
+              "ms": 77.4252,
+              "managedBytes": 11348480
+            },
+            {
+              "ms": 46.9266,
+              "managedBytes": 11348480
+            }
+          ]
+        },
+        {
+          "name": "Random10Pages.ordinary",
+          "medianMs": 205.5053,
+          "samples": [
+            {
+              "ms": 200.6941,
+              "managedBytes": 13204368
+            },
+            {
+              "ms": 206.3725,
+              "managedBytes": 13203776
+            },
+            {
+              "ms": 205.5053,
+              "managedBytes": 13201408
+            }
+          ]
+        },
+        {
+          "name": "Random10Pages.optimized",
+          "medianMs": 199.9196,
+          "samples": [
+            {
+              "ms": 198.8695,
+              "managedBytes": 11382048
+            },
+            {
+              "ms": 200.8667,
+              "managedBytes": 11382048
+            },
+            {
+              "ms": 199.9196,
+              "managedBytes": 11382048
+            }
+          ]
+        },
+        {
+          "name": "Point1000.ordinary",
+          "medianMs": 10.3576,
+          "samples": [
+            {
+              "ms": 10.4137,
+              "managedBytes": 12654920
+            },
+            {
+              "ms": 10.3576,
+              "managedBytes": 12654920
+            },
+            {
+              "ms": 10.2471,
+              "managedBytes": 12654920
+            }
+          ]
+        },
+        {
+          "name": "Point1000.optimized",
+          "medianMs": 22.5872,
+          "samples": [
+            {
+              "ms": 22.3702,
+              "managedBytes": 12879112
+            },
+            {
+              "ms": 22.7403,
+              "managedBytes": 12879112
+            },
+            {
+              "ms": 22.5872,
+              "managedBytes": 12879112
+            }
+          ]
+        },
+        {
+          "name": "GroupBy.ordinary",
+          "medianMs": 61.3336,
+          "samples": [
+            {
+              "ms": 61.3336,
+              "managedBytes": 56912
+            },
+            {
+              "ms": 61.4005,
+              "managedBytes": 56832
+            },
+            {
+              "ms": 60.8215,
+              "managedBytes": 56544
+            }
+          ]
+        },
+        {
+          "name": "GroupBy.optimized",
+          "medianMs": 61.528,
+          "samples": [
+            {
+              "ms": 61.528,
+              "managedBytes": 13896
+            },
+            {
+              "ms": 61.5174,
+              "managedBytes": 13856
+            },
+            {
+              "ms": 61.6878,
+              "managedBytes": 13896
+            }
+          ]
+        },
+        {
+          "name": "Concurrent4x50.ordinary",
+          "medianMs": 145.203,
+          "samples": [
+            {
+              "ms": 195.5925,
+              "managedBytes": 12674792
+            },
+            {
+              "ms": 145.203,
+              "managedBytes": 12659664
+            },
+            {
+              "ms": 143.0363,
+              "managedBytes": 12662872
+            }
+          ]
+        },
+        {
+          "name": "Concurrent4x50.optimized",
+          "medianMs": 141.7319,
+          "samples": [
+            {
+              "ms": 143.1669,
+              "managedBytes": 377512
+            },
+            {
+              "ms": 141.7319,
+              "managedBytes": 373264
+            },
+            {
+              "ms": 134.2968,
+              "managedBytes": 374648
+            }
+          ]
+        },
+        {
+          "name": "Write200Files",
+          "medianMs": 81.2109,
+          "samples": [
+            {
+              "ms": 82.6961,
+              "managedBytes": 5219520
+            },
+            {
+              "ms": 79.0647,
+              "managedBytes": 5166640
+            },
+            {
+              "ms": 81.2109,
+              "managedBytes": 5169032
+            }
+          ]
+        },
+        {
+          "name": "Read200x1KB",
+          "medianMs": 6.5264,
+          "samples": [
+            {
+              "ms": 6.5264,
+              "managedBytes": 1574392
+            },
+            {
+              "ms": 6.5722,
+              "managedBytes": 1574392
+            },
+            {
+              "ms": 6.4921,
+              "managedBytes": 1574392
+            }
+          ]
+        },
+        {
+          "name": "RandomRead200x1KB.ordinary",
+          "medianMs": 6.8969,
+          "samples": [
+            {
+              "ms": 7.0485,
+              "managedBytes": 1578400
+            },
+            {
+              "ms": 6.8313,
+              "managedBytes": 1583200
+            },
+            {
+              "ms": 6.8969,
+              "managedBytes": 1578400
+            }
+          ]
+        },
+        {
+          "name": "RandomRead200x1KB.optimized",
+          "medianMs": 6.9648,
+          "samples": [
+            {
+              "ms": 8.3285,
+              "managedBytes": 1568736
+            },
+            {
+              "ms": 6.9648,
+              "managedBytes": 1572000
+            },
+            {
+              "ms": 5.9467,
+              "managedBytes": 1562400
+            }
+          ]
+        },
+        {
+          "name": "FileEditRange",
+          "medianMs": 0.9246,
+          "samples": [
+            {
+              "ms": 0.9004,
+              "managedBytes": 38136
+            },
+            {
+              "ms": 0.9498,
+              "managedBytes": 38136
+            },
+            {
+              "ms": 0.9246,
+              "managedBytes": 38136
+            }
+          ]
+        },
+        {
+          "name": "FileExtendGap",
+          "medianMs": 0.6673,
+          "samples": [
+            {
+              "ms": 0.709,
+              "managedBytes": 38904
+            },
+            {
+              "ms": 0.6673,
+              "managedBytes": 38904
+            },
+            {
+              "ms": 0.5417,
+              "managedBytes": 38904
+            }
+          ]
+        },
+        {
+          "name": "FileGrow",
+          "medianMs": 0.5124,
+          "samples": [
+            {
+              "ms": 0.4584,
+              "managedBytes": 18560
+            },
+            {
+              "ms": 0.5124,
+              "managedBytes": 18560
+            },
+            {
+              "ms": 0.8335,
+              "managedBytes": 18560
+            }
+          ]
+        },
+        {
+          "name": "FileTruncate",
+          "medianMs": 0.7363,
+          "samples": [
+            {
+              "ms": 0.732,
+              "managedBytes": 14848
+            },
+            {
+              "ms": 0.7363,
+              "managedBytes": 14848
+            },
+            {
+              "ms": 0.8413,
+              "managedBytes": 14848
+            }
+          ]
+        },
+        {
+          "name": "ComplexNativeUpdate",
+          "medianMs": 57.1907,
+          "samples": [
+            {
+              "ms": 56.7695,
+              "managedBytes": 814048
+            },
+            {
+              "ms": 59.0909,
+              "managedBytes": 811264
+            },
+            {
+              "ms": 57.1907,
+              "managedBytes": 811264
+            }
+          ]
+        },
+        {
+          "name": "IndexedTagCount.ordinary",
+          "medianMs": 3.0096,
+          "samples": [
+            {
+              "ms": 2.9344,
+              "managedBytes": 61872
+            },
+            {
+              "ms": 4.5158,
+              "managedBytes": 61872
+            },
+            {
+              "ms": 3.0096,
+              "managedBytes": 61872
+            }
+          ]
+        },
+        {
+          "name": "IndexedTagCount.optimized",
+          "medianMs": 2.6199,
+          "samples": [
+            {
+              "ms": 2.6086,
+              "managedBytes": 5456
+            },
+            {
+              "ms": 2.6199,
+              "managedBytes": 5424
+            },
+            {
+              "ms": 2.6314,
+              "managedBytes": 5424
+            }
+          ]
+        }
+      ],
+      "correctness": "all measured counts, full page fields/order, point results, groups, updates and file prefixes verified",
+      "settings": {
+        "SQLite": "3.53.3",
+        "Journal": "wal",
+        "Synchronous": 2,
+        "CacheSize": -65536
+      },
+      "plans": [
+        {
+          "name": "Count0.ordinary",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (SELECT COUNT(*) AS \"Value\" FROM \"Event\") \"o\"",
+          "bindings": [],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count0.optimized",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (SELECT COUNT(*) AS \"Value\" FROM \"Event\") \"o\"",
+          "bindings": [],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count1.ordinary",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (WITH \"Event_count_matches\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Value\", '$.System') < @dp1)) LIMIT 4096) \"count_rows\"), \"Event_count_excluded\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @dp0) UNION ALL SELECT 1 AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @dp1) UNION ALL SELECT 1 AS \"Value\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"excluded_rows\" LIMIT 12500) \"count_rows\") SELECT CASE WHEN ((SELECT \"Value\" AS \"Value\" FROM \"Event_count_matches\") < 4096) THEN (SELECT \"Value\" AS \"Value\" FROM \"Event_count_matches\") WHEN ((SELECT \"Value\" AS \"Value\" FROM \"Event_count_excluded\") < 12500) THEN ((SELECT COUNT(*) AS \"Value\" FROM \"Event\") - (SELECT \"Value\" AS \"Value\" FROM \"Event_count_excluded\")) ELSE (SELECT COUNT(*) AS \"Value\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Value\", '$.System') < @dp1))) END AS \"Value\") \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "dp1",
+              "Value": "ui consolf"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 8",
+            "MATERIALIZE Event_count_matches",
+            "CO-ROUTINE count_rows",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN count_rows",
+            "SCAN Event_count_matches",
+            "SCALAR SUBQUERY 9",
+            "SCAN Event_count_matches",
+            "SCALAR SUBQUERY 10",
+            "MATERIALIZE Event_count_excluded",
+            "CO-ROUTINE count_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN count_rows",
+            "SCAN Event_count_excluded",
+            "SCALAR SUBQUERY 11",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCALAR SUBQUERY 12",
+            "SCAN Event_count_excluded",
+            "SCALAR SUBQUERY 13",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count1.optimized",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (WITH \"Event_count_matches\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Value\", '$.System') < @cq1)) LIMIT 4096) \"count_rows\"), \"Event_count_excluded\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @cq0) UNION ALL SELECT 1 AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @cq1) UNION ALL SELECT 1 AS \"Value\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"excluded_rows\" LIMIT 12500) \"count_rows\") SELECT CASE WHEN ((SELECT \"Value\" AS \"Value\" FROM \"Event_count_matches\") < 4096) THEN (SELECT \"Value\" AS \"Value\" FROM \"Event_count_matches\") WHEN ((SELECT \"Value\" AS \"Value\" FROM \"Event_count_excluded\") < 12500) THEN ((SELECT COUNT(*) AS \"Value\" FROM \"Event\") - (SELECT \"Value\" AS \"Value\" FROM \"Event_count_excluded\")) ELSE (SELECT COUNT(*) AS \"Value\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Value\", '$.System') < @cq1))) END AS \"Value\") \"o\"",
+          "bindings": [
+            {
+              "Key": "cq0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "cq1",
+              "Value": "ui consolf"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 8",
+            "MATERIALIZE Event_count_matches",
+            "CO-ROUTINE count_rows",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN count_rows",
+            "SCAN Event_count_matches",
+            "SCALAR SUBQUERY 9",
+            "SCAN Event_count_matches",
+            "SCALAR SUBQUERY 10",
+            "MATERIALIZE Event_count_excluded",
+            "CO-ROUTINE count_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN count_rows",
+            "SCAN Event_count_excluded",
+            "SCALAR SUBQUERY 11",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCALAR SUBQUERY 12",
+            "SCAN Event_count_excluded",
+            "SCALAR SUBQUERY 13",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count2.ordinary",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (WITH \"Event_count_group_0\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.MachineName') IS NULL) \"count_group_ids\" LIMIT (100000 - 0)) \"count_group_rows\"), \"Event_count_group_1\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') < @dp2) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') >= @dp3) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.AggId') IS NULL) \"count_group_ids\" LIMIT (100000 - (0 + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_0\")))) \"count_group_rows\") SELECT CASE WHEN NOT ((EXISTS (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.MachineName') >= @dp0) AND (jsonb_extract(\"Value\", '$.MachineName') < @dp1))) AND EXISTS (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.AggId') >= @dp2) AND (jsonb_extract(\"Value\", '$.AggId') < @dp3))))) THEN 0 WHEN (((0 + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_0\")) + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_1\")) < 100000) THEN ((SELECT COUNT(*) AS \"Value\" FROM \"Event\") - (SELECT COUNT(*) AS \"Value\" FROM (SELECT DISTINCT \"Id\" AS \"Id\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.MachineName') IS NULL UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') < @dp2) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') >= @dp3) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.AggId') IS NULL) \"count_excluded_ids\") \"count_excluded_unique\")) ELSE (SELECT COUNT(*) AS \"Value\" FROM (SELECT \"Event_indexed_ids\".\"Id\" AS \"Id\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.MachineName') >= @dp0) AND (jsonb_extract(\"Value\", '$.MachineName') < @dp1)) LIMIT -1) \"Event_indexed_ids\" WHERE \"Event_indexed_ids\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.AggId') >= @dp2) AND (jsonb_extract(\"Value\", '$.AggId') < @dp3)))) \"count_indexed_ids\") END AS \"Value\") \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": "NOD"
+            },
+            {
+              "Key": "dp1",
+              "Value": "NOE"
+            },
+            {
+              "Key": "dp2",
+              "Value": "AB"
+            },
+            {
+              "Key": "dp3",
+              "Value": "AC"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 12",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>? AND <expr><?)",
+            "SCALAR SUBQUERY 13",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>? AND <expr><?)",
+            "SCALAR SUBQUERY 14",
+            "MATERIALIZE Event_count_group_0",
+            "CO-ROUTINE count_group_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>=?)",
+            "SCAN count_group_rows",
+            "SCAN Event_count_group_0",
+            "SCALAR SUBQUERY 15",
+            "MATERIALIZE Event_count_group_1",
+            "CO-ROUTINE count_group_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 9",
+            "SCAN Event_count_group_0",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>=?)",
+            "SCAN count_group_rows",
+            "SCAN Event_count_group_1",
+            "SCALAR SUBQUERY 16",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCALAR SUBQUERY 24",
+            "CO-ROUTINE count_excluded_unique",
+            "CO-ROUTINE count_excluded_ids",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>=?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>=?)",
+            "SCAN count_excluded_ids",
+            "USE TEMP B-TREE FOR DISTINCT",
+            "SCAN count_excluded_unique",
+            "SCALAR SUBQUERY 28",
+            "CO-ROUTINE Event_indexed_ids",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>? AND <expr><?)",
+            "SCAN Event_indexed_ids",
+            "LIST SUBQUERY 26",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count2.optimized",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (WITH \"Event_count_group_0\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.MachineName') IS NULL) \"count_group_ids\" LIMIT (100000 - 0)) \"count_group_rows\"), \"Event_count_group_1\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') < @cq2) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') >= @cq3) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.AggId') IS NULL) \"count_group_ids\" LIMIT (100000 - (0 + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_0\")))) \"count_group_rows\") SELECT CASE WHEN NOT ((EXISTS (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.MachineName') >= @cq0) AND (jsonb_extract(\"Value\", '$.MachineName') < @cq1))) AND EXISTS (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.AggId') >= @cq2) AND (jsonb_extract(\"Value\", '$.AggId') < @cq3))))) THEN 0 WHEN (((0 + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_0\")) + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_1\")) < 100000) THEN ((SELECT COUNT(*) AS \"Value\" FROM \"Event\") - (SELECT COUNT(*) AS \"Value\" FROM (SELECT DISTINCT \"Id\" AS \"Id\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.MachineName') IS NULL UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') < @cq2) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') >= @cq3) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.AggId') IS NULL) \"count_excluded_ids\") \"count_excluded_unique\")) ELSE (SELECT COUNT(*) AS \"Value\" FROM (SELECT \"Event_indexed_ids\".\"Id\" AS \"Id\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.MachineName') >= @cq0) AND (jsonb_extract(\"Value\", '$.MachineName') < @cq1)) LIMIT -1) \"Event_indexed_ids\" WHERE \"Event_indexed_ids\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.AggId') >= @cq2) AND (jsonb_extract(\"Value\", '$.AggId') < @cq3)))) \"count_indexed_ids\") END AS \"Value\") \"o\"",
+          "bindings": [
+            {
+              "Key": "cq0",
+              "Value": "NOD"
+            },
+            {
+              "Key": "cq1",
+              "Value": "NOE"
+            },
+            {
+              "Key": "cq2",
+              "Value": "AB"
+            },
+            {
+              "Key": "cq3",
+              "Value": "AC"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 12",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>? AND <expr><?)",
+            "SCALAR SUBQUERY 13",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>? AND <expr><?)",
+            "SCALAR SUBQUERY 14",
+            "MATERIALIZE Event_count_group_0",
+            "CO-ROUTINE count_group_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>=?)",
+            "SCAN count_group_rows",
+            "SCAN Event_count_group_0",
+            "SCALAR SUBQUERY 15",
+            "MATERIALIZE Event_count_group_1",
+            "CO-ROUTINE count_group_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 9",
+            "SCAN Event_count_group_0",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>=?)",
+            "SCAN count_group_rows",
+            "SCAN Event_count_group_1",
+            "SCALAR SUBQUERY 16",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCALAR SUBQUERY 24",
+            "CO-ROUTINE count_excluded_unique",
+            "CO-ROUTINE count_excluded_ids",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>=?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>=?)",
+            "SCAN count_excluded_ids",
+            "USE TEMP B-TREE FOR DISTINCT",
+            "SCAN count_excluded_unique",
+            "SCALAR SUBQUERY 28",
+            "CO-ROUTINE Event_indexed_ids",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>? AND <expr><?)",
+            "SCAN Event_indexed_ids",
+            "LIST SUBQUERY 26",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count3.ordinary",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (SELECT COUNT(*) AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Event\".\"Value\", '$.Tags') = @dp0)) \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": "NOK"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN Event",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count3.optimized",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (SELECT COUNT(*) AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Event\".\"Value\", '$.Tags') = @cq0)) \"o\"",
+          "bindings": [
+            {
+              "Key": "cq0",
+              "Value": "NOK"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN Event",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Page0.ordinary",
+          "sql": "SELECT \"Id\", json_extract((SELECT \"o_value\".\"Value\" FROM \"Event\" AS \"o_value\" WHERE (\"o_value\".\"Id\" = \"o\".\"Id\")), '$') AS \"ValueJSON\" FROM (WITH \"Event_page_window\" AS MATERIALIZED (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) THEN 4096 ELSE 0 END), \"Event_page_hits\" AS MATERIALIZED (SELECT \"Event_page_window\".\"Id\" AS \"Id\", \"Event_page_window\".\"ord0\" AS \"ord0\" FROM \"Event_page_window\" WHERE EXISTS (SELECT 1 AS \"present\" FROM \"Event\" WHERE ((\"Event\".\"Id\" = \"Event_page_window\".\"Id\") AND ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)))) ORDER BY \"Event_page_window\".\"ord0\" DESC LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) THEN (@dp3 + @dp2) ELSE 0 END), \"Event_page_state\" AS MATERIALIZED (SELECT ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) AND ((SELECT COUNT(*) AS \"count\" FROM \"Event_page_hits\") >= (@dp3 + @dp2))) AS \"enough\"), \"Event_page_fallback\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE NOT (\"Event_page_state\".\"enough\")), \"Event_page_size\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM \"Event_page_fallback\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)) LIMIT CASE WHEN ((@dp2 > 0) AND (@dp3 >= 0)) THEN 12500 ELSE 0 END) \"Event_page_count_rows\"), \"Event_page_sort\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE (NOT (\"Event_page_state\".\"enough\") AND NOT ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500))))), \"Event_page_excluded_count\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"Event_excluded_ids\" LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) THEN 12500 ELSE 0 END) \"Event_excluded_rows\") SELECT \"Event_page_result\".\"Id\" AS \"Id\", \"Event_page_result\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_success\".\"Id\" AS \"Id\", \"Event_page_success\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_hits\".\"Id\" AS \"Id\", \"Event_page_hits\".\"ord0\" AS \"ord0\" FROM \"Event_page_hits\" CROSS JOIN \"Event_page_state\" WHERE \"Event_page_state\".\"enough\" ORDER BY \"Event_page_hits\".\"ord0\" DESC LIMIT @dp2 OFFSET @dp3) \"Event_page_success\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE NOT (\"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL)) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)) THEN @dp2 ELSE 0 END OFFSET @dp3) \"Event_page_membership\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE \"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Value\", '$.System') < @dp1))) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND NOT (((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)))) THEN @dp2 ELSE 0 END OFFSET @dp3) \"Event_page_membership\" UNION ALL SELECT \"Event_page_retry\".\"Id\" AS \"Id\", \"Event_page_retry\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event_page_sort\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)) ORDER BY jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') DESC LIMIT @dp2 OFFSET @dp3) \"Event_page_retry_ids\" CROSS JOIN \"Event\" WHERE (\"Event_page_retry_ids\".\"Id\" = \"Event\".\"Id\")) \"Event_page_retry\") \"Event_page_result\" ORDER BY \"Event_page_result\".\"ord0\" DESC) \"o\" ORDER BY \"o\".\"ord0\" DESC",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "dp1",
+              "Value": "ui consolf"
+            },
+            {
+              "Key": "dp2",
+              "Value": 100
+            },
+            {
+              "Key": "dp3",
+              "Value": 0
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE Event_page_result",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "CO-ROUTINE Event_page_success",
+            "MATERIALIZE Event_page_hits",
+            "MATERIALIZE Event_page_window",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCAN Event_page_window",
+            "SEARCH Event EXISTS USING INTEGER PRIMARY KEY (rowid=?)",
+            "MATERIALIZE Event_page_state",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 5",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_state",
+            "SCAN Event_page_success",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 24",
+            "MATERIALIZE Event_page_size",
+            "CO-ROUTINE Event_page_count_rows",
+            "MATERIALIZE Event_page_fallback",
+            "SCAN Event_page_state",
+            "SCAN Event_page_fallback",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN Event_page_count_rows",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 25",
+            "MATERIALIZE Event_page_excluded_count",
+            "CO-ROUTINE Event_excluded_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 15",
+            "SCAN Event_page_size",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN Event_excluded_rows",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 23",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 30",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 31",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 32",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 29",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_retry_ids",
+            "MATERIALIZE Event_page_sort",
+            "SCAN Event_page_state",
+            "SCALAR SUBQUERY 10",
+            "SCAN Event_page_size",
+            "SCAN Event_page_sort",
+            "SEARCH Event USING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "USE TEMP B-TREE FOR ORDER BY",
+            "SCAN Event_page_retry_ids",
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)",
+            "SCAN Event_page_result",
+            "CORRELATED SCALAR SUBQUERY 1",
+            "SEARCH o_value USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        },
+        {
+          "name": "Page0.optimized",
+          "sql": "SELECT \"Id\", json_extract((SELECT \"o_value\".\"Value\" FROM \"Event\" AS \"o_value\" WHERE (\"o_value\".\"Id\" = \"o\".\"Id\")), '$') AS \"ValueJSON\" FROM (WITH \"Event_page_window\" AS MATERIALIZED (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) THEN 4096 ELSE 0 END), \"Event_page_hits\" AS MATERIALIZED (SELECT \"Event_page_window\".\"Id\" AS \"Id\", \"Event_page_window\".\"ord0\" AS \"ord0\" FROM \"Event_page_window\" WHERE EXISTS (SELECT 1 AS \"present\" FROM \"Event\" WHERE ((\"Event\".\"Id\" = \"Event_page_window\".\"Id\") AND ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)))) ORDER BY \"Event_page_window\".\"ord0\" DESC LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) THEN (@cq2 + @dp0) ELSE 0 END), \"Event_page_state\" AS MATERIALIZED (SELECT ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) AND ((SELECT COUNT(*) AS \"count\" FROM \"Event_page_hits\") >= (@cq2 + @dp0))) AS \"enough\"), \"Event_page_fallback\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE NOT (\"Event_page_state\".\"enough\")), \"Event_page_size\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM \"Event_page_fallback\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)) LIMIT CASE WHEN ((@dp0 > 0) AND (@cq2 >= 0)) THEN 12500 ELSE 0 END) \"Event_page_count_rows\"), \"Event_page_sort\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE (NOT (\"Event_page_state\".\"enough\") AND NOT ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500))))), \"Event_page_excluded_count\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"Event_excluded_ids\" LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) THEN 12500 ELSE 0 END) \"Event_excluded_rows\") SELECT \"Event_page_result\".\"Id\" AS \"Id\", \"Event_page_result\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_success\".\"Id\" AS \"Id\", \"Event_page_success\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_hits\".\"Id\" AS \"Id\", \"Event_page_hits\".\"ord0\" AS \"ord0\" FROM \"Event_page_hits\" CROSS JOIN \"Event_page_state\" WHERE \"Event_page_state\".\"enough\" ORDER BY \"Event_page_hits\".\"ord0\" DESC LIMIT @dp0 OFFSET @cq2) \"Event_page_success\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE NOT (\"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL)) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)) THEN @dp0 ELSE 0 END OFFSET @cq2) \"Event_page_membership\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE \"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Value\", '$.System') < @cq1))) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND NOT (((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)))) THEN @dp0 ELSE 0 END OFFSET @cq2) \"Event_page_membership\" UNION ALL SELECT \"Event_page_retry\".\"Id\" AS \"Id\", \"Event_page_retry\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event_page_sort\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)) ORDER BY jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') DESC LIMIT @dp0 OFFSET @cq2) \"Event_page_retry_ids\" CROSS JOIN \"Event\" WHERE (\"Event_page_retry_ids\".\"Id\" = \"Event\".\"Id\")) \"Event_page_retry\") \"Event_page_result\" ORDER BY \"Event_page_result\".\"ord0\" DESC) \"o\" ORDER BY \"o\".\"ord0\" DESC",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": 100
+            },
+            {
+              "Key": "cq0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "cq1",
+              "Value": "ui consolf"
+            },
+            {
+              "Key": "cq2",
+              "Value": 0
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE Event_page_result",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "CO-ROUTINE Event_page_success",
+            "MATERIALIZE Event_page_hits",
+            "MATERIALIZE Event_page_window",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCAN Event_page_window",
+            "SEARCH Event EXISTS USING INTEGER PRIMARY KEY (rowid=?)",
+            "MATERIALIZE Event_page_state",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 5",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_state",
+            "SCAN Event_page_success",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 24",
+            "MATERIALIZE Event_page_size",
+            "CO-ROUTINE Event_page_count_rows",
+            "MATERIALIZE Event_page_fallback",
+            "SCAN Event_page_state",
+            "SCAN Event_page_fallback",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN Event_page_count_rows",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 25",
+            "MATERIALIZE Event_page_excluded_count",
+            "CO-ROUTINE Event_excluded_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 15",
+            "SCAN Event_page_size",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN Event_excluded_rows",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 23",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 30",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 31",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 32",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 29",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_retry_ids",
+            "MATERIALIZE Event_page_sort",
+            "SCAN Event_page_state",
+            "SCALAR SUBQUERY 10",
+            "SCAN Event_page_size",
+            "SCAN Event_page_sort",
+            "SEARCH Event USING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "USE TEMP B-TREE FOR ORDER BY",
+            "SCAN Event_page_retry_ids",
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)",
+            "SCAN Event_page_result",
+            "CORRELATED SCALAR SUBQUERY 1",
+            "SEARCH o_value USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        },
+        {
+          "name": "Page5000.ordinary",
+          "sql": "SELECT \"Id\", json_extract((SELECT \"o_value\".\"Value\" FROM \"Event\" AS \"o_value\" WHERE (\"o_value\".\"Id\" = \"o\".\"Id\")), '$') AS \"ValueJSON\" FROM (WITH \"Event_page_window\" AS MATERIALIZED (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) THEN 4096 ELSE 0 END), \"Event_page_hits\" AS MATERIALIZED (SELECT \"Event_page_window\".\"Id\" AS \"Id\", \"Event_page_window\".\"ord0\" AS \"ord0\" FROM \"Event_page_window\" WHERE EXISTS (SELECT 1 AS \"present\" FROM \"Event\" WHERE ((\"Event\".\"Id\" = \"Event_page_window\".\"Id\") AND ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)))) ORDER BY \"Event_page_window\".\"ord0\" DESC LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) THEN (@dp3 + @dp2) ELSE 0 END), \"Event_page_state\" AS MATERIALIZED (SELECT ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) AND ((SELECT COUNT(*) AS \"count\" FROM \"Event_page_hits\") >= (@dp3 + @dp2))) AS \"enough\"), \"Event_page_fallback\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE NOT (\"Event_page_state\".\"enough\")), \"Event_page_size\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM \"Event_page_fallback\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)) LIMIT CASE WHEN ((@dp2 > 0) AND (@dp3 >= 0)) THEN 12500 ELSE 0 END) \"Event_page_count_rows\"), \"Event_page_sort\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE (NOT (\"Event_page_state\".\"enough\") AND NOT ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500))))), \"Event_page_excluded_count\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"Event_excluded_ids\" LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) THEN 12500 ELSE 0 END) \"Event_excluded_rows\") SELECT \"Event_page_result\".\"Id\" AS \"Id\", \"Event_page_result\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_success\".\"Id\" AS \"Id\", \"Event_page_success\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_hits\".\"Id\" AS \"Id\", \"Event_page_hits\".\"ord0\" AS \"ord0\" FROM \"Event_page_hits\" CROSS JOIN \"Event_page_state\" WHERE \"Event_page_state\".\"enough\" ORDER BY \"Event_page_hits\".\"ord0\" DESC LIMIT @dp2 OFFSET @dp3) \"Event_page_success\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE NOT (\"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL)) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)) THEN @dp2 ELSE 0 END OFFSET @dp3) \"Event_page_membership\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE \"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Value\", '$.System') < @dp1))) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND NOT (((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)))) THEN @dp2 ELSE 0 END OFFSET @dp3) \"Event_page_membership\" UNION ALL SELECT \"Event_page_retry\".\"Id\" AS \"Id\", \"Event_page_retry\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event_page_sort\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)) ORDER BY jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') DESC LIMIT @dp2 OFFSET @dp3) \"Event_page_retry_ids\" CROSS JOIN \"Event\" WHERE (\"Event_page_retry_ids\".\"Id\" = \"Event\".\"Id\")) \"Event_page_retry\") \"Event_page_result\" ORDER BY \"Event_page_result\".\"ord0\" DESC) \"o\" ORDER BY \"o\".\"ord0\" DESC",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "dp1",
+              "Value": "ui consolf"
+            },
+            {
+              "Key": "dp2",
+              "Value": 100
+            },
+            {
+              "Key": "dp3",
+              "Value": 5000
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE Event_page_result",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "CO-ROUTINE Event_page_success",
+            "MATERIALIZE Event_page_hits",
+            "MATERIALIZE Event_page_window",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCAN Event_page_window",
+            "SEARCH Event EXISTS USING INTEGER PRIMARY KEY (rowid=?)",
+            "MATERIALIZE Event_page_state",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 5",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_state",
+            "SCAN Event_page_success",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 24",
+            "MATERIALIZE Event_page_size",
+            "CO-ROUTINE Event_page_count_rows",
+            "MATERIALIZE Event_page_fallback",
+            "SCAN Event_page_state",
+            "SCAN Event_page_fallback",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN Event_page_count_rows",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 25",
+            "MATERIALIZE Event_page_excluded_count",
+            "CO-ROUTINE Event_excluded_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 15",
+            "SCAN Event_page_size",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN Event_excluded_rows",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 23",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 30",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 31",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 32",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 29",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_retry_ids",
+            "MATERIALIZE Event_page_sort",
+            "SCAN Event_page_state",
+            "SCALAR SUBQUERY 10",
+            "SCAN Event_page_size",
+            "SCAN Event_page_sort",
+            "SEARCH Event USING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "USE TEMP B-TREE FOR ORDER BY",
+            "SCAN Event_page_retry_ids",
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)",
+            "SCAN Event_page_result",
+            "CORRELATED SCALAR SUBQUERY 1",
+            "SEARCH o_value USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        },
+        {
+          "name": "Page5000.optimized",
+          "sql": "SELECT \"Id\", json_extract((SELECT \"o_value\".\"Value\" FROM \"Event\" AS \"o_value\" WHERE (\"o_value\".\"Id\" = \"o\".\"Id\")), '$') AS \"ValueJSON\" FROM (WITH \"Event_page_window\" AS MATERIALIZED (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) THEN 4096 ELSE 0 END), \"Event_page_hits\" AS MATERIALIZED (SELECT \"Event_page_window\".\"Id\" AS \"Id\", \"Event_page_window\".\"ord0\" AS \"ord0\" FROM \"Event_page_window\" WHERE EXISTS (SELECT 1 AS \"present\" FROM \"Event\" WHERE ((\"Event\".\"Id\" = \"Event_page_window\".\"Id\") AND ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)))) ORDER BY \"Event_page_window\".\"ord0\" DESC LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) THEN (@cq2 + @dp0) ELSE 0 END), \"Event_page_state\" AS MATERIALIZED (SELECT ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) AND ((SELECT COUNT(*) AS \"count\" FROM \"Event_page_hits\") >= (@cq2 + @dp0))) AS \"enough\"), \"Event_page_fallback\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE NOT (\"Event_page_state\".\"enough\")), \"Event_page_size\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM \"Event_page_fallback\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)) LIMIT CASE WHEN ((@dp0 > 0) AND (@cq2 >= 0)) THEN 12500 ELSE 0 END) \"Event_page_count_rows\"), \"Event_page_sort\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE (NOT (\"Event_page_state\".\"enough\") AND NOT ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500))))), \"Event_page_excluded_count\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"Event_excluded_ids\" LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) THEN 12500 ELSE 0 END) \"Event_excluded_rows\") SELECT \"Event_page_result\".\"Id\" AS \"Id\", \"Event_page_result\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_success\".\"Id\" AS \"Id\", \"Event_page_success\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_hits\".\"Id\" AS \"Id\", \"Event_page_hits\".\"ord0\" AS \"ord0\" FROM \"Event_page_hits\" CROSS JOIN \"Event_page_state\" WHERE \"Event_page_state\".\"enough\" ORDER BY \"Event_page_hits\".\"ord0\" DESC LIMIT @dp0 OFFSET @cq2) \"Event_page_success\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE NOT (\"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL)) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)) THEN @dp0 ELSE 0 END OFFSET @cq2) \"Event_page_membership\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE \"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Value\", '$.System') < @cq1))) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND NOT (((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)))) THEN @dp0 ELSE 0 END OFFSET @cq2) \"Event_page_membership\" UNION ALL SELECT \"Event_page_retry\".\"Id\" AS \"Id\", \"Event_page_retry\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event_page_sort\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)) ORDER BY jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') DESC LIMIT @dp0 OFFSET @cq2) \"Event_page_retry_ids\" CROSS JOIN \"Event\" WHERE (\"Event_page_retry_ids\".\"Id\" = \"Event\".\"Id\")) \"Event_page_retry\") \"Event_page_result\" ORDER BY \"Event_page_result\".\"ord0\" DESC) \"o\" ORDER BY \"o\".\"ord0\" DESC",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": 100
+            },
+            {
+              "Key": "cq0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "cq1",
+              "Value": "ui consolf"
+            },
+            {
+              "Key": "cq2",
+              "Value": 5000
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE Event_page_result",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "CO-ROUTINE Event_page_success",
+            "MATERIALIZE Event_page_hits",
+            "MATERIALIZE Event_page_window",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCAN Event_page_window",
+            "SEARCH Event EXISTS USING INTEGER PRIMARY KEY (rowid=?)",
+            "MATERIALIZE Event_page_state",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 5",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_state",
+            "SCAN Event_page_success",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 24",
+            "MATERIALIZE Event_page_size",
+            "CO-ROUTINE Event_page_count_rows",
+            "MATERIALIZE Event_page_fallback",
+            "SCAN Event_page_state",
+            "SCAN Event_page_fallback",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN Event_page_count_rows",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 25",
+            "MATERIALIZE Event_page_excluded_count",
+            "CO-ROUTINE Event_excluded_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 15",
+            "SCAN Event_page_size",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN Event_excluded_rows",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 23",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 30",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 31",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 32",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 29",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_retry_ids",
+            "MATERIALIZE Event_page_sort",
+            "SCAN Event_page_state",
+            "SCALAR SUBQUERY 10",
+            "SCAN Event_page_size",
+            "SCAN Event_page_sort",
+            "SEARCH Event USING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "USE TEMP B-TREE FOR ORDER BY",
+            "SCAN Event_page_retry_ids",
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)",
+            "SCAN Event_page_result",
+            "CORRELATED SCALAR SUBQUERY 1",
+            "SEARCH o_value USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        },
+        {
+          "name": "Point.ordinary",
+          "sql": "SELECT Id, json_quote(Value) as ValueJSON FROM \"Event\" WHERE Id = @id LIMIT 1",
+          "bindings": [
+            {
+              "Key": "id",
+              "Value": 1
+            }
+          ],
+          "plan": [
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)"
+          ]
+        },
+        {
+          "name": "Point.optimized",
+          "sql": "SELECT \"Id\", json_extract(\"Value\", '$') AS \"ValueJSON\" FROM (SELECT \"Event\".\"Id\", \"Event\".\"Value\" FROM \"Event\" WHERE (\"Id\" = @cq0) LIMIT @dp0) \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": 2
+            },
+            {
+              "Key": "cq0",
+              "Value": 1
+            }
+          ],
+          "plan": [
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)"
+          ]
+        },
+        {
+          "name": "GroupBy.ordinary",
+          "sql": "SELECT \"Id\", json_extract(\"Value\", '$') AS \"ValueJSON\" FROM (SELECT -1 AS \"Id\", json_object('Key', SUBSTR(\"Event_group_input\".\"key0\", (@dp0 + 1), @dp1), 'N', COUNT(*)) AS \"Value\" FROM (SELECT jsonb_extract(\"Value\", '$.Username') AS \"key0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.Username') ASC LIMIT -1) \"Event_group_input\" GROUP BY SUBSTR(\"Event_group_input\".\"key0\", (@dp0 + 1), @dp1)) \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": 0
+            },
+            {
+              "Key": "dp1",
+              "Value": 1
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "CO-ROUTINE Event_group_input",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCAN Event_group_input",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "GroupBy.optimized",
+          "sql": "SELECT \"Id\", json_extract(\"Value\", '$') AS \"ValueJSON\" FROM (SELECT -1 AS \"Id\", json_object('Key', SUBSTR(\"Event_group_input\".\"key0\", (@dp0 + 1), @dp1), 'N', COUNT(*)) AS \"Value\" FROM (SELECT jsonb_extract(\"Value\", '$.Username') AS \"key0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.Username') ASC LIMIT -1) \"Event_group_input\" GROUP BY SUBSTR(\"Event_group_input\".\"key0\", (@dp0 + 1), @dp1)) \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": 0
+            },
+            {
+              "Key": "dp1",
+              "Value": 1
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "CO-ROUTINE Event_group_input",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCAN Event_group_input",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "SCAN o"
+          ]
+        }
+      ]
+    },
+    {
+      "engine": "solo",
+      "rows": 200000,
+      "iterations": 3,
+      "sameApiOperations": [],
+      "indexMs": 718.54,
+      "runtime": "9.0.19",
+      "logicalCpus": 4,
+      "bodyChars": {
+        "min": 620,
+        "max": 925
+      },
+      "inserts": [
+        {
+          "ms": 2302.5006,
+          "managedBytes": 2090234952
+        },
+        {
+          "ms": 2314.1758,
+          "managedBytes": 2090234952
+        },
+        {
+          "ms": 2245.6864,
+          "managedBytes": 2090234952
+        }
+      ],
+      "compile": {
+        "ms": 137.6927
+      },
+      "measurements": [
+        {
+          "name": "Count0.ordinary",
+          "medianMs": 0.3646,
+          "samples": [
+            {
+              "ms": 0.3739,
+              "managedBytes": 19544
+            },
+            {
+              "ms": 0.3639,
+              "managedBytes": 19544
+            },
+            {
+              "ms": 0.3646,
+              "managedBytes": 19544
+            }
+          ]
+        },
+        {
+          "name": "Count0.optimized",
+          "medianMs": 0.2074,
+          "samples": [
+            {
+              "ms": 0.2074,
+              "managedBytes": 3464
+            },
+            {
+              "ms": 0.2002,
+              "managedBytes": 3440
+            },
+            {
+              "ms": 0.2276,
+              "managedBytes": 3464
+            }
+          ]
+        },
+        {
+          "name": "Count1.ordinary",
+          "medianMs": 3.1887,
+          "samples": [
+            {
+              "ms": 3.1489,
+              "managedBytes": 69720
+            },
+            {
+              "ms": 3.1887,
+              "managedBytes": 69720
+            },
+            {
+              "ms": 3.2691,
+              "managedBytes": 69720
+            }
+          ]
+        },
+        {
+          "name": "Count1.optimized",
+          "medianMs": 2.9491,
+          "samples": [
+            {
+              "ms": 3.1283,
+              "managedBytes": 4224
+            },
+            {
+              "ms": 2.9491,
+              "managedBytes": 4184
+            },
+            {
+              "ms": 2.7558,
+              "managedBytes": 4184
+            }
+          ]
+        },
+        {
+          "name": "Count2.ordinary",
+          "medianMs": 38.9544,
+          "samples": [
+            {
+              "ms": 38.8317,
+              "managedBytes": 130984
+            },
+            {
+              "ms": 39.5981,
+              "managedBytes": 130984
+            },
+            {
+              "ms": 38.9544,
+              "managedBytes": 130984
+            }
+          ]
+        },
+        {
+          "name": "Count2.optimized",
+          "medianMs": 39.2453,
+          "samples": [
+            {
+              "ms": 39.4615,
+              "managedBytes": 4864
+            },
+            {
+              "ms": 38.5972,
+              "managedBytes": 4808
+            },
+            {
+              "ms": 39.2453,
+              "managedBytes": 4808
+            }
+          ]
+        },
+        {
+          "name": "Count3.ordinary",
+          "medianMs": 100.903,
+          "samples": [
+            {
+              "ms": 100.903,
+              "managedBytes": 28976
+            },
+            {
+              "ms": 99.5563,
+              "managedBytes": 28976
+            },
+            {
+              "ms": 101.4776,
+              "managedBytes": 28976
+            }
+          ]
+        },
+        {
+          "name": "Count3.optimized",
+          "medianMs": 100.737,
+          "samples": [
+            {
+              "ms": 101.4799,
+              "managedBytes": 3824
+            },
+            {
+              "ms": 100.737,
+              "managedBytes": 3792
+            },
+            {
+              "ms": 97.9957,
+              "managedBytes": 3792
+            }
+          ]
+        },
+        {
+          "name": "Page0.ordinary",
+          "medianMs": 6.0605,
+          "samples": [
+            {
+              "ms": 6.0605,
+              "managedBytes": 1319232
+            },
+            {
+              "ms": 6.733,
+              "managedBytes": 1319232
+            },
+            {
+              "ms": 5.7688,
+              "managedBytes": 1319232
+            }
+          ]
+        },
+        {
+          "name": "Page0.optimized",
+          "medianMs": 5.7219,
+          "samples": [
+            {
+              "ms": 5.7219,
+              "managedBytes": 1133864
+            },
+            {
+              "ms": 6.1445,
+              "managedBytes": 1133808
+            },
+            {
+              "ms": 5.1726,
+              "managedBytes": 1133808
+            }
+          ]
+        },
+        {
+          "name": "Page5000.ordinary",
+          "medianMs": 14.9675,
+          "samples": [
+            {
+              "ms": 15.5929,
+              "managedBytes": 1320704
+            },
+            {
+              "ms": 14.9675,
+              "managedBytes": 1320704
+            },
+            {
+              "ms": 14.8221,
+              "managedBytes": 1320704
+            }
+          ]
+        },
+        {
+          "name": "Page5000.optimized",
+          "medianMs": 14.1629,
+          "samples": [
+            {
+              "ms": 14.1629,
+              "managedBytes": 1136408
+            },
+            {
+              "ms": 14.1698,
+              "managedBytes": 1136408
+            },
+            {
+              "ms": 14.128,
+              "managedBytes": 1136408
+            }
+          ]
+        },
+        {
+          "name": "Sequential10Pages.ordinary",
+          "medianMs": 50.1602,
+          "samples": [
+            {
+              "ms": 82.2054,
+              "managedBytes": 13184880
+            },
+            {
+              "ms": 49.6247,
+              "managedBytes": 13172880
+            },
+            {
+              "ms": 50.1602,
+              "managedBytes": 13171976
+            }
+          ]
+        },
+        {
+          "name": "Sequential10Pages.optimized",
+          "medianMs": 75.5618,
+          "samples": [
+            {
+              "ms": 78.9183,
+              "managedBytes": 11348480
+            },
+            {
+              "ms": 75.5618,
+              "managedBytes": 11348480
+            },
+            {
+              "ms": 45.2334,
+              "managedBytes": 11348480
+            }
+          ]
+        },
+        {
+          "name": "Random10Pages.ordinary",
+          "medianMs": 201.6687,
+          "samples": [
+            {
+              "ms": 201.34,
+              "managedBytes": 13204072
+            },
+            {
+              "ms": 203.3442,
+              "managedBytes": 13201408
+            },
+            {
+              "ms": 201.6687,
+              "managedBytes": 13201408
+            }
+          ]
+        },
+        {
+          "name": "Random10Pages.optimized",
+          "medianMs": 199.8546,
+          "samples": [
+            {
+              "ms": 199.7608,
+              "managedBytes": 11382048
+            },
+            {
+              "ms": 199.982,
+              "managedBytes": 11382048
+            },
+            {
+              "ms": 199.8546,
+              "managedBytes": 11382048
+            }
+          ]
+        },
+        {
+          "name": "Point1000.ordinary",
+          "medianMs": 10.1889,
+          "samples": [
+            {
+              "ms": 10.1889,
+              "managedBytes": 12654920
+            },
+            {
+              "ms": 10.6496,
+              "managedBytes": 12654920
+            },
+            {
+              "ms": 9.6201,
+              "managedBytes": 12654920
+            }
+          ]
+        },
+        {
+          "name": "Point1000.optimized",
+          "medianMs": 22.1019,
+          "samples": [
+            {
+              "ms": 21.7543,
+              "managedBytes": 12879112
+            },
+            {
+              "ms": 23.0406,
+              "managedBytes": 12879112
+            },
+            {
+              "ms": 22.1019,
+              "managedBytes": 12879112
+            }
+          ]
+        },
+        {
+          "name": "GroupBy.ordinary",
+          "medianMs": 63.4254,
+          "samples": [
+            {
+              "ms": 62.8753,
+              "managedBytes": 56832
+            },
+            {
+              "ms": 64.2815,
+              "managedBytes": 56832
+            },
+            {
+              "ms": 63.4254,
+              "managedBytes": 56544
+            }
+          ]
+        },
+        {
+          "name": "GroupBy.optimized",
+          "medianMs": 63.0981,
+          "samples": [
+            {
+              "ms": 63.0981,
+              "managedBytes": 13896
+            },
+            {
+              "ms": 62.2011,
+              "managedBytes": 13856
+            },
+            {
+              "ms": 64.1667,
+              "managedBytes": 13896
+            }
+          ]
+        },
+        {
+          "name": "Concurrent4x50.ordinary",
+          "medianMs": 145.807,
+          "samples": [
+            {
+              "ms": 155.4753,
+              "managedBytes": 12692584
+            },
+            {
+              "ms": 145.807,
+              "managedBytes": 12663264
+            },
+            {
+              "ms": 144.5417,
+              "managedBytes": 12662984
+            }
+          ]
+        },
+        {
+          "name": "Concurrent4x50.optimized",
+          "medianMs": 147.7752,
+          "samples": [
+            {
+              "ms": 147.7752,
+              "managedBytes": 379768
+            },
+            {
+              "ms": 185.826,
+              "managedBytes": 375416
+            },
+            {
+              "ms": 141.9319,
+              "managedBytes": 374576
+            }
+          ]
+        },
+        {
+          "name": "Write200Files",
+          "medianMs": 70.1174,
+          "samples": [
+            {
+              "ms": 74.0751,
+              "managedBytes": 5218240
+            },
+            {
+              "ms": 70.1174,
+              "managedBytes": 5165520
+            },
+            {
+              "ms": 68.4444,
+              "managedBytes": 5170152
+            }
+          ]
+        },
+        {
+          "name": "Read200x1KB",
+          "medianMs": 7.3206,
+          "samples": [
+            {
+              "ms": 7.024,
+              "managedBytes": 1579192
+            },
+            {
+              "ms": 7.4408,
+              "managedBytes": 1579192
+            },
+            {
+              "ms": 7.3206,
+              "managedBytes": 1579192
+            }
+          ]
+        },
+        {
+          "name": "RandomRead200x1KB.ordinary",
+          "medianMs": 7.0746,
+          "samples": [
+            {
+              "ms": 7.1459,
+              "managedBytes": 1583200
+            },
+            {
+              "ms": 7.0746,
+              "managedBytes": 1583200
+            },
+            {
+              "ms": 7.0017,
+              "managedBytes": 1578400
+            }
+          ]
+        },
+        {
+          "name": "RandomRead200x1KB.optimized",
+          "medianMs": 7.2716,
+          "samples": [
+            {
+              "ms": 7.2716,
+              "managedBytes": 1572000
+            },
+            {
+              "ms": 7.3413,
+              "managedBytes": 1572000
+            },
+            {
+              "ms": 6.5878,
+              "managedBytes": 1567200
+            }
+          ]
+        },
+        {
+          "name": "FileEditRange",
+          "medianMs": 0.8084,
+          "samples": [
+            {
+              "ms": 0.8556,
+              "managedBytes": 38136
+            },
+            {
+              "ms": 0.8084,
+              "managedBytes": 38136
+            },
+            {
+              "ms": 0.7832,
+              "managedBytes": 38136
+            }
+          ]
+        },
+        {
+          "name": "FileExtendGap",
+          "medianMs": 0.5954,
+          "samples": [
+            {
+              "ms": 0.6283,
+              "managedBytes": 38904
+            },
+            {
+              "ms": 0.5395,
+              "managedBytes": 38904
+            },
+            {
+              "ms": 0.5954,
+              "managedBytes": 38904
+            }
+          ]
+        },
+        {
+          "name": "FileGrow",
+          "medianMs": 0.49,
+          "samples": [
+            {
+              "ms": 0.4748,
+              "managedBytes": 18560
+            },
+            {
+              "ms": 0.49,
+              "managedBytes": 18560
+            },
+            {
+              "ms": 0.5068,
+              "managedBytes": 18560
+            }
+          ]
+        },
+        {
+          "name": "FileTruncate",
+          "medianMs": 0.7376,
+          "samples": [
+            {
+              "ms": 0.7376,
+              "managedBytes": 14848
+            },
+            {
+              "ms": 0.719,
+              "managedBytes": 14848
+            },
+            {
+              "ms": 0.8127,
+              "managedBytes": 14848
+            }
+          ]
+        },
+        {
+          "name": "ComplexNativeUpdate",
+          "medianMs": 56.6297,
+          "samples": [
+            {
+              "ms": 56.6297,
+              "managedBytes": 814168
+            },
+            {
+              "ms": 56.348,
+              "managedBytes": 811384
+            },
+            {
+              "ms": 58.0611,
+              "managedBytes": 811384
+            }
+          ]
+        },
+        {
+          "name": "IndexedTagCount.ordinary",
+          "medianMs": 2.9578,
+          "samples": [
+            {
+              "ms": 2.9362,
+              "managedBytes": 61872
+            },
+            {
+              "ms": 2.9578,
+              "managedBytes": 61872
+            },
+            {
+              "ms": 3.0569,
+              "managedBytes": 61872
+            }
+          ]
+        },
+        {
+          "name": "IndexedTagCount.optimized",
+          "medianMs": 2.7798,
+          "samples": [
+            {
+              "ms": 2.8511,
+              "managedBytes": 2816
+            },
+            {
+              "ms": 2.6375,
+              "managedBytes": 5424
+            },
+            {
+              "ms": 2.7798,
+              "managedBytes": 5424
+            }
+          ]
+        }
+      ],
+      "correctness": "all measured counts, full page fields/order, point results, groups, updates and file prefixes verified",
+      "settings": {
+        "SQLite": "3.53.3",
+        "Journal": "wal",
+        "Synchronous": 2,
+        "CacheSize": -65536
+      },
+      "plans": [
+        {
+          "name": "Count0.ordinary",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (SELECT COUNT(*) AS \"Value\" FROM \"Event\") \"o\"",
+          "bindings": [],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count0.optimized",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (SELECT COUNT(*) AS \"Value\" FROM \"Event\") \"o\"",
+          "bindings": [],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count1.ordinary",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (WITH \"Event_count_matches\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Value\", '$.System') < @dp1)) LIMIT 4096) \"count_rows\"), \"Event_count_excluded\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @dp0) UNION ALL SELECT 1 AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @dp1) UNION ALL SELECT 1 AS \"Value\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"excluded_rows\" LIMIT 12500) \"count_rows\") SELECT CASE WHEN ((SELECT \"Value\" AS \"Value\" FROM \"Event_count_matches\") < 4096) THEN (SELECT \"Value\" AS \"Value\" FROM \"Event_count_matches\") WHEN ((SELECT \"Value\" AS \"Value\" FROM \"Event_count_excluded\") < 12500) THEN ((SELECT COUNT(*) AS \"Value\" FROM \"Event\") - (SELECT \"Value\" AS \"Value\" FROM \"Event_count_excluded\")) ELSE (SELECT COUNT(*) AS \"Value\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Value\", '$.System') < @dp1))) END AS \"Value\") \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "dp1",
+              "Value": "ui consolf"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 8",
+            "MATERIALIZE Event_count_matches",
+            "CO-ROUTINE count_rows",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN count_rows",
+            "SCAN Event_count_matches",
+            "SCALAR SUBQUERY 9",
+            "SCAN Event_count_matches",
+            "SCALAR SUBQUERY 10",
+            "MATERIALIZE Event_count_excluded",
+            "CO-ROUTINE count_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN count_rows",
+            "SCAN Event_count_excluded",
+            "SCALAR SUBQUERY 11",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCALAR SUBQUERY 12",
+            "SCAN Event_count_excluded",
+            "SCALAR SUBQUERY 13",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count1.optimized",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (WITH \"Event_count_matches\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Value\", '$.System') < @cq1)) LIMIT 4096) \"count_rows\"), \"Event_count_excluded\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @cq0) UNION ALL SELECT 1 AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @cq1) UNION ALL SELECT 1 AS \"Value\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"excluded_rows\" LIMIT 12500) \"count_rows\") SELECT CASE WHEN ((SELECT \"Value\" AS \"Value\" FROM \"Event_count_matches\") < 4096) THEN (SELECT \"Value\" AS \"Value\" FROM \"Event_count_matches\") WHEN ((SELECT \"Value\" AS \"Value\" FROM \"Event_count_excluded\") < 12500) THEN ((SELECT COUNT(*) AS \"Value\" FROM \"Event\") - (SELECT \"Value\" AS \"Value\" FROM \"Event_count_excluded\")) ELSE (SELECT COUNT(*) AS \"Value\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Value\", '$.System') < @cq1))) END AS \"Value\") \"o\"",
+          "bindings": [
+            {
+              "Key": "cq0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "cq1",
+              "Value": "ui consolf"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 8",
+            "MATERIALIZE Event_count_matches",
+            "CO-ROUTINE count_rows",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN count_rows",
+            "SCAN Event_count_matches",
+            "SCALAR SUBQUERY 9",
+            "SCAN Event_count_matches",
+            "SCALAR SUBQUERY 10",
+            "MATERIALIZE Event_count_excluded",
+            "CO-ROUTINE count_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN count_rows",
+            "SCAN Event_count_excluded",
+            "SCALAR SUBQUERY 11",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCALAR SUBQUERY 12",
+            "SCAN Event_count_excluded",
+            "SCALAR SUBQUERY 13",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count2.ordinary",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (WITH \"Event_count_group_0\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.MachineName') IS NULL) \"count_group_ids\" LIMIT (100000 - 0)) \"count_group_rows\"), \"Event_count_group_1\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') < @dp2) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') >= @dp3) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.AggId') IS NULL) \"count_group_ids\" LIMIT (100000 - (0 + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_0\")))) \"count_group_rows\") SELECT CASE WHEN NOT ((EXISTS (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.MachineName') >= @dp0) AND (jsonb_extract(\"Value\", '$.MachineName') < @dp1))) AND EXISTS (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.AggId') >= @dp2) AND (jsonb_extract(\"Value\", '$.AggId') < @dp3))))) THEN 0 WHEN (((0 + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_0\")) + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_1\")) < 100000) THEN ((SELECT COUNT(*) AS \"Value\" FROM \"Event\") - (SELECT COUNT(*) AS \"Value\" FROM (SELECT DISTINCT \"Id\" AS \"Id\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.MachineName') IS NULL UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') < @dp2) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') >= @dp3) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.AggId') IS NULL) \"count_excluded_ids\") \"count_excluded_unique\")) ELSE (SELECT COUNT(*) AS \"Value\" FROM (SELECT \"Event_indexed_ids\".\"Id\" AS \"Id\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.MachineName') >= @dp0) AND (jsonb_extract(\"Value\", '$.MachineName') < @dp1)) LIMIT -1) \"Event_indexed_ids\" WHERE \"Event_indexed_ids\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.AggId') >= @dp2) AND (jsonb_extract(\"Value\", '$.AggId') < @dp3)))) \"count_indexed_ids\") END AS \"Value\") \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": "NOD"
+            },
+            {
+              "Key": "dp1",
+              "Value": "NOE"
+            },
+            {
+              "Key": "dp2",
+              "Value": "AB"
+            },
+            {
+              "Key": "dp3",
+              "Value": "AC"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 12",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>? AND <expr><?)",
+            "SCALAR SUBQUERY 13",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>? AND <expr><?)",
+            "SCALAR SUBQUERY 14",
+            "MATERIALIZE Event_count_group_0",
+            "CO-ROUTINE count_group_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>=?)",
+            "SCAN count_group_rows",
+            "SCAN Event_count_group_0",
+            "SCALAR SUBQUERY 15",
+            "MATERIALIZE Event_count_group_1",
+            "CO-ROUTINE count_group_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 9",
+            "SCAN Event_count_group_0",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>=?)",
+            "SCAN count_group_rows",
+            "SCAN Event_count_group_1",
+            "SCALAR SUBQUERY 16",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCALAR SUBQUERY 24",
+            "CO-ROUTINE count_excluded_unique",
+            "CO-ROUTINE count_excluded_ids",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>=?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>=?)",
+            "SCAN count_excluded_ids",
+            "USE TEMP B-TREE FOR DISTINCT",
+            "SCAN count_excluded_unique",
+            "SCALAR SUBQUERY 28",
+            "CO-ROUTINE Event_indexed_ids",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>? AND <expr><?)",
+            "SCAN Event_indexed_ids",
+            "LIST SUBQUERY 26",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count2.optimized",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (WITH \"Event_count_group_0\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.MachineName') IS NULL) \"count_group_ids\" LIMIT (100000 - 0)) \"count_group_rows\"), \"Event_count_group_1\" AS MATERIALIZED (SELECT COUNT(*) AS \"Value\" FROM (SELECT 1 AS \"Value\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') < @cq2) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') >= @cq3) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.AggId') IS NULL) \"count_group_ids\" LIMIT (100000 - (0 + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_0\")))) \"count_group_rows\") SELECT CASE WHEN NOT ((EXISTS (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.MachineName') >= @cq0) AND (jsonb_extract(\"Value\", '$.MachineName') < @cq1))) AND EXISTS (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.AggId') >= @cq2) AND (jsonb_extract(\"Value\", '$.AggId') < @cq3))))) THEN 0 WHEN (((0 + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_0\")) + (SELECT \"Value\" AS \"Value\" FROM \"Event_count_group_1\")) < 100000) THEN ((SELECT COUNT(*) AS \"Value\" FROM \"Event\") - (SELECT COUNT(*) AS \"Value\" FROM (SELECT DISTINCT \"Id\" AS \"Id\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.MachineName') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.MachineName') IS NULL UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') < @cq2) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.AggId') >= @cq3) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.AggId') IS NULL) \"count_excluded_ids\") \"count_excluded_unique\")) ELSE (SELECT COUNT(*) AS \"Value\" FROM (SELECT \"Event_indexed_ids\".\"Id\" AS \"Id\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.MachineName') >= @cq0) AND (jsonb_extract(\"Value\", '$.MachineName') < @cq1)) LIMIT -1) \"Event_indexed_ids\" WHERE \"Event_indexed_ids\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.AggId') >= @cq2) AND (jsonb_extract(\"Value\", '$.AggId') < @cq3)))) \"count_indexed_ids\") END AS \"Value\") \"o\"",
+          "bindings": [
+            {
+              "Key": "cq0",
+              "Value": "NOD"
+            },
+            {
+              "Key": "cq1",
+              "Value": "NOE"
+            },
+            {
+              "Key": "cq2",
+              "Value": "AB"
+            },
+            {
+              "Key": "cq3",
+              "Value": "AC"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 12",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>? AND <expr><?)",
+            "SCALAR SUBQUERY 13",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>? AND <expr><?)",
+            "SCALAR SUBQUERY 14",
+            "MATERIALIZE Event_count_group_0",
+            "CO-ROUTINE count_group_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>=?)",
+            "SCAN count_group_rows",
+            "SCAN Event_count_group_0",
+            "SCALAR SUBQUERY 15",
+            "MATERIALIZE Event_count_group_1",
+            "CO-ROUTINE count_group_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 9",
+            "SCAN Event_count_group_0",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>=?)",
+            "SCAN count_group_rows",
+            "SCAN Event_count_group_1",
+            "SCALAR SUBQUERY 16",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCALAR SUBQUERY 24",
+            "CO-ROUTINE count_excluded_unique",
+            "CO-ROUTINE count_excluded_ids",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>=?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>=?)",
+            "SCAN count_excluded_ids",
+            "USE TEMP B-TREE FOR DISTINCT",
+            "SCAN count_excluded_unique",
+            "SCALAR SUBQUERY 28",
+            "CO-ROUTINE Event_indexed_ids",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueMachineName (<expr>>? AND <expr><?)",
+            "SCAN Event_indexed_ids",
+            "LIST SUBQUERY 26",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueAggId (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count3.ordinary",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (SELECT COUNT(*) AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Event\".\"Value\", '$.Tags') = @dp0)) \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": "NOK"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN Event",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Count3.optimized",
+          "sql": "SELECT -1 AS \"Id\", \"Value\" AS \"ValueJSON\" FROM (SELECT COUNT(*) AS \"Value\" FROM \"Event\" WHERE (jsonb_extract(\"Event\".\"Value\", '$.Tags') = @cq0)) \"o\"",
+          "bindings": [
+            {
+              "Key": "cq0",
+              "Value": "NOK"
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "SCAN Event",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "Page0.ordinary",
+          "sql": "SELECT \"Id\", json_extract((SELECT \"o_value\".\"Value\" FROM \"Event\" AS \"o_value\" WHERE (\"o_value\".\"Id\" = \"o\".\"Id\")), '$') AS \"ValueJSON\" FROM (WITH \"Event_page_window\" AS MATERIALIZED (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) THEN 4096 ELSE 0 END), \"Event_page_hits\" AS MATERIALIZED (SELECT \"Event_page_window\".\"Id\" AS \"Id\", \"Event_page_window\".\"ord0\" AS \"ord0\" FROM \"Event_page_window\" WHERE EXISTS (SELECT 1 AS \"present\" FROM \"Event\" WHERE ((\"Event\".\"Id\" = \"Event_page_window\".\"Id\") AND ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)))) ORDER BY \"Event_page_window\".\"ord0\" DESC LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) THEN (@dp3 + @dp2) ELSE 0 END), \"Event_page_state\" AS MATERIALIZED (SELECT ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) AND ((SELECT COUNT(*) AS \"count\" FROM \"Event_page_hits\") >= (@dp3 + @dp2))) AS \"enough\"), \"Event_page_fallback\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE NOT (\"Event_page_state\".\"enough\")), \"Event_page_size\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM \"Event_page_fallback\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)) LIMIT CASE WHEN ((@dp2 > 0) AND (@dp3 >= 0)) THEN 12500 ELSE 0 END) \"Event_page_count_rows\"), \"Event_page_sort\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE (NOT (\"Event_page_state\".\"enough\") AND NOT ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500))))), \"Event_page_excluded_count\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"Event_excluded_ids\" LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) THEN 12500 ELSE 0 END) \"Event_excluded_rows\") SELECT \"Event_page_result\".\"Id\" AS \"Id\", \"Event_page_result\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_success\".\"Id\" AS \"Id\", \"Event_page_success\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_hits\".\"Id\" AS \"Id\", \"Event_page_hits\".\"ord0\" AS \"ord0\" FROM \"Event_page_hits\" CROSS JOIN \"Event_page_state\" WHERE \"Event_page_state\".\"enough\" ORDER BY \"Event_page_hits\".\"ord0\" DESC LIMIT @dp2 OFFSET @dp3) \"Event_page_success\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE NOT (\"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL)) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)) THEN @dp2 ELSE 0 END OFFSET @dp3) \"Event_page_membership\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE \"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Value\", '$.System') < @dp1))) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND NOT (((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)))) THEN @dp2 ELSE 0 END OFFSET @dp3) \"Event_page_membership\" UNION ALL SELECT \"Event_page_retry\".\"Id\" AS \"Id\", \"Event_page_retry\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event_page_sort\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)) ORDER BY jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') DESC LIMIT @dp2 OFFSET @dp3) \"Event_page_retry_ids\" CROSS JOIN \"Event\" WHERE (\"Event_page_retry_ids\".\"Id\" = \"Event\".\"Id\")) \"Event_page_retry\") \"Event_page_result\" ORDER BY \"Event_page_result\".\"ord0\" DESC) \"o\" ORDER BY \"o\".\"ord0\" DESC",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "dp1",
+              "Value": "ui consolf"
+            },
+            {
+              "Key": "dp2",
+              "Value": 100
+            },
+            {
+              "Key": "dp3",
+              "Value": 0
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE Event_page_result",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "CO-ROUTINE Event_page_success",
+            "MATERIALIZE Event_page_hits",
+            "MATERIALIZE Event_page_window",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCAN Event_page_window",
+            "SEARCH Event EXISTS USING INTEGER PRIMARY KEY (rowid=?)",
+            "MATERIALIZE Event_page_state",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 5",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_state",
+            "SCAN Event_page_success",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 24",
+            "MATERIALIZE Event_page_size",
+            "CO-ROUTINE Event_page_count_rows",
+            "MATERIALIZE Event_page_fallback",
+            "SCAN Event_page_state",
+            "SCAN Event_page_fallback",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN Event_page_count_rows",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 25",
+            "MATERIALIZE Event_page_excluded_count",
+            "CO-ROUTINE Event_excluded_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 15",
+            "SCAN Event_page_size",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN Event_excluded_rows",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 23",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 30",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 31",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 32",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 29",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_retry_ids",
+            "MATERIALIZE Event_page_sort",
+            "SCAN Event_page_state",
+            "SCALAR SUBQUERY 10",
+            "SCAN Event_page_size",
+            "SCAN Event_page_sort",
+            "SEARCH Event USING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "USE TEMP B-TREE FOR ORDER BY",
+            "SCAN Event_page_retry_ids",
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)",
+            "SCAN Event_page_result",
+            "CORRELATED SCALAR SUBQUERY 1",
+            "SEARCH o_value USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        },
+        {
+          "name": "Page0.optimized",
+          "sql": "SELECT \"Id\", json_extract((SELECT \"o_value\".\"Value\" FROM \"Event\" AS \"o_value\" WHERE (\"o_value\".\"Id\" = \"o\".\"Id\")), '$') AS \"ValueJSON\" FROM (WITH \"Event_page_window\" AS MATERIALIZED (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) THEN 4096 ELSE 0 END), \"Event_page_hits\" AS MATERIALIZED (SELECT \"Event_page_window\".\"Id\" AS \"Id\", \"Event_page_window\".\"ord0\" AS \"ord0\" FROM \"Event_page_window\" WHERE EXISTS (SELECT 1 AS \"present\" FROM \"Event\" WHERE ((\"Event\".\"Id\" = \"Event_page_window\".\"Id\") AND ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)))) ORDER BY \"Event_page_window\".\"ord0\" DESC LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) THEN (@cq2 + @dp0) ELSE 0 END), \"Event_page_state\" AS MATERIALIZED (SELECT ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) AND ((SELECT COUNT(*) AS \"count\" FROM \"Event_page_hits\") >= (@cq2 + @dp0))) AS \"enough\"), \"Event_page_fallback\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE NOT (\"Event_page_state\".\"enough\")), \"Event_page_size\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM \"Event_page_fallback\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)) LIMIT CASE WHEN ((@dp0 > 0) AND (@cq2 >= 0)) THEN 12500 ELSE 0 END) \"Event_page_count_rows\"), \"Event_page_sort\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE (NOT (\"Event_page_state\".\"enough\") AND NOT ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500))))), \"Event_page_excluded_count\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"Event_excluded_ids\" LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) THEN 12500 ELSE 0 END) \"Event_excluded_rows\") SELECT \"Event_page_result\".\"Id\" AS \"Id\", \"Event_page_result\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_success\".\"Id\" AS \"Id\", \"Event_page_success\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_hits\".\"Id\" AS \"Id\", \"Event_page_hits\".\"ord0\" AS \"ord0\" FROM \"Event_page_hits\" CROSS JOIN \"Event_page_state\" WHERE \"Event_page_state\".\"enough\" ORDER BY \"Event_page_hits\".\"ord0\" DESC LIMIT @dp0 OFFSET @cq2) \"Event_page_success\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE NOT (\"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL)) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)) THEN @dp0 ELSE 0 END OFFSET @cq2) \"Event_page_membership\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE \"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Value\", '$.System') < @cq1))) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND NOT (((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)))) THEN @dp0 ELSE 0 END OFFSET @cq2) \"Event_page_membership\" UNION ALL SELECT \"Event_page_retry\".\"Id\" AS \"Id\", \"Event_page_retry\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event_page_sort\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)) ORDER BY jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') DESC LIMIT @dp0 OFFSET @cq2) \"Event_page_retry_ids\" CROSS JOIN \"Event\" WHERE (\"Event_page_retry_ids\".\"Id\" = \"Event\".\"Id\")) \"Event_page_retry\") \"Event_page_result\" ORDER BY \"Event_page_result\".\"ord0\" DESC) \"o\" ORDER BY \"o\".\"ord0\" DESC",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": 100
+            },
+            {
+              "Key": "cq0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "cq1",
+              "Value": "ui consolf"
+            },
+            {
+              "Key": "cq2",
+              "Value": 0
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE Event_page_result",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "CO-ROUTINE Event_page_success",
+            "MATERIALIZE Event_page_hits",
+            "MATERIALIZE Event_page_window",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCAN Event_page_window",
+            "SEARCH Event EXISTS USING INTEGER PRIMARY KEY (rowid=?)",
+            "MATERIALIZE Event_page_state",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 5",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_state",
+            "SCAN Event_page_success",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 24",
+            "MATERIALIZE Event_page_size",
+            "CO-ROUTINE Event_page_count_rows",
+            "MATERIALIZE Event_page_fallback",
+            "SCAN Event_page_state",
+            "SCAN Event_page_fallback",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN Event_page_count_rows",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 25",
+            "MATERIALIZE Event_page_excluded_count",
+            "CO-ROUTINE Event_excluded_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 15",
+            "SCAN Event_page_size",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN Event_excluded_rows",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 23",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 30",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 31",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 32",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 29",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_retry_ids",
+            "MATERIALIZE Event_page_sort",
+            "SCAN Event_page_state",
+            "SCALAR SUBQUERY 10",
+            "SCAN Event_page_size",
+            "SCAN Event_page_sort",
+            "SEARCH Event USING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "USE TEMP B-TREE FOR ORDER BY",
+            "SCAN Event_page_retry_ids",
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)",
+            "SCAN Event_page_result",
+            "CORRELATED SCALAR SUBQUERY 1",
+            "SEARCH o_value USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        },
+        {
+          "name": "Page5000.ordinary",
+          "sql": "SELECT \"Id\", json_extract((SELECT \"o_value\".\"Value\" FROM \"Event\" AS \"o_value\" WHERE (\"o_value\".\"Id\" = \"o\".\"Id\")), '$') AS \"ValueJSON\" FROM (WITH \"Event_page_window\" AS MATERIALIZED (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) THEN 4096 ELSE 0 END), \"Event_page_hits\" AS MATERIALIZED (SELECT \"Event_page_window\".\"Id\" AS \"Id\", \"Event_page_window\".\"ord0\" AS \"ord0\" FROM \"Event_page_window\" WHERE EXISTS (SELECT 1 AS \"present\" FROM \"Event\" WHERE ((\"Event\".\"Id\" = \"Event_page_window\".\"Id\") AND ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)))) ORDER BY \"Event_page_window\".\"ord0\" DESC LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) THEN (@dp3 + @dp2) ELSE 0 END), \"Event_page_state\" AS MATERIALIZED (SELECT ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((@dp3 + @dp2) <= 4096)) AND ((SELECT COUNT(*) AS \"count\" FROM \"Event_page_hits\") >= (@dp3 + @dp2))) AS \"enough\"), \"Event_page_fallback\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE NOT (\"Event_page_state\".\"enough\")), \"Event_page_size\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM \"Event_page_fallback\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)) LIMIT CASE WHEN ((@dp2 > 0) AND (@dp3 >= 0)) THEN 12500 ELSE 0 END) \"Event_page_count_rows\"), \"Event_page_sort\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE (NOT (\"Event_page_state\".\"enough\") AND NOT ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500))))), \"Event_page_excluded_count\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"Event_excluded_ids\" LIMIT CASE WHEN (((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) THEN 12500 ELSE 0 END) \"Event_excluded_rows\") SELECT \"Event_page_result\".\"Id\" AS \"Id\", \"Event_page_result\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_success\".\"Id\" AS \"Id\", \"Event_page_success\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_hits\".\"Id\" AS \"Id\", \"Event_page_hits\".\"ord0\" AS \"ord0\" FROM \"Event_page_hits\" CROSS JOIN \"Event_page_state\" WHERE \"Event_page_state\".\"enough\" ORDER BY \"Event_page_hits\".\"ord0\" DESC LIMIT @dp2 OFFSET @dp3) \"Event_page_success\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE NOT (\"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @dp0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @dp1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL)) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)) THEN @dp2 ELSE 0 END OFFSET @dp3) \"Event_page_membership\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE \"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Value\", '$.System') < @dp1))) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND NOT (((((@dp2 > 0) AND (@dp3 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)))) THEN @dp2 ELSE 0 END OFFSET @dp3) \"Event_page_membership\" UNION ALL SELECT \"Event_page_retry\".\"Id\" AS \"Id\", \"Event_page_retry\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event_page_sort\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @dp0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @dp1)) ORDER BY jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') DESC LIMIT @dp2 OFFSET @dp3) \"Event_page_retry_ids\" CROSS JOIN \"Event\" WHERE (\"Event_page_retry_ids\".\"Id\" = \"Event\".\"Id\")) \"Event_page_retry\") \"Event_page_result\" ORDER BY \"Event_page_result\".\"ord0\" DESC) \"o\" ORDER BY \"o\".\"ord0\" DESC",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "dp1",
+              "Value": "ui consolf"
+            },
+            {
+              "Key": "dp2",
+              "Value": 100
+            },
+            {
+              "Key": "dp3",
+              "Value": 5000
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE Event_page_result",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "CO-ROUTINE Event_page_success",
+            "MATERIALIZE Event_page_hits",
+            "MATERIALIZE Event_page_window",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCAN Event_page_window",
+            "SEARCH Event EXISTS USING INTEGER PRIMARY KEY (rowid=?)",
+            "MATERIALIZE Event_page_state",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 5",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_state",
+            "SCAN Event_page_success",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 24",
+            "MATERIALIZE Event_page_size",
+            "CO-ROUTINE Event_page_count_rows",
+            "MATERIALIZE Event_page_fallback",
+            "SCAN Event_page_state",
+            "SCAN Event_page_fallback",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN Event_page_count_rows",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 25",
+            "MATERIALIZE Event_page_excluded_count",
+            "CO-ROUTINE Event_excluded_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 15",
+            "SCAN Event_page_size",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN Event_excluded_rows",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 23",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 30",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 31",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 32",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 29",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_retry_ids",
+            "MATERIALIZE Event_page_sort",
+            "SCAN Event_page_state",
+            "SCALAR SUBQUERY 10",
+            "SCAN Event_page_size",
+            "SCAN Event_page_sort",
+            "SEARCH Event USING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "USE TEMP B-TREE FOR ORDER BY",
+            "SCAN Event_page_retry_ids",
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)",
+            "SCAN Event_page_result",
+            "CORRELATED SCALAR SUBQUERY 1",
+            "SEARCH o_value USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        },
+        {
+          "name": "Page5000.optimized",
+          "sql": "SELECT \"Id\", json_extract((SELECT \"o_value\".\"Value\" FROM \"Event\" AS \"o_value\" WHERE (\"o_value\".\"Id\" = \"o\".\"Id\")), '$') AS \"ValueJSON\" FROM (WITH \"Event_page_window\" AS MATERIALIZED (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) THEN 4096 ELSE 0 END), \"Event_page_hits\" AS MATERIALIZED (SELECT \"Event_page_window\".\"Id\" AS \"Id\", \"Event_page_window\".\"ord0\" AS \"ord0\" FROM \"Event_page_window\" WHERE EXISTS (SELECT 1 AS \"present\" FROM \"Event\" WHERE ((\"Event\".\"Id\" = \"Event_page_window\".\"Id\") AND ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)))) ORDER BY \"Event_page_window\".\"ord0\" DESC LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) THEN (@cq2 + @dp0) ELSE 0 END), \"Event_page_state\" AS MATERIALIZED (SELECT ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((@cq2 + @dp0) <= 4096)) AND ((SELECT COUNT(*) AS \"count\" FROM \"Event_page_hits\") >= (@cq2 + @dp0))) AS \"enough\"), \"Event_page_fallback\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE NOT (\"Event_page_state\".\"enough\")), \"Event_page_size\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM \"Event_page_fallback\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)) LIMIT CASE WHEN ((@dp0 > 0) AND (@cq2 >= 0)) THEN 12500 ELSE 0 END) \"Event_page_count_rows\"), \"Event_page_sort\" AS MATERIALIZED (SELECT 1 AS \"enabled\" FROM \"Event_page_state\" WHERE (NOT (\"Event_page_state\".\"enough\") AND NOT ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500))))), \"Event_page_excluded_count\" AS MATERIALIZED (SELECT COUNT(*) AS \"count\" FROM (SELECT 1 AS \"present\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL) \"Event_excluded_ids\" LIMIT CASE WHEN (((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) THEN 12500 ELSE 0 END) \"Event_excluded_rows\") SELECT \"Event_page_result\".\"Id\" AS \"Id\", \"Event_page_result\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_success\".\"Id\" AS \"Id\", \"Event_page_success\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_hits\".\"Id\" AS \"Id\", \"Event_page_hits\".\"ord0\" AS \"ord0\" FROM \"Event_page_hits\" CROSS JOIN \"Event_page_state\" WHERE \"Event_page_state\".\"enough\" ORDER BY \"Event_page_hits\".\"ord0\" DESC LIMIT @dp0 OFFSET @cq2) \"Event_page_success\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE NOT (\"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') < @cq0) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE (jsonb_extract(\"Value\", '$.System') >= @cq1) UNION ALL SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE jsonb_extract(\"Value\", '$.System') IS NULL)) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)) THEN @dp0 ELSE 0 END OFFSET @cq2) \"Event_page_membership\" UNION ALL SELECT \"Event_page_membership\".\"Id\" AS \"Id\", \"Event_page_membership\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event_page_ordered\".\"Id\" AS \"Id\", \"Event_page_ordered\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.UnixTimestamp') DESC LIMIT -1) \"Event_page_ordered\" WHERE \"Event_page_ordered\".\"Id\" IN (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event\" WHERE ((jsonb_extract(\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Value\", '$.System') < @cq1))) ORDER BY \"Event_page_ordered\".\"ord0\" DESC LIMIT CASE WHEN ((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND NOT (((((@dp0 > 0) AND (@cq2 >= 0)) AND ((SELECT \"Event_page_size\".\"count\" AS \"count\" FROM \"Event_page_size\") >= 12500)) AND ((SELECT \"Event_page_excluded_count\".\"count\" AS \"count\" FROM \"Event_page_excluded_count\") < 12500)))) THEN @dp0 ELSE 0 END OFFSET @cq2) \"Event_page_membership\" UNION ALL SELECT \"Event_page_retry\".\"Id\" AS \"Id\", \"Event_page_retry\".\"ord0\" AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\", jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') AS \"ord0\" FROM (SELECT \"Event\".\"Id\" AS \"Id\" FROM \"Event_page_sort\" CROSS JOIN \"Event\" WHERE ((jsonb_extract(\"Event\".\"Value\", '$.System') >= @cq0) AND (jsonb_extract(\"Event\".\"Value\", '$.System') < @cq1)) ORDER BY jsonb_extract(\"Event\".\"Value\", '$.UnixTimestamp') DESC LIMIT @dp0 OFFSET @cq2) \"Event_page_retry_ids\" CROSS JOIN \"Event\" WHERE (\"Event_page_retry_ids\".\"Id\" = \"Event\".\"Id\")) \"Event_page_retry\") \"Event_page_result\" ORDER BY \"Event_page_result\".\"ord0\" DESC) \"o\" ORDER BY \"o\".\"ord0\" DESC",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": 100
+            },
+            {
+              "Key": "cq0",
+              "Value": "ui console"
+            },
+            {
+              "Key": "cq1",
+              "Value": "ui consolf"
+            },
+            {
+              "Key": "cq2",
+              "Value": 5000
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE Event_page_result",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "CO-ROUTINE Event_page_success",
+            "MATERIALIZE Event_page_hits",
+            "MATERIALIZE Event_page_window",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCAN Event_page_window",
+            "SEARCH Event EXISTS USING INTEGER PRIMARY KEY (rowid=?)",
+            "MATERIALIZE Event_page_state",
+            "SCAN CONSTANT ROW",
+            "SCALAR SUBQUERY 5",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_hits",
+            "SCAN Event_page_state",
+            "SCAN Event_page_success",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 24",
+            "MATERIALIZE Event_page_size",
+            "CO-ROUTINE Event_page_count_rows",
+            "MATERIALIZE Event_page_fallback",
+            "SCAN Event_page_state",
+            "SCAN Event_page_fallback",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "SCAN Event_page_count_rows",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 25",
+            "MATERIALIZE Event_page_excluded_count",
+            "CO-ROUTINE Event_excluded_rows",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SCALAR SUBQUERY 15",
+            "SCAN Event_page_size",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "SCAN Event_excluded_rows",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 23",
+            "COMPOUND QUERY",
+            "LEFT-MOST SUBQUERY",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr><?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>?)",
+            "CREATE BLOOM FILTER",
+            "UNION ALL",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>=?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_membership",
+            "CO-ROUTINE Event_page_ordered",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUnixTimestamp",
+            "SCALAR SUBQUERY 30",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 31",
+            "SCAN Event_page_size",
+            "SCALAR SUBQUERY 32",
+            "SCAN Event_page_excluded_count",
+            "SCAN Event_page_ordered",
+            "LIST SUBQUERY 29",
+            "SEARCH Event USING COVERING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "CREATE BLOOM FILTER",
+            "SCAN Event_page_membership",
+            "UNION ALL",
+            "CO-ROUTINE Event_page_retry_ids",
+            "MATERIALIZE Event_page_sort",
+            "SCAN Event_page_state",
+            "SCALAR SUBQUERY 10",
+            "SCAN Event_page_size",
+            "SCAN Event_page_sort",
+            "SEARCH Event USING INDEX Event_index_jsonb_extractValueSystem (<expr>>? AND <expr><?)",
+            "USE TEMP B-TREE FOR ORDER BY",
+            "SCAN Event_page_retry_ids",
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)",
+            "SCAN Event_page_result",
+            "CORRELATED SCALAR SUBQUERY 1",
+            "SEARCH o_value USING INTEGER PRIMARY KEY (rowid=?)",
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        },
+        {
+          "name": "Point.ordinary",
+          "sql": "SELECT Id, json_quote(Value) as ValueJSON FROM \"Event\" WHERE Id = @id LIMIT 1",
+          "bindings": [
+            {
+              "Key": "id",
+              "Value": 1
+            }
+          ],
+          "plan": [
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)"
+          ]
+        },
+        {
+          "name": "Point.optimized",
+          "sql": "SELECT \"Id\", json_extract(\"Value\", '$') AS \"ValueJSON\" FROM (SELECT \"Event\".\"Id\", \"Event\".\"Value\" FROM \"Event\" WHERE (\"Id\" = @cq0) LIMIT @dp0) \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": 2
+            },
+            {
+              "Key": "cq0",
+              "Value": 1
+            }
+          ],
+          "plan": [
+            "SEARCH Event USING INTEGER PRIMARY KEY (rowid=?)"
+          ]
+        },
+        {
+          "name": "GroupBy.ordinary",
+          "sql": "SELECT \"Id\", json_extract(\"Value\", '$') AS \"ValueJSON\" FROM (SELECT -1 AS \"Id\", json_object('Key', SUBSTR(\"Event_group_input\".\"key0\", (@dp0 + 1), @dp1), 'N', COUNT(*)) AS \"Value\" FROM (SELECT jsonb_extract(\"Value\", '$.Username') AS \"key0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.Username') ASC LIMIT -1) \"Event_group_input\" GROUP BY SUBSTR(\"Event_group_input\".\"key0\", (@dp0 + 1), @dp1)) \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": 0
+            },
+            {
+              "Key": "dp1",
+              "Value": 1
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "CO-ROUTINE Event_group_input",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCAN Event_group_input",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "SCAN o"
+          ]
+        },
+        {
+          "name": "GroupBy.optimized",
+          "sql": "SELECT \"Id\", json_extract(\"Value\", '$') AS \"ValueJSON\" FROM (SELECT -1 AS \"Id\", json_object('Key', SUBSTR(\"Event_group_input\".\"key0\", (@dp0 + 1), @dp1), 'N', COUNT(*)) AS \"Value\" FROM (SELECT jsonb_extract(\"Value\", '$.Username') AS \"key0\" FROM \"Event\" ORDER BY jsonb_extract(\"Value\", '$.Username') ASC LIMIT -1) \"Event_group_input\" GROUP BY SUBSTR(\"Event_group_input\".\"key0\", (@dp0 + 1), @dp1)) \"o\"",
+          "bindings": [
+            {
+              "Key": "dp0",
+              "Value": 0
+            },
+            {
+              "Key": "dp1",
+              "Value": 1
+            }
+          ],
+          "plan": [
+            "CO-ROUTINE o",
+            "CO-ROUTINE Event_group_input",
+            "SCAN Event USING COVERING INDEX Event_index_jsonb_extractValueUsername",
+            "SCAN Event_group_input",
+            "USE TEMP B-TREE FOR GROUP BY",
+            "SCAN o"
+          ]
+        }
+      ]
+    }
+  ],
+  "mediansMs": {
+    "Count0.ordinary": 0.36665000000000003,
+    "Count0.optimized": 0.20379999999999998,
+    "Count1.ordinary": 3.1731,
+    "Count1.optimized": 2.9691,
+    "Count2.ordinary": 38.83125,
+    "Count2.optimized": 38.5633,
+    "Count3.ordinary": 101.30654999999999,
+    "Count3.optimized": 101.10845,
+    "Page0.ordinary": 6.00485,
+    "Page0.optimized": 5.6358999999999995,
+    "Page5000.ordinary": 14.82205,
+    "Page5000.optimized": 14.11945,
+    "Sequential10Pages.ordinary": 65.655,
+    "Sequential10Pages.optimized": 76.49350000000001,
+    "Random10Pages.ordinary": 202.50645,
+    "Random10Pages.optimized": 199.8871,
+    "Point1000.ordinary": 10.30235,
+    "Point1000.optimized": 22.4787,
+    "GroupBy.ordinary": 62.1379,
+    "GroupBy.optimized": 61.94445,
+    "Concurrent4x50.ordinary": 145.505,
+    "Concurrent4x50.optimized": 142.5494,
+    "Write200Files": 76.5699,
+    "Read200x1KB": 6.7981,
+    "RandomRead200x1KB.ordinary": 7.0251,
+    "RandomRead200x1KB.optimized": 7.1182,
+    "FileEditRange": 0.878,
+    "FileExtendGap": 0.61185,
+    "FileGrow": 0.4984,
+    "FileTruncate": 0.73695,
+    "ComplexNativeUpdate": 56.9801,
+    "IndexedTagCount.ordinary": 2.9837,
+    "IndexedTagCount.optimized": 2.63445,
+    "Insert200000": 2269.7497000000003,
+    "Prepare": 137.2004,
+    "Index": 722.7885
+  }
+}

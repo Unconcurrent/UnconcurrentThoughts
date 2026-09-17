@@ -1,0 +1,11 @@
+{
+  "id": 731,
+  "name": "Alex Rivera",
+  "email": "alex@example.com",
+  "createdAt": "2026-08-03T10:00:00Z",
+  "active": true,
+  "locale": "en-GB",
+  "phone": null,
+  "marketingConsent": false,
+  "tags": []
+}

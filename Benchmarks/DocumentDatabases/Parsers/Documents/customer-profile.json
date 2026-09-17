@@ -1,0 +1,65 @@
+{
+  "id": 732,
+  "name": {
+    "given": "Ana",
+    "family": "Martin",
+    "display": "Ana Martin"
+  },
+  "email": "ana@example.com",
+  "verified": true,
+  "createdAt": "2024-02-10T08:24:00Z",
+  "lastSeenAt": "2026-09-17T11:27:35Z",
+  "locale": "ro-MD",
+  "timeZone": "Europe/Chisinau",
+  "addresses": [
+    {
+      "label": "home",
+      "street": "Example Street 12",
+      "city": "Chișinău",
+      "postalCode": "MD-2001",
+      "country": "MD",
+      "default": true
+    },
+    {
+      "label": "office",
+      "street": "Sample Avenue 8",
+      "city": "București",
+      "postalCode": "010101",
+      "country": "RO",
+      "default": false
+    }
+  ],
+  "preferences": {
+    "theme": "dark",
+    "currency": "EUR",
+    "notifications": {
+      "email": true,
+      "sms": false,
+      "push": true
+    },
+    "interests": [
+      "photography",
+      "travel",
+      "cooking"
+    ]
+  },
+  "loyalty": {
+    "tier": "silver",
+    "points": 1250,
+    "expiresAt": null
+  },
+  "contacts": [
+    {
+      "kind": "email",
+      "value": "ana@example.com",
+      "primary": true
+    }
+  ],
+  "customFields": {
+    "company": "Example Studio",
+    "jobTitle": "Designer",
+    "website": "https://example.com/studio"
+  },
+  "bio": "Designer working with print and digital products. Languages: română, English, français.",
+  "disabledAt": null
+}

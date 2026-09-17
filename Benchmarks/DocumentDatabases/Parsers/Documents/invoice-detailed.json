@@ -1,0 +1,91 @@
+{
+  "id": "INV-2026-0143",
+  "number": 143,
+  "customerId": 732,
+  "issuedAt": "2026-09-10",
+  "dueAt": "2026-10-10",
+  "currency": "EUR",
+  "status": "partially-paid",
+  "seller": {
+    "name": "Example Services",
+    "address": {
+      "street": "Sample Road 5",
+      "city": "Dublin",
+      "country": "IE"
+    },
+    "taxId": "EXAMPLE-SELLER"
+  },
+  "buyer": {
+    "name": "Example Studio",
+    "address": {
+      "street": "Example Street 12",
+      "city": "Chișinău",
+      "country": "MD"
+    },
+    "taxId": null
+  },
+  "lines": [
+    {
+      "id": 1,
+      "description": "Design consultation",
+      "quantity": 2,
+      "unit": "hour",
+      "unitPrice": 50,
+      "taxRate": 0.2,
+      "net": 100,
+      "tax": 20
+    },
+    {
+      "id": 2,
+      "description": "Print layout",
+      "quantity": 1,
+      "unit": "project",
+      "unitPrice": 80,
+      "taxRate": 0.2,
+      "net": 80,
+      "tax": 16
+    },
+    {
+      "id": 3,
+      "description": "Image preparation",
+      "quantity": 3,
+      "unit": "image",
+      "unitPrice": 20,
+      "taxRate": 0.2,
+      "net": 60,
+      "tax": 12
+    }
+  ],
+  "subtotal": 240,
+  "discount": 0,
+  "taxBreakdown": [
+    {
+      "rate": 0.2,
+      "taxableAmount": 240,
+      "amount": 48
+    }
+  ],
+  "total": 288,
+  "payments": [
+    {
+      "reference": "PAY-0143-1",
+      "date": "2026-09-12",
+      "method": "bank-transfer",
+      "amount": 150
+    }
+  ],
+  "balanceDue": 138,
+  "attachments": [
+    {
+      "name": "statement.pdf",
+      "contentType": "application/pdf",
+      "fileId": "file-143"
+    }
+  ],
+  "notes": "Please include the invoice number with your payment.\nThank you for your business.",
+  "reminders": {
+    "enabled": true,
+    "lastSentAt": null,
+    "nextSendAt": "2026-10-11T08:00:00Z"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "INV-2026-0142",
+  "customerId": 731,
+  "issuedAt": "2026-09-01",
+  "dueAt": "2026-09-15",
+  "currency": "EUR",
+  "status": "paid",
+  "lines": [
+    {
+      "description": "Monthly subscription",
+      "quantity": 1,
+      "unitPrice": 100,
+      "taxRate": 0.2,
+      "net": 100,
+      "tax": 20
+    }
+  ],
+  "subtotal": 100,
+  "tax": 20,
+  "total": 120,
+  "paidAt": "2026-09-03T09:00:00Z",
+  "notes": null
+}

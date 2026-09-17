@@ -1,0 +1,75 @@
+{
+  "id": 10483,
+  "customerId": 732,
+  "status": "delivered",
+  "createdAt": "2026-09-14T09:12:31Z",
+  "updatedAt": "2026-09-17T15:42:00Z",
+  "currency": "EUR",
+  "customer": {
+    "name": "Ana Martin",
+    "email": "ana@example.com"
+  },
+  "items": [
+    {
+      "productId": 42,
+      "sku": "KEY-104-BLK",
+      "name": "Keyboard",
+      "quantity": 1,
+      "unitPrice": 59.9,
+      "discount": 0,
+      "taxRate": 0.2
+    },
+    {
+      "productId": 87,
+      "sku": "CBL-USB-2M",
+      "name": "USB cable",
+      "quantity": 2,
+      "unitPrice": 14.9,
+      "discount": 0,
+      "taxRate": 0.2
+    }
+  ],
+  "subtotal": 89.7,
+  "shipping": 5,
+  "total": 94.7,
+  "shippingAddress": {
+    "recipient": "Ana Martin",
+    "street": "Example Street 12",
+    "city": "Chișinău",
+    "postalCode": "MD-2001",
+    "country": "MD",
+    "instructions": "Ring the bell marked “Office”."
+  },
+  "payment": {
+    "method": "card",
+    "status": "captured",
+    "amount": 94.7,
+    "reference": "payment-10483"
+  },
+  "shipment": {
+    "carrier": "Example Parcel",
+    "trackingNumber": "TRACK-10483",
+    "shippedAt": "2026-09-15T08:00:00Z",
+    "deliveredAt": "2026-09-17T15:40:00Z"
+  },
+  "history": [
+    {
+      "status": "paid",
+      "at": "2026-09-14T09:13:00Z"
+    },
+    {
+      "status": "shipped",
+      "at": "2026-09-15T08:00:00Z"
+    },
+    {
+      "status": "delivered",
+      "at": "2026-09-17T15:40:00Z"
+    }
+  ],
+  "tags": [
+    "online",
+    "returning-customer"
+  ],
+  "gift": false,
+  "cancelledAt": null
+}

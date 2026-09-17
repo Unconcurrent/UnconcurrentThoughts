@@ -24,6 +24,12 @@
     <None Include="Articles\CommonUnderground\images\Screenshot_20260706_151651.q40.avif" />
     <None Include="Articles\CommonUnderground\images\Screenshot_20260710_222611.q40.avif" />
     <Compile Include="Articles\ArticleCommonUnderground.fsx" />
+    <Compile Include="Articles\ArticleCommonUndergroundII.fsx" />
+    <None Include="Articles\CommonUndergroundII\ARTICLE.md" />
+    <Compile Include="Articles\ArticleBeatingCppWithFsharp.fsx" />
+    <None Include="Articles\BeatingCppWithFsharp\ARTICLE.md" />
+    <Compile Include="Articles\ArticleSoloDBvsLiteDBAndMongoDB.fsx" />
+    <None Include="Articles\ArticleSoloDBvsLiteDBAndMongoDB.md" />
     <None Include="Articles\ArticleSoloDBvsLiteDB.md" />
     <None Include="Articles\ArticleSoloDBOrg.md" />
     <None Include="Articles\ArticleSoloDB100.md" />

@@ -1,0 +1,20 @@
+{
+  "id": 10482,
+  "customerId": 731,
+  "status": "draft",
+  "createdAt": "2026-09-17T11:30:00Z",
+  "currency": "EUR",
+  "items": [
+    {
+      "productId": 42,
+      "name": "Keyboard",
+      "quantity": 1,
+      "unitPrice": 59.9
+    }
+  ],
+  "subtotal": 59.9,
+  "shipping": 0,
+  "total": 59.9,
+  "coupon": null,
+  "notes": null
+}
