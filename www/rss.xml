@@ -6,7 +6,19 @@
     <description>Unconcurrent's blog for in-depth technical articles, interesting libraries and general programming.</description>
     <language>en</language>
     <generator>UnconcurrentBlog</generator>
-    <lastBuildDate>Wed, 16 Sep 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 06 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Preparing SoloDB 1.4: NativeAOT, direct JSON and filesystem integration</title>
+      <link>https://unconcurrent.com/articles/SoloDB140.html</link>
+      <description>A preview of generated type operations, direct JSON conversion and transactional filesystem events and references, with practical usage and explicit limits.</description>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://unconcurrent.com/articles/SoloDB140.html</guid>
+      <category>SoloDB</category>
+      <category>Preview</category>
+      <category>NativeAOT</category>
+      <category>JSON</category>
+      <category>FileSystem</category>
+    </item>
     <item>
       <title>SoloDB vs LiteDB vs MongoDB</title>
       <link>https://unconcurrent.com/articles/SoloDBvsLiteDBAndMongoDB.html</link>

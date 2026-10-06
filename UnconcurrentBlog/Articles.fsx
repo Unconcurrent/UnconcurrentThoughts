@@ -9,6 +9,7 @@
 #load "Articles/ArticleCommonUnderground.fsx"
 #load "Articles/ArticleTypeProvider.fsx"
 #load "Articles/ArticleSoloDBvsLiteDBAndMongoDB.fsx"
+#load "Articles/ArticleSoloDB140.fsx"
 #load "Articles/ArticleSoloDB120.fsx"
 #load "Articles/ArticleSoloDB110.fsx"
 #load "Articles/ArticleSoloDBvsLiteDB.fsx"
@@ -17,6 +18,7 @@
 #endif
 
 let internal allArticles = [
+    ArticleSoloDB140.get()
     ArticleSoloDBvsLiteDBAndMongoDB.get()
     ArticleBeatingCppWithFsharp.get()
     ArticleCommonUndergroundII.get()
