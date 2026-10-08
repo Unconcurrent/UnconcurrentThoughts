@@ -1,10 +1,12 @@
 # Document database benchmark
 
-C# clients: SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB.Driver 3.11.2 against MongoDB Community 8.3.11. Read METHODOLOGY.md for the workload and measurement contract. Field labels in the recorded diagnostics are normalized to the example schema; the timing samples are unchanged.
+The historical reports use SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB.Driver 3.11.2 against MongoDB Community 8.3.11. Read METHODOLOGY.md for the workload and measurement contract. Their recorded diagnostics and timing samples remain unchanged.
 
 ## Build and run
 
 Use .NET 9 or newer and put artifacts and databases under /tmp. Restore SoloDB from NuGet after publication. For a local release candidate with the same version as a previously restored package, use an isolated package cache and NuGet source mapping that resolves SoloDB only from the candidate directory. Adding another source alone can still select the cached package. Verify that the runner output SoloDB.dll matches the DLL inside the candidate package before measuring.
+
+The project defaults to the historical SoloDB 1.3.0 package. Select another actual package with `-p:SoloDBVersion=VERSION` during restore and build. A locally prepared package is development evidence, even when its version matches a published package; it does not establish release availability.
 
 ```sh
 dotnet build DocumentDatabases.csproj -c Release --artifacts-path /tmp/document-build
@@ -30,6 +32,10 @@ done
 Each output directory must be new. The runner deletes only its own closed insertion warm-up/sample databases; the final database and JSON report remain. MongoDB insertion fixtures are similarly dropped after they are closed and no longer used. Timed writes include one committed transaction per batch/update. Reads use snapshot concern. `BENCH_MONGO_URI` can override the local replica-set address.
 
 Each report includes paired samples, managed client allocation, preparation, index build time, settings and plans. Every variant warms first and alternates execution order. Page sequences use the same deterministic offsets and return complete documents. Full document equality verifies the final update state. Compile is exercised on direct scalar counts, parameterized pages, point terminals and grouped projections.
+
+Current SoloDB plans use public `GetSQL` and `ExplainQueryPlan` for fresh page queries at offsets 0 and 5000 and the grouped projection. They describe those LINQ sources at the diagnostic phase, rather than capture statements executed by retained delegates, count terminals or `GetById`; parameter bindings are not captured. Explanation clears prepared commands and stays outside timing at the original common/compound/tag schema phases. Existing later preparation and checked warm calls remain. Historical trace-derived reports describe their original runs.
+
+`verify-retained solo` keeps its existing untimed 1,000-row value checks and then writes `diagnostics.json` with current engine settings and the public query diagnostics. It runs no timing samples. Inspect this artifact before starting a measured run.
 
 ## Additional experiments
 

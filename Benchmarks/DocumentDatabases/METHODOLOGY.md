@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Compare SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB Community 8.3.11 through C# clients. Show native ordinary calls and verified retained/tuned alternatives. No overall winner is derived from unrelated operations. Tables are regenerated from completed paired runs against the packaged candidate.
+The historical comparison uses SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB Community 8.3.11 through C# clients. A new SoloDB run selects its actual package explicitly while preserving those workloads and historical reports. Show native ordinary calls and verified retained/tuned alternatives. No overall winner is derived from unrelated operations. Tables are regenerated from completed paired runs against the packaged candidate.
 
 ## Equal requested work
 
@@ -122,13 +122,13 @@ File contracts are a capability comparison first: offset editing, resizing, spar
 
 ## Measurement procedure
 
-1. Verify calls and result contracts on a small fixture, including empty matches, fresh results after mutation, full objects and grouping. Capture statements and plans for the actual calls.
+1. Verify calls and result contracts on a small fixture, including empty matches, fresh results after mutation, full objects and grouping. Collect diagnostics only for the calls each engine exposes, with their scope stated explicitly.
 2. Prepare identical fresh datasets and the common index schema. Complete statistics maintenance and connection startup outside warm query timing. Measure setup and compilation separately.
 3. For each operation, warm both variants. Interleave ordinary and retained/tuned samples, alternating which goes first. Do not run all ordinary calls before all optimized calls.
 4. Use the same result materialization in both variants. Preserve each sample and report medians and spread. Validation and plan capture are outside timing.
 5. Run one database workload at a time. Repeat the engine order in reverse for a second block to expose order effects. No database update or added index occurs between paired read variants.
 6. Keep writes and index-tuning runs separate from paired read measurements. Do not reuse a post-update/post-index database for one variant while the other was measured beforehand.
-7. Capture SQL and bindings for SoloDB, native plans for LiteDB and actual MongoDB commands with explains. Plans support the interpretation; they do not establish which runtime branch executed.
+7. For SoloDB, use public `GetSQL` and `ExplainQueryPlan` on fresh page queries at offsets 0 and 5000 and the original grouped projection. These diagnostics do not capture count terminals, `GetById`, retained compiled execution or parameter bindings. Keep explanation and its prepared-cache clearing at the original untimed schema phases, preserving later preparation and checked warm calls. Retain native plans for LiteDB and actual MongoDB commands with explains. Historical SoloDB trace captures remain historical evidence. Plans support the interpretation; they do not establish which runtime branch executed.
 8. Treat managed client allocation as its own metric. MongoDB server memory and native allocations require separate accounting and cannot be ranked by the C# client's allocation counter.
 
 ## Table presentation
