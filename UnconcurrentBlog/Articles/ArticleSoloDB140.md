@@ -1,6 +1,6 @@
 SoloDB 1.4 is being prepared. The published package is still 1.3.0; the examples below describe the upcoming version and should be used with that version once it is released. This article is a development preview; it does not announce a published package.
 
-SoloDB is an embedded .NET document database backed by SQLite JSONB. The upcoming version adds generated type operations for NativeAOT, direct typed JSON conversion, filesystem events and references to files and directories. The same operation policies serve ordinary JIT applications, so NativeAOT support does not create a separate database implementation.
+SoloDB is an embedded .NET document database backed by SQLite JSONB. The upcoming version adds generated type operations for NativeAOT, direct typed JSON conversion, exact Decimal and BigInteger storage and queries, filesystem events and references to files and directories. The same operation policies serve ordinary JIT applications, so NativeAOT support does not create a separate database implementation.
 
 ## Generate operations for your own models
 
@@ -66,7 +66,7 @@ Keep nested Where, OrderBy and Select lambdas inside the outer CompileQuotation 
 
 Some F# union libraries require a metadata flag correction for native quotation reconstruction. The package prepares private native compiler-input copies automatically for affected unsigned libraries; original DLLs, model signatures and bodies remain unchanged. FSharp.Core is not patched. An affected signed library stops with SOLO005, while unrelated signed libraries remain supported.
 
-These package-backed checks cover JIT and linux-x64 NativeAOT. They do not promise every query, every native platform, warning-free publication or application-wide zero reflection.
+Earlier package-backed checks covered JIT and linux-x64 NativeAOT. Full and native validation of the current numerical changes remains unfinished. These checks do not promise every query, every native platform, warning-free publication or application-wide zero reflection.
 
 ## Direct JSON, with explicit ownership
 
@@ -90,6 +90,14 @@ Forward object readers convert recognized properties in input order. Each duplic
 Typed numeric conversion avoids a decimal detour for integers and floating-point values. JsonValue.Number remains decimal. F# Option uses a simple null/value format: None writes null, Some writes its payload, and null reads None. Null-bearing Some values and nested absence are not separately preserved by flat round trips. Readers also accept the Nullable-compatible HasValue/Value object form. Result keeps its union format.
 
 Internal immediate reads consume borrowed native UTF-16 where supported, while deferred and exposed-reader paths retain owning copies. Internal document writes bind an owned character-array range without a final managed JSON string. SQLite transient binding and Unicode fallbacks still copy. Returned models, strings and arrays own their storage.
+
+## Exact numbers in stored documents
+
+Typed documents store Decimal and BigInteger values as canonical comparable strings inside SQLite JSONB. Their encoding preserves numerical equality and order for comparisons and indexes. Public direct JSON still writes native numeric values. Ordinary string properties stay strings, and numerical dictionary names keep their existing format. The canonical representation preserves value rather than Decimal scale bits: 1.0 and 1.00 have the same stored value.
+
+Decimal and BigInteger queries retain exact coefficients and exponents until an operation or conversion applies its requested rounding and range rules. BigInteger values avoid a Decimal range ceiling. Decimal results retain the native Decimal domain; exact intermediates do not make every result representable. The public DecimalMath class supplies decimal square-root, logarithmic, trigonometric and related operations without first converting the operands to Double.
+
+When an existing typed collection needs numerical migration, opening it converts its declared Decimal and BigInteger values, including nested fields and collection elements, in a transaction before returning the collection. Unrelated content remains intact. A migration failure rolls back the changes and fails collection initialization. After successful migration, stored numerical readers use the canonical representation rather than retrying legacy formats during queries.
 
 ## Filesystem changes and protected references
 
