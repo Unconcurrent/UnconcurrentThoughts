@@ -83,13 +83,13 @@ int[] values = JsonValue.ParseInto<int[]>(json);
 Console.WriteLine(values.Length);
 ```
 
-The returned count identifies the written prefix of the final span. Default growth allocates managed arrays; custom growth and release callbacks retain their documented ownership obligations. Explicit Parse and Serialize tree APIs remain useful, and deliberate custom tree codecs keep their behavior through adapters.
+The returned count identifies the written prefix of the final span. Default growth allocates managed arrays; custom growth and release callbacks retain their documented ownership obligations. Explicit Parse and Serialize tree APIs remain useful. Typed JSON operations stay fixed after their first initialization.
 
-Forward object readers convert recognized properties in input order. Each duplicate converts, so an invalid earlier occurrence fails even if a later value would be valid. Setters and custom converters can run before a later malformed value or trailing input fails. Immutable constructors run after the object ends. Exceptional late runtime-type selection may replay conversion without undoing earlier effects. Tree conversion, optional wrappers, unions and directional collections retain their distinct policies.
+Forward object readers convert recognized properties in input order. Each duplicate converts, so an invalid earlier occurrence fails even if a later value would be valid. Setters can run before a later malformed value or trailing input fails. Immutable constructors run after the object ends. Exceptional late runtime-type selection may replay conversion without undoing earlier effects. Tree conversion, optional wrappers, unions and directional collections retain their distinct policies.
 
 Typed numeric conversion avoids a decimal detour for integers and floating-point values. JsonValue.Number remains decimal. F# Option uses a simple null/value format: None writes null, Some writes its payload, and null reads None. Null-bearing Some values and nested absence are not separately preserved by flat round trips. Readers also accept the Nullable-compatible HasValue/Value object form. Result keeps its union format.
 
-Internal immediate reads consume borrowed native UTF-16 where supported, while deferred and exposed-reader paths retain owning copies. Internal document writes bind an owned character-array range without a final managed JSON string. SQLite transient binding, Unicode fallbacks and diagnostic traces still copy. Returned models, strings and arrays own their storage.
+Internal immediate reads consume borrowed native UTF-16 where supported, while deferred and exposed-reader paths retain owning copies. Internal document writes bind an owned character-array range without a final managed JSON string. SQLite transient binding and Unicode fallbacks still copy. Returned models, strings and arrays own their storage.
 
 ## Filesystem changes and protected references
 
