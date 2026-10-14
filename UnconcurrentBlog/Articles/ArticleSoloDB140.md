@@ -111,6 +111,8 @@ New document-reference edges must leave affected persisted paths acyclic and at 
 
 ## Performance with the requested work intact
 
+The measurements below describe a development build before later corrections to custom identity generator access and filesystem header parameter binding. Those corrections have separate correctness validation; these timings describe the earlier measured build.
+
 The database comparison repeats the original 200,000-event workload with the private 1.4 candidate package. Both ordinary and retained calls return the same 100 complete models in the same timestamp order; every field is checked. Counts are exact and fresh, point reads use the same existing IDs, and grouping checks complete keys and totals. The source, measurement policy and raw reports are linked below.
 
 The 1.4 column has two blocks of three samples per operation. Each displayed query selects the lower pooled median of its ordinary and retained APIs; the reports keep both populations and identify the selected API. Insertions have six samples. Index construction and preparation have two separate observations. The 1.3, LiteDB and MongoDB columns retain their original measurements; they were not rerun alongside this candidate. The current database process uses .NET 9.0.20 and sixteen logical CPUs, while the historical reports record .NET 9.0.19 and four. These are descriptive observations with different environments, not a controlled whole-engine ranking.
