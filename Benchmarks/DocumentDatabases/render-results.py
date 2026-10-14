@@ -1,4 +1,4 @@
-import json,re,statistics
+import json,re
 from pathlib import Path
 import argparse
 from report_reduction import main_medians,file_medians,public_block,best_variant
