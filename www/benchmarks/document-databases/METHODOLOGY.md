@@ -137,6 +137,24 @@ The separate 1.4 comparison adds a new column beside the retained historical Sol
 
 Use render-results.py with --candidate-solo and --file-runs prefixes for the new outputs. This mode writes the candidate report and article table include only. It checks that historical stored medians reproduce from their own samples and leaves historical articles and reports unchanged. The original renderer mode and the candidate mode share reduction and API selection.
 
+From the benchmark directory, after making the selected 1.4.0 package available:
+
+```sh
+dotnet build DocumentDatabases.csproj -c Release -p:SoloDBVersion=1.4.0 \
+    --artifacts-path /tmp/solodb140-build
+runner=/tmp/solodb140-build/bin/DocumentDatabases/release/DocumentDatabases.dll
+dotnet "$runner" verify-retained solo /tmp/solodb140-admission
+for direction in forward reverse; do
+    dotnet "$runner" solo "/tmp/solodb140-$direction-solo" 200000 3
+    dotnet "$runner" verify-existing solo "/tmp/solodb140-$direction-solo" 200000
+    dotnet "$runner" file-edits solo "/tmp/solodb140-files-$direction-solo" 3
+done
+python3 render-results.py --candidate-solo /tmp/solodb140 \
+    --file-runs /tmp/solodb140-files
+```
+
+Every run directory must be new. Before public availability, use the private package with an isolated restore cache and source mapping selecting SoloDB from that package directory. A local package and preview do not establish publication. Keep the historical published reports beside the renderer; candidate mode reads them without regenerating their observations.
+
 ## Table presentation
 
 Each engine gets Ordinary and Optimized columns. Optimized means the fastest verified implementation found for that operation. A dagger marks optimized cells that use the ordinary API, including identical-call rows and cases where retaining the ordinary call is fastest. For each query and engine, the latter selects the lower of the ordinary and retained/tuned medians, each calculated from its full six-sample population; it does not select individual fastest samples. Raw reports retain both original variant medians and every sample. Named native file-read columns remain direct comparisons of those calls. The accompanying call table identifies the actual alternative, including direct compiled scalar terminals and any query formulation change. Where the execution API is unchanged, record the operation in sameApiOperations, measure a single ordinary population and display its median in both columns. This applies to LiteDB count-all, pages and grouping and MongoDB tag counts. Validate the retained call outside timing. Keep distinct query formulations and real hint changes paired. Preparation-only builder reuse does not receive an independent execution-speed claim.
