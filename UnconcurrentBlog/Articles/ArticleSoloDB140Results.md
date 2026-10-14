@@ -4,18 +4,18 @@
 
 | Operation | SoloDB 1.4 candidate | SoloDB 1.3 historical | LiteDB historical | MongoDB historical |
 |---|---:|---:|---:|---:|
-| Count all documents | 0.16 | 0.20 | 69.44† | 22.40 |
-| Count one prefix | 2.80 | 2.97 | 18.05 | 5.32† |
-| Count two prefixes | 40.96 | 38.56 | 310.64† | 84.22† |
-| Count unindexed tag | 100.48 | 101.11 | 312.56 | 69.19† |
-| First page | 3.05 | 5.64 | 129.43† | 1.72 |
-| Page at offset 5,000 | 12.14 | 14.12 | 134.13† | 24.57 |
-| Ten sequential pages | 55.13 | 65.66† | 1,307.29† | 31.38 |
-| Ten pseudorandom pages | 221.41 | 199.89 | 1,310.24† | 1,060.72 |
-| 1,000 individual point lookups | 8.39† | 10.30† | 27.42† | 96.44† |
-| Group by username initial | 68.07 | 61.94 | 979.02† | 54.34 |
-| Four workers × 50 exact prefix counts | 153.25 | 142.55 | 1,194.75 | 258.67† |
-| Count indexed tag | 2.79 | 2.63 | 16.35 | 4.98† |
+| Count all documents | 0.17 | 0.20 | 69.44† | 22.40 |
+| Count one prefix | 2.88 | 2.97 | 18.05 | 5.32† |
+| Count two prefixes | 40.47 | 38.56 | 310.64† | 84.22† |
+| Count unindexed tag | 101.60 | 101.11 | 312.56 | 69.19† |
+| First page | 2.96 | 5.64 | 129.43† | 1.72 |
+| Page at offset 5,000 | 12.41 | 14.12 | 134.13† | 24.57 |
+| Ten sequential pages | 56.90 | 65.66† | 1,307.29† | 31.38 |
+| Ten pseudorandom pages | 220.62 | 199.89 | 1,310.24† | 1,060.72 |
+| 1,000 individual point lookups | 8.32† | 10.30† | 27.42† | 96.44† |
+| Group by username initial | 66.87 | 61.94 | 979.02† | 54.34 |
+| Four workers × 50 exact prefix counts | 152.98 | 142.55 | 1,194.75 | 258.67† |
+| Count indexed tag | 2.78 | 2.63 | 16.35 | 4.98† |
 
 </div>
 
@@ -29,10 +29,10 @@ Milliseconds; lower is faster.
 
 | Operation | SoloDB 1.4 candidate | SoloDB 1.3 historical | LiteDB historical | MongoDB historical |
 |---|---:|---:|---:|---:|
-| Insert 200,000 documents atomically | 2,847.26 | 2,269.75 | 1,597.62 | 1,629.71 |
-| Complex-predicate native update | 63.22 | 56.98 | 122.53 | 207.17 |
-| Upload 200 files × 64 KiB | 73.41 | 76.57 | 97.60 | 801.59 |
-| Read 200 prefixes × 1 KiB | 4.88 | 6.80 | 17.17 | 52.64 |
+| Insert 200,000 documents atomically | 2,851.87 | 2,269.75 | 1,597.62 | 1,629.71 |
+| Complex-predicate native update | 61.82 | 56.98 | 122.53 | 207.17 |
+| Upload 200 files × 64 KiB | 72.18 | 76.57 | 97.60 | 801.59 |
+| Read 200 prefixes × 1 KiB | 4.76 | 6.80 | 17.17 | 52.64 |
 
 </div>
 
@@ -45,7 +45,7 @@ Milliseconds; lower is faster.
 | Operation | SoloDB 1.4 candidate | SoloDB 1.3 historical | LiteDB historical | MongoDB historical |
 |---|---:|---:|---:|---:|
 | 200 offset reads: SoloDB ReadAt; competitor array streams | 5.12 | 7.03 | 14.72 | 50.93 |
-| 200 offset reads: stream/span calls | 5.07 | 7.12 | 14.94 | 50.57 |
+| 200 offset reads: stream/span calls | 4.95 | 7.12 | 14.94 | 50.57 |
 
 </div>
 
@@ -59,8 +59,8 @@ The two offset-read rows retain their named APIs; they do not select the faster 
 
 | Operation | SoloDB 1.4 candidate | SoloDB 1.3 historical | LiteDB historical | MongoDB historical |
 |---|---:|---:|---:|---:|
-| Build common indexes and prepare statistics | 880.48 | 722.79 | 9,016.43 | 735.02 |
-| Prepare seven retained read shapes | 191.30 | 137.20 | 22.07 | 8.68 |
+| Build common indexes and prepare statistics | 884.98 | 722.79 | 9,016.43 | 735.02 |
+| Prepare seven retained read shapes | 193.81 | 137.20 | 22.07 | 8.68 |
 
 </div>
 
@@ -74,10 +74,10 @@ These medians have two observations, one per block. Preparation performs differe
 
 | Operation | SoloDB 1.4 candidate | SoloDB 1.3 historical | LiteDB historical | MongoDB historical |
 |---|---:|---:|---:|---:|
-| Patch 100 KiB within 6.25 MiB | 0.66 | 1.06 | 31.82 | 25.36 |
+| Patch 100 KiB within 6.25 MiB | 0.71 | 1.06 | 31.82 | 25.36 |
 | Write 100 KiB at offset 100 MiB | 0.55 | 1.08 | 158.70 | 175.89 |
-| Grow to 12.5 MiB | 0.18 | 0.58 | 25.59 | 30.79 |
-| Truncate to 3.125 MiB | 0.46 | 0.75 | 13.59 | 16.11 |
+| Grow to 12.5 MiB | 0.19 | 0.58 | 25.59 | 30.79 |
+| Truncate to 3.125 MiB | 0.51 | 0.75 | 13.59 | 16.11 |
 
 </div>
 
@@ -91,14 +91,14 @@ Each sample starts from the same verified 6.25 MiB input. SoloDB uses native off
 
 | Route | Operation | Direct, µs | Through JsonValue, µs | Direct, managed B | Tree, managed B |
 |---|---|---:|---:|---:|---:|
-| ordinary | write-utf16 | 0.584 | 2.767 | 1288 | 3240 |
-| ordinary | write-utf8 | 0.474 | 3.030 | 688 | 2640 |
-| ordinary | read-utf16 | 1.343 | 3.973 | 304 | 2920 |
-| ordinary | read-utf8 | 1.379 | 3.420 | 304 | 2920 |
-| generated | write-utf16 | 0.609 | 2.656 | 1288 | 3240 |
-| generated | write-utf8 | 0.479 | 2.811 | 688 | 2640 |
-| generated | read-utf16 | 1.332 | 3.993 | 304 | 2920 |
-| generated | read-utf8 | 1.373 | 3.491 | 304 | 2920 |
+| ordinary | write-utf16 | 0.604 | 2.719 | 1288 | 3240 |
+| ordinary | write-utf8 | 0.465 | 2.871 | 688 | 2640 |
+| ordinary | read-utf16 | 1.337 | 3.858 | 304 | 2920 |
+| ordinary | read-utf8 | 1.362 | 3.514 | 304 | 2920 |
+| generated | write-utf16 | 0.609 | 2.804 | 1288 | 3240 |
+| generated | write-utf8 | 0.491 | 2.841 | 688 | 2640 |
+| generated | read-utf16 | 1.326 | 3.882 | 304 | 2920 |
+| generated | read-utf8 | 1.349 | 3.409 | 304 | 2920 |
 
 </div>
 
