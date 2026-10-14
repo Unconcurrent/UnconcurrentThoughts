@@ -35,6 +35,7 @@
     <None Include="Articles\ArticleSoloDB100.md" />
     <None Include="Articles\ArticleSoloDB110.md" />
     <None Include="Articles\ArticleSoloDB140.md" />
+    <None Include="Articles\ArticleSoloDB140Results.md" />
     <None Include="Articles\ArticleSoloDB120.md" />
     <Compile Include="Articles\ArticleTypeProvider.fsx" />
     <Compile Include="Articles\ArticleSoloDB140.fsx" />

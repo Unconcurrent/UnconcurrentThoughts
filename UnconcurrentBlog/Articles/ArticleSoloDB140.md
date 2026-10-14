@@ -66,7 +66,7 @@ Keep nested Where, OrderBy and Select lambdas inside the outer CompileQuotation 
 
 Some F# union libraries require a metadata flag correction for native quotation reconstruction. The package prepares private native compiler-input copies automatically for affected unsigned libraries; original DLLs, model signatures and bodies remain unchanged. FSharp.Core is not patched. An affected signed library stops with SOLO005, while unrelated signed libraries remain supported.
 
-Earlier package-backed checks covered JIT and linux-x64 NativeAOT. Full and native validation of the current numerical changes remains unfinished. These checks do not promise every query, every native platform, warning-free publication or application-wide zero reflection.
+The current implementation passes full managed validation and the selected generated-operation checks under JIT. Three actual linux-x64 NativeAOT consumers also pass their selected C# and F# modes, including financial queries. Package-only checks verify migration and reopen of an older database. Trim and AOT analysis warnings remain documented. These results cover the exercised contracts and platform; production-application upgrade and deployment checks remain part of release acceptance.
 
 ## Direct JSON, with explicit ownership
 
@@ -109,10 +109,20 @@ Documents can now hold FileRef, DirectoryRef and their Many forms. References re
 
 New document-reference edges must leave affected persisted paths acyclic and at most ten hops long; existing deep or cyclic reference graphs remain readable and repairable by removal. Nontransactional saves are last-writer-wins, and failed saves require reloading before retry where documented. Explicit membership patches retain their meanings; they are not automatic merging of arbitrary read/modify/write intentions.
 
-## Performance without a blanket promise
+## Performance with the requested work intact
 
-A bounded comparison on .NET 10 used actual System.Text.Json generated serialization and metadata readers, and Newtonsoft.Json 13.0.4 with reused contracts. The bounded workload separates reads and writes and includes owned output publication and required transcoding. ASCII outputs match; escape-rich encoders differ and are qualified.
+The database comparison repeats the original 200,000-event workload with the private 1.4 candidate package. Both ordinary and retained calls return the same 100 complete models in the same timestamp order; every field is checked. Counts are exact and fresh, point reads use the same existing IDs, and grouping checks complete keys and totals. The source, measurement policy and raw reports are linked below.
 
-Shared token and ASCII/string-output corrections reduced large-array read allocation and improved some string operations. Array timing remained mixed and near baseline; System.Text.Json was faster in many cells. These are warm workload observations, not a universal fastest-serializer, allocation-free or cold-start claim. Newtonsoft native support was not established and is not presented as an equivalent native comparison.
+The 1.4 column has two blocks of three samples per operation. Each displayed query selects the lower pooled median of its ordinary and retained APIs; the reports keep both populations and identify the selected API. Insertions have six samples. Index construction and preparation have two separate observations. The 1.3, LiteDB and MongoDB columns retain their original measurements; they were not rerun alongside this candidate. The current database process uses .NET 9.0.20 and sixteen logical CPUs, while the historical reports record .NET 9.0.19 and four. These are descriptive observations with different environments, not a controlled whole-engine ranking.
+
+The separate typed JSON pair compares direct typed operations with SoloDB's explicit JsonValue tree path. UTF-8 and UTF-16 writes publish owning outputs; reads check complete values. Ordinary discovery and generated registration run separately on .NET 10.0.12, using the net6.0 library target and disabled tiered compilation only in those two processes. This pair does not measure NativeAOT throughput, System.Text.Json or Newtonsoft.Json performance.
+
+Both routes preserve all 35 output admissions and their omissions. Across 156 matched operation cells, direct conversion is slower in eight; improvements vary by type and operation. The full report also retains sixteen direct-only cells. A small inline BigInteger matches the tree wire format, while the wide value exceeds the tree's Decimal number domain and is not an equivalent tree denominator. Maximum finite floating-point wire differences are also kept outside matched comparisons. The model below illustrates one admitted case without hiding the remaining results.
+
+<!-- comparison-results -->
+
+The separate file-edit rows compare the work needed to produce equal final bytes. SoloDB uses native offset writes and resizing; the retained competitor measurements read, modify and replace the complete file. They do not establish equal atomicity or sparse allocation. Managed allocations do not include SQLite native memory or MongoDB server memory.
+
+Download the [measurement method](/benchmarks/document-databases/METHODOLOGY.md), [unchanged database runner](/benchmarks/document-databases/Program.cs), [candidate database samples](/benchmarks/document-databases/evidence/solo-1.4.json), [file-edit samples](/benchmarks/document-databases/evidence/solo-1.4-file-edits.json) and [typed JSON report](/benchmarks/typed-json/comparison.md). The [renderer](/benchmarks/document-databases/render-results.py) uses the same pooled-median and API-selection functions for the retained historical reports and this comparison. Historical articles and reports remain unchanged.
 
 The upcoming [documentation](https://solodb.org/docs.html) supplies registration, direct JSON and filesystem recipes. The [source repository](https://github.com/Unconcurrent/SoloDB) remains the home for the library. Use the stable 1.3 package until 1.4 is published, then follow the versioned recipes for your actual deployment target.

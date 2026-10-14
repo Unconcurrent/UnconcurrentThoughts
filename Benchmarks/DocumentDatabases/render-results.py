@@ -1,61 +1,33 @@
 import json,re,statistics
 from pathlib import Path
 import argparse
+from report_reduction import main_medians,file_medians,public_block,best_variant
 parser=argparse.ArgumentParser()
+parser.add_argument('--candidate-solo',type=Path,help='SoloDB 1.4 main-run prefix; writes only the new comparison outputs')
 parser.add_argument('--runs',type=Path,help='Prefix used in /tmp, for example /tmp/document')
 parser.add_argument('--file-runs',type=Path,help='Prefix of file-only forward/reverse runs, for example /tmp/document-files')
-parser.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[2]/'UnconcurrentBlog/Articles/ArticleSoloDBvsLiteDBAndMongoDB.md')
+parser.add_argument('--output',type=Path,default=None)
 args=parser.parse_args()
 root=Path(__file__).resolve().parent
 evidence=root/'evidence'
-evidence.mkdir(exist_ok=True)
 published=root/'published-reports'
-published.mkdir(exist_ok=True)
 engines=['solo','lite','mongo'];data={}
 
-volatile_mongo_keys={'$db','lsid','$clusterTime','operationTime','namespace','queryHash',
-                     'nss','planCacheShapeHash','planCacheKey','queryShapeHash','serverInfo',
-                     'serverParameters'}
-def public_mongo_value(value):
- if isinstance(value,dict):
-  return {key:public_mongo_value(item) for key,item in value.items() if key not in volatile_mongo_keys}
- if isinstance(value,list):return [public_mongo_value(item) for item in value]
- return value
 
-def public_block(engine,block):
- fields=('engine','rows','iterations','sameApiOperations','indexMs','runtime','logicalCpus',
-         'bodyChars','inserts','compile','measurements','correctness')
- result={key:block[key] for key in fields}
- if engine=='mongo':
-  settings=('Server','Driver','WriteConcern','ReadConcern','ReadPreference','WriteTransactions','Deployment')
-  result['settings']={key:block['settings'][key] for key in settings}
-  result['plans']=[{'name':plan['name'],
-                    'command':public_mongo_value(json.loads(plan['command'])),
-                    'plan':public_mongo_value(json.loads(plan['plan']))}
-                   for plan in block['plans']]
- else:
-  result['settings']=block['settings']
-  result['plans']=block['plans']
- return result
+if args.candidate_solo:
+ from render_candidate import render_candidate
+ render_candidate(root,args.candidate_solo,args.file_runs,args.output)
+ raise SystemExit(0)
+
+evidence.mkdir(exist_ok=True)
+published.mkdir(exist_ok=True)
 
 for engine in engines:
  if args.runs:
   blocks=[json.loads(Path(f'{args.runs}-{direction}-{engine}/results.json').read_text()) for direction in ['forward','reverse']]
  else:
   blocks=json.loads((evidence/f'{engine}.json').read_text())['blocks']
- metrics={}
- for block in blocks:
-  for measurement in block['measurements']:
-   metrics.setdefault(measurement['name'],[]).extend(s['ms'] for s in measurement['samples'])
- same_sets=[set(b.get('sameApiOperations',[])) for b in blocks]
- if any(group!=same_sets[0] for group in same_sets):raise RuntimeError('API equivalence differs between blocks')
- for name in sorted(same_sets[0]):
-  if name+'.optimized' in metrics:raise RuntimeError('Identical APIs must have one measured population')
-  metrics[name+'.optimized']=list(metrics[name+'.ordinary'])
- metrics['Insert200000']=[s['ms'] for b in blocks for s in b['inserts']]
- metrics['Prepare']=[b['compile']['ms'] for b in blocks]
- metrics['Index']=[b['indexMs'] for b in blocks]
- data[engine]={k:statistics.median(v) for k,v in metrics.items()}
+ data[engine]=main_medians(blocks)
  (evidence/f'{engine}.json').write_text(json.dumps({'blocks':blocks,'mediansMs':data[engine]},indent=2))
  public_text=json.dumps({'blocks':[public_block(engine,block) for block in blocks],
                          'mediansMs':data[engine]},indent=2)+'\n'
@@ -69,12 +41,7 @@ file_data={}
 for engine in engines:
  blocks=([json.loads(Path(f'{args.file_runs}-{direction}-{engine}/file-edits.json').read_text()) for direction in ['forward','reverse']]
          if args.file_runs else json.loads((evidence/f'file-edits-{engine}.json').read_text())['blocks'])
- metrics={}
- for block in blocks:
-  if block['scale']!=100 or block['initialFileBytes']!=6553600:raise RuntimeError('Unexpected file-edit sizes')
-  for measurement in block['measurements']:
-   metrics.setdefault(measurement['name'],[]).extend(sample['ms'] for sample in measurement['samples'])
- file_data[engine]={key:statistics.median(samples) for key,samples in metrics.items()}
+ file_data[engine]=file_medians(blocks)
  (evidence/f'file-edits-{engine}.json').write_text(json.dumps({'blocks':blocks,'mediansMs':file_data[engine]},indent=2))
 
 def lead_over_second(values):
@@ -96,8 +63,8 @@ def table(rows,paired=True,native_reads=False,measurements=None):
   for engine in engines:
    if paired:
     ordinary=source[engine][key+'.ordinary'];alternative=source[engine][key+'.optimized']
-    values.extend([ordinary,alternative if native_reads else min(ordinary,alternative)])
-    uses_ordinary=not native_reads and ordinary<=alternative
+    values.extend([ordinary,alternative if native_reads else best_variant(ordinary,alternative)[0]])
+    uses_ordinary=not native_reads and best_variant(ordinary,alternative)[1]=='ordinary'
     markers.extend(['','†' if uses_ordinary else ''])
     same_api=same_api or uses_ordinary
    else:
@@ -117,7 +84,7 @@ sections={
  'files':[('RandomRead200x1KB','200 offset reads × 1 KiB')],
  'tags':[('Count3','Unindexed tag count'),('IndexedTagCount','Indexed tag count')]
 }
-article=args.output
+article=args.output or root.parents[1]/'UnconcurrentBlog/Articles/ArticleSoloDBvsLiteDBAndMongoDB.md'
 s=article.read_text()
 
 def replace_table(heading, first_row, rendered, table_index=0, note=None):

@@ -24,7 +24,7 @@ An explicit hint selects an existing index; adding an index changes the schema. 
 
 ## SoloDB API coverage
 
-Checked against the actual 1.3.0 release-candidate package, including C# and F# consumers. Compile supports retained sequences, ordered sequences, scalar terminals and client materializers, with zero through three invocation parameters. The runner prepares direct LongCount delegates for each count shape, a parameterized page, a Single point lookup and a grouped projection. Sequence delegates return IEnumerable, without an IQueryable adapter. Values bind on each invocation and results remain fresh.
+Historical coverage was checked against the actual 1.3.0 release-candidate package, including C# and F# consumers. The 1.4 candidate uses the same unchanged runner with its package version selected explicitly; package-only migration/reopen and retained-query admission are verified before measurement. Compile supports retained sequences, ordered sequences, scalar terminals and client materializers, with zero through three invocation parameters. The runner prepares direct LongCount delegates for each count shape, a parameterized page, a Single point lookup and a grouped projection. Sequence delegates return IEnumerable, without an IQueryable adapter. Values bind on each invocation and results remain fresh.
 
 ### Counts
 
@@ -130,6 +130,12 @@ File contracts are a capability comparison first: offset editing, resizing, spar
 6. Keep writes and index-tuning runs separate from paired read measurements. Do not reuse a post-update/post-index database for one variant while the other was measured beforehand.
 7. For SoloDB, use public `GetSQL` and `ExplainQueryPlan` on fresh page queries at offsets 0 and 5000 and the original grouped projection. These diagnostics do not capture count terminals, `GetById`, retained compiled execution or parameter bindings. Keep explanation and its prepared-cache clearing at the original untimed schema phases, preserving later preparation and checked warm calls. Retain native plans for LiteDB and actual MongoDB commands with explains. Historical SoloDB trace captures remain historical evidence. Plans support the interpretation; they do not establish which runtime branch executed.
 8. Treat managed client allocation as its own metric. MongoDB server memory and native allocations require separate accounting and cannot be ranked by the C# client's allocation counter.
+
+## Candidate comparison
+
+The separate 1.4 comparison adds a new column beside the retained historical SoloDB, LiteDB and MongoDB results. It uses two SoloDB-only blocks with three measured samples per operation, six samples per API in total. Index and preparation rows have two observations. Each query cell selects the lower of its ordinary and retained pooled medians; reports retain every sample and the selected API. File-only populations remain separate. The current and historical runtime/CPU environments are stated in the article; these observations do not establish a contemporaneous whole-engine ranking.
+
+Use render-results.py with --candidate-solo and --file-runs prefixes for the new outputs. This mode writes the candidate report and article table include only. It checks that historical stored medians reproduce from their own samples and leaves historical articles and reports unchanged. The original renderer mode and the candidate mode share reduction and API selection.
 
 ## Table presentation
 

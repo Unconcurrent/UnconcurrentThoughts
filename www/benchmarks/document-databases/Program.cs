@@ -1,8 +1,7 @@
 using System.Diagnostics;
+using System.Data.Common;
 using System.Globalization;
-using System.Reflection;
 using System.Text.RegularExpressions;
-using Microsoft.FSharp.Core;
 using System.Text.Json;
 using JsonSerializer = System.Text.Json.JsonSerializer;
 using LiteDB;
@@ -123,37 +122,18 @@ sealed class SoloStore : Store
     public override void IndexTags() { col.EnsureIndex(x=>x.Tags); db.Optimize(); }
     public override object Plans()
     {
-        var property=typeof(SoloDB).Assembly.GetType("SoloDatabase.SQLiteToolsParams")?.GetProperty("sqlBoundTraceCallback",BindingFlags.Static|BindingFlags.Public|BindingFlags.NonPublic);
-        if(property==null) throw new Exception("Pinned SoloDB diagnostic hook unavailable");
-        var records=new List<object>();
-        var prepared=Prepare();
-        var operations=new List<(string name,Action run)>();
-        foreach(int shape in Enumerable.Range(0,4)) {
-            int selected=shape;operations.Add(("Count"+shape+".ordinary",()=>Count(selected)));
-            operations.Add(("Count"+shape+".optimized",()=>prepared.Count(selected)));
-        }
-        foreach(int offset in new[]{0,5000}) {
-            int skip=offset;operations.Add(("Page"+offset+".ordinary",()=>Page(skip)));
-            operations.Add(("Page"+offset+".optimized",()=>prepared.Page(skip)));
-        }
-        operations.Add(("Point.ordinary",()=>Point(1)));operations.Add(("Point.optimized",()=>prepared.Point(1)));
-        operations.Add(("GroupBy.ordinary",()=>Groups()));operations.Add(("GroupBy.optimized",()=>prepared.Groups()));
-        foreach(var (name,run) in operations) {
-            var statements=new List<(string sql,KeyValuePair<string,object>[] parameters)>();
-            var callback=new Action<string,IReadOnlyList<KeyValuePair<string,object>>>((sql,ps)=>statements.Add((sql,ps.ToArray())));
-            property.SetValue(null,FSharpValueOption<Action<string,IReadOnlyList<KeyValuePair<string,object>>>>.NewValueSome(callback));
-            try {
-                run();
-            } finally {property.SetValue(null,default(FSharpValueOption<Action<string,IReadOnlyList<KeyValuePair<string,object>>>>));}
-            using var conn=col.GetInternalConnection();
-            foreach(var statement in statements.Where(s=>s.sql.TrimStart().StartsWith("SELECT",StringComparison.OrdinalIgnoreCase)||s.sql.TrimStart().StartsWith("WITH",StringComparison.OrdinalIgnoreCase))) {
-                using var cmd=conn.CreateCommand();cmd.CommandText="EXPLAIN QUERY PLAN "+statement.sql;
-                foreach(var pair in statement.parameters)cmd.Parameters.AddWithValue(pair.Key,pair.Value??DBNull.Value);
-                using var reader=cmd.ExecuteReader();var plan=new List<string>();while(reader.Read())plan.Add(reader.GetString(3));
-                records.Add(new{name,statement.sql,bindings=statement.parameters,plan});
-            }
-        }
-        return records;
+        object Describe<T>(string name,IQueryable<T> query) => new {
+            name,sql=SoloDB.GetSQL(query),plan=SoloDB.ExplainQueryPlan(query)
+        };
+        return new {
+            scope="Fresh public LINQ query diagnostics at the current schema; not executed statement capture",
+            queries=new[] {
+                Describe("Page0",Query(0)),
+                Describe("Page5000",Query(5000)),
+                Describe("GroupBy",col.GroupBy(x=>x.Username.Substring(0,1)).Select(g=>new {g.Key,N=g.LongCount()}))
+            },
+            notCaptured=new[] {"Count terminals","GetById","Retained compiled execution","Parameter bindings"}
+        };
     }
     public override object Settings() { using var c=col.GetInternalConnection(); return SqlDiagnostics.ReadSettings(c); }
     public override void Dispose()=>db.Dispose();
@@ -261,7 +241,7 @@ sealed class LiteStore : Store
 
 static class SqlDiagnostics
 {
-    public static object ReadSettings(SqliteConnection c)
+    public static object ReadSettings(DbConnection c)
     {
         object Scalar(string sql) {using var cmd=c.CreateCommand();cmd.CommandText=sql;return cmd.ExecuteScalar();}
         return new {SQLite=Scalar("SELECT sqlite_version()"),Journal=Scalar("PRAGMA journal_mode"),Synchronous=Scalar("PRAGMA synchronous"),CacheSize=Scalar("PRAGMA cache_size")};
@@ -557,6 +537,16 @@ static class Program
         foreach(int shape in Enumerable.Range(0,4))Check(retained.Count(shape)==data.LongCount(x=>Match(x,shape)),"fresh retained count");
         EqualEvents(retained.Page(0),data.Where(x=>Match(x,1)).OrderByDescending(x=>x.UnixTimestamp).Take(100).ToList());
         Check(retained.Groups().Values.Sum()==data.Count,"fresh groups");
+        if(store is SoloStore) {
+            var settings=store.Settings();var plans=store.Plans();
+            var diagnostics=JsonSerializer.SerializeToElement(new {engine,rows=data.Count,settings,plans},Json);
+            foreach(var query in diagnostics.GetProperty("plans").GetProperty("queries").EnumerateArray()) {
+                string sql=query.GetProperty("sql").GetString().TrimStart();
+                Check(sql.StartsWith("SELECT",StringComparison.OrdinalIgnoreCase)||sql.StartsWith("WITH",StringComparison.OrdinalIgnoreCase),"public query SQL");
+                Check(!string.IsNullOrWhiteSpace(query.GetProperty("plan").GetString()),"public query plan");
+            }
+            File.WriteAllText(Path.Combine(directory,"diagnostics.json"),diagnostics.GetRawText());
+        }
         Console.WriteLine("PASS empty and fresh retained counts, pages and grouping on the benchmark model");
     }
     const int FileEditScale=100;

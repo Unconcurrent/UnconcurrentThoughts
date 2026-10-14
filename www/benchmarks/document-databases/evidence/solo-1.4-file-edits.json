@@ -1,0 +1,239 @@
+{
+  "packageVersion": "1.4.0",
+  "blocks": [
+    {
+      "engine": "solo",
+      "iterations": 3,
+      "scale": 100,
+      "initialFileBytes": 6553600,
+      "operations": [
+        {
+          "name": "FileEditRange",
+          "offsetBytes": 409600,
+          "patchBytes": 102400,
+          "lengthBytes": 6553600
+        },
+        {
+          "name": "FileExtendGap",
+          "offsetBytes": 104857600,
+          "patchBytes": 102400,
+          "lengthBytes": 104960000
+        },
+        {
+          "name": "FileGrow",
+          "offsetBytes": 0,
+          "patchBytes": 0,
+          "lengthBytes": 13107200
+        },
+        {
+          "name": "FileTruncate",
+          "offsetBytes": 0,
+          "patchBytes": 0,
+          "lengthBytes": 3276800
+        }
+      ],
+      "runtime": "9.0.20",
+      "measurements": [
+        {
+          "name": "FileEditRange",
+          "medianMs": 1.0044,
+          "samples": [
+            {
+              "ms": 1.0931,
+              "managedBytes": 7760
+            },
+            {
+              "ms": 0.7795,
+              "managedBytes": 7808
+            },
+            {
+              "ms": 1.0044,
+              "managedBytes": 7808
+            }
+          ]
+        },
+        {
+          "name": "FileExtendGap",
+          "medianMs": 0.8519,
+          "samples": [
+            {
+              "ms": 0.5262,
+              "managedBytes": 7520
+            },
+            {
+              "ms": 0.8519,
+              "managedBytes": 7520
+            },
+            {
+              "ms": 0.9507,
+              "managedBytes": 7520
+            }
+          ]
+        },
+        {
+          "name": "FileGrow",
+          "medianMs": 0.3323,
+          "samples": [
+            {
+              "ms": 0.3437,
+              "managedBytes": 2960
+            },
+            {
+              "ms": 0.3323,
+              "managedBytes": 2960
+            },
+            {
+              "ms": 0.3237,
+              "managedBytes": 2960
+            }
+          ]
+        },
+        {
+          "name": "FileTruncate",
+          "medianMs": 0.4972,
+          "samples": [
+            {
+              "ms": 0.6398,
+              "managedBytes": 2552
+            },
+            {
+              "ms": 0.47,
+              "managedBytes": 2552
+            },
+            {
+              "ms": 0.4972,
+              "managedBytes": 2552
+            }
+          ]
+        }
+      ],
+      "correctness": "complete initial and resulting file bytes verified for warm-up and every measured edit",
+      "settings": {
+        "SQLite": "3.53.3",
+        "Journal": "wal",
+        "Synchronous": 2,
+        "CacheSize": -65536
+      }
+    },
+    {
+      "engine": "solo",
+      "iterations": 3,
+      "scale": 100,
+      "initialFileBytes": 6553600,
+      "operations": [
+        {
+          "name": "FileEditRange",
+          "offsetBytes": 409600,
+          "patchBytes": 102400,
+          "lengthBytes": 6553600
+        },
+        {
+          "name": "FileExtendGap",
+          "offsetBytes": 104857600,
+          "patchBytes": 102400,
+          "lengthBytes": 104960000
+        },
+        {
+          "name": "FileGrow",
+          "offsetBytes": 0,
+          "patchBytes": 0,
+          "lengthBytes": 13107200
+        },
+        {
+          "name": "FileTruncate",
+          "offsetBytes": 0,
+          "patchBytes": 0,
+          "lengthBytes": 3276800
+        }
+      ],
+      "runtime": "9.0.20",
+      "measurements": [
+        {
+          "name": "FileEditRange",
+          "medianMs": 0.7984,
+          "samples": [
+            {
+              "ms": 0.7984,
+              "managedBytes": 7760
+            },
+            {
+              "ms": 1.1518,
+              "managedBytes": 7808
+            },
+            {
+              "ms": 0.7525,
+              "managedBytes": 7808
+            }
+          ]
+        },
+        {
+          "name": "FileExtendGap",
+          "medianMs": 0.5831,
+          "samples": [
+            {
+              "ms": 0.5222,
+              "managedBytes": 7520
+            },
+            {
+              "ms": 0.5831,
+              "managedBytes": 7520
+            },
+            {
+              "ms": 0.5833,
+              "managedBytes": 7520
+            }
+          ]
+        },
+        {
+          "name": "FileGrow",
+          "medianMs": 0.2712,
+          "samples": [
+            {
+              "ms": 0.2253,
+              "managedBytes": 2960
+            },
+            {
+              "ms": 0.2857,
+              "managedBytes": 2960
+            },
+            {
+              "ms": 0.2712,
+              "managedBytes": 2960
+            }
+          ]
+        },
+        {
+          "name": "FileTruncate",
+          "medianMs": 0.4726,
+          "samples": [
+            {
+              "ms": 0.4726,
+              "managedBytes": 2552
+            },
+            {
+              "ms": 0.4639,
+              "managedBytes": 2552
+            },
+            {
+              "ms": 0.6426,
+              "managedBytes": 2552
+            }
+          ]
+        }
+      ],
+      "correctness": "complete initial and resulting file bytes verified for warm-up and every measured edit",
+      "settings": {
+        "SQLite": "3.53.3",
+        "Journal": "wal",
+        "Synchronous": 2,
+        "CacheSize": -65536
+      }
+    }
+  ],
+  "mediansMs": {
+    "FileEditRange": 0.9014,
+    "FileExtendGap": 0.5831999999999999,
+    "FileGrow": 0.30469999999999997,
+    "FileTruncate": 0.4849
+  }
+}
