@@ -66,7 +66,7 @@ Keep nested Where, OrderBy and Select lambdas inside the outer CompileQuotation 
 
 Some F# union libraries require a metadata flag correction for native quotation reconstruction. The package prepares private native compiler-input copies automatically for affected unsigned libraries; original DLLs, model signatures and bodies remain unchanged. FSharp.Core is not patched. An affected signed library stops with SOLO005, while unrelated signed libraries remain supported.
 
-Managed regression checks pass for the exercised library contracts. Selected generated-operation checks run under JIT, and three actual linux-x64 NativeAOT consumers have passed their selected C# and F# modes, including financial queries. Package-only checks verify migration and reopen of an older database. Trim and AOT analysis warnings remain documented. These results cover the exercised contracts and platform; the release still requires the remaining historical upgrade fixtures and production deployment checks.
+Historical compatibility checks now use the exact deployed library versions and original application types to create old stores, then verify fresh copies with 1.4. The original upgrade and business assertions pass in ordinary managed, supplied-operation and selected linux-x64 NativeAOT delivery, including values, files, queries, rollback and reopen. Package-only checks also verify migration and reopen of an older database. Trim and AOT analysis warnings remain documented. These results cover the exercised contracts and platform; full regression acceptance remains incomplete after a timed-out run, and the release is not yet approved for publication.
 
 ## Direct JSON, with explicit ownership
 
