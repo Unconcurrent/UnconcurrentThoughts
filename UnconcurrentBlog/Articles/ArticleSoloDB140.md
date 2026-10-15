@@ -111,7 +111,7 @@ New document-reference edges must leave affected persisted paths acyclic and at 
 
 ## Performance with the requested work intact
 
-The measurements below describe a development build before later corrections to custom identity generator access and filesystem header parameter binding. Those corrections have separate correctness validation; these timings describe the earlier measured build.
+The measurements below describe a development build before later corrections to custom identity generator access, filesystem header parameter binding and generated SQL argument capture. Those corrections have separate correctness validation; these timings describe the earlier measured build.
 
 The database comparison repeats the original 200,000-event workload with the private 1.4 candidate package. Both ordinary and retained calls return the same 100 complete models in the same timestamp order; every field is checked. Counts are exact and fresh, point reads use the same existing IDs, and grouping checks complete keys and totals. The source, measurement policy and raw reports are linked below.
 
