@@ -66,7 +66,7 @@ Keep nested Where, OrderBy and Select lambdas inside the outer CompileQuotation 
 
 Some F# union libraries require a metadata flag correction for native quotation reconstruction. The package prepares private native compiler-input copies automatically for affected unsigned libraries; original DLLs, model signatures and bodies remain unchanged. FSharp.Core is not patched. An affected signed library stops with SOLO005, while unrelated signed libraries remain supported.
 
-Historical compatibility checks now use the exact deployed library versions and original application types to create old stores, then verify fresh copies with 1.4. The original upgrade and business assertions pass in ordinary managed, supplied-operation and selected linux-x64 NativeAOT delivery, including values, files, queries, rollback and reopen. Package-only checks also verify migration and reopen of an older database. Trim and AOT analysis warnings remain documented. These results cover the exercised contracts and platform. The complete managed regression suite also passes all 8,025 tests with no failures or skips. Publication remains a separate release decision.
+Historical compatibility checks now use the exact deployed library versions and original application types to create old stores, then verify fresh copies with 1.4. The original upgrade and business assertions pass in ordinary managed, supplied-operation and selected linux-x64 NativeAOT delivery, including values, files, queries, rollback and reopen. Package-only checks also verify migration and reopen of an older database. Trim and AOT analysis warnings remain documented. These results cover the exercised contracts and platform. The current implementation passes a complete managed regression run of 8,032 tests with no failures or skips. Publication remains a separate release decision.
 
 ## Direct JSON, with explicit ownership
 
@@ -111,7 +111,7 @@ New document-reference edges must leave affected persisted paths acyclic and at 
 
 ## Performance with the requested work intact
 
-The measurements below describe a development build before later corrections to custom identity generator access, filesystem header parameter binding and generated SQL argument capture. Those corrections have separate correctness validation; these timings describe the earlier measured build.
+The measurements below describe an earlier development build. Later runtime and generation changes have separate correctness validation; these samples do not measure the current implementation or establish equivalent performance.
 
 The database comparison repeats the original 200,000-event workload with the private 1.4 candidate package. Both ordinary and retained calls return the same 100 complete models in the same timestamp order; every field is checked. Counts are exact and fresh, point reads use the same existing IDs, and grouping checks complete keys and totals. The source, measurement policy and raw reports are linked below.
 
