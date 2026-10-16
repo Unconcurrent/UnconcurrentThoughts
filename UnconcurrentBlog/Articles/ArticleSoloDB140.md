@@ -101,7 +101,7 @@ When an existing typed collection needs numerical migration, opening it converts
 
 ## Filesystem changes and protected references
 
-The filesystem exposes before/after events for file and directory headers, metadata and logical content changes. Subscribe through db.FileSystem.Events. A FileCreated event means the header was inserted, not that an upload finished. Content events describe logical byte ranges and old/new lengths; after-events remain inside the transaction and are not commit notifications.
+The filesystem exposes before/after events for file and directory headers, metadata and logical content changes. Subscribe through db.FileSystem. A FileCreated event means the header was inserted, not that an upload finished. Content events describe logical byte ranges and old/new lengths; after-events remain inside the transaction and are not commit notifications.
 
 Use the callback context for database work, and do not retain it or its borrowed adapters. Throwing, or catching a database failure inside a handler, can still veto the transaction. External effects such as console output cannot be rolled back.
 
