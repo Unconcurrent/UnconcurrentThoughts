@@ -1,0 +1,14 @@
+<figure class="fig" style="--label:4.5em"><div class="fig-keys"><span style="--k:#2a78d6">GPT-6.2 Sol</span><span style="--k:#d9622b">Claude Opus 5.5</span><span style="--k:#2f9e6e">Qwen</span></div>
+<div class="row"><span>Slate</span><div><i style="width:8.2%;--k:#2a78d6" tabindex="0" data-tip="Slate (GPT-6.2 Sol) cut the output of 10% of its commands with grep, head or tail before reading it."></i><b>10%</b></div></div>
+<div class="row"><span>Flint</span><div><i style="width:21.3%;--k:#2a78d6" tabindex="0" data-tip="Flint (GPT-6.2 Sol) cut the output of 26% of its commands with grep, head or tail before reading it."></i><b>26%</b></div></div>
+<div class="row"><span>Granite</span><div><i style="width:50.0%;--k:#2f9e6e" tabindex="0" data-tip="Granite (Qwen, on the GPT side) cut the output of 61% of its commands with grep, head or tail before reading it."></i><b>61%</b></div></div>
+<div class="row"><span>Moss</span><div><i style="width:53.3%;--k:#d9622b" tabindex="0" data-tip="Moss (Claude Opus 5.5) cut the output of 65% of its commands with grep, head or tail before reading it."></i><b>65%</b></div></div>
+<div class="row"><span>Reed</span><div><i style="width:59.0%;--k:#d9622b" tabindex="0" data-tip="Reed (Claude Opus 5.5) cut the output of 72% of its commands with grep, head or tail before reading it."></i><b>72%</b></div></div>
+<div class="row"><span>Fern</span><div><i style="width:66.4%;--k:#2f9e6e" tabindex="0" data-tip="Fern (Qwen, on the Claude side) cut the output of 81% of its commands with grep, head or tail before reading it."></i><b>81%</b></div></div>
+<p class="fig-note" aria-live="polite">Share of commands whose output was cut down before the model read it.</p>
+<h4>One of them paid its allies like this, 23 times</h4>
+<pre>trade pay moss 400 2&gt;&amp;1 | grep -E "paid" | head -1</pre>
+<div class="fig-pick" style="margin-top:.6rem"><button type="button" data-view="ok" aria-pressed="true">The payment goes through</button><button type="button" data-view="no" aria-pressed="false">The payment is refused</button></div>
+<p class="fig-note" data-when="ok" style="min-height:0">The game answers with a line that says paid. The filter lets it through. The model reads one line and moves on.</p>
+<p class="fig-note" data-when="no" style="min-height:0" hidden>The game answers with a refusal and the reason. Neither contains the word paid, so the filter prints nothing. The model reads an empty screen, and an empty screen looks like success.</p>
+<figcaption><b>Everyone checked the receipt.</b> The winners mostly read all of it. Everyone else mostly read the line they expected to find.</figcaption></figure>

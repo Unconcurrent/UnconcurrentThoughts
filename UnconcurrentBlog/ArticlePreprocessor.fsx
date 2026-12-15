@@ -1,6 +1,7 @@
 module internal ArticlePreprocessor
 
 open System
+open System.IO
 open System.Text.RegularExpressions
 open Giraffe.ViewEngine
 open ArticleTools
@@ -233,3 +234,73 @@ let renderWithEmbeds (embeds: (string * XmlNode) list) (markdownText: string) =
             failwithf "Article embed marker is duplicated: %s" marker
 
     render markdownText embeds
+
+/// The look shared by the figures of an illustrated essay.
+let private figureStyle = """<style>
+.fig{margin:1.6rem 0 1.9rem;text-align:left;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;line-height:1.35;color:#2b3438}
+.fig svg{display:block;width:100%;max-width:760px;height:auto;overflow:visible}
+.fig figcaption{margin-top:.55rem;font-size:13.5px;color:#5c686e}
+.fig figcaption b{color:#2b3438}
+.fig .fig-keys{display:flex;flex-wrap:wrap;gap:.35rem 1.1rem;margin:0 0 .5rem;font-size:13px}
+.fig .fig-keys span::before{content:"";display:inline-block;width:.8em;height:.8em;margin-right:.4em;border-radius:2px;background:var(--k);vertical-align:-.05em}
+.fig .fig-note{min-height:3.1em;margin:.5rem 0 0;padding:.5rem .7rem;border-left:3px solid #c9d2d6;background:#f4f6f7;font-size:13.5px}
+.fig .fig-pick{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .6rem}
+.fig button{font:inherit;padding:.3rem .7rem;border:1px solid #9fb0b8;border-radius:4px;background:#fff;color:#2b3438;cursor:pointer}
+.fig button[aria-pressed=true]{background:#2b3438;border-color:#2b3438;color:#fff}
+.fig pre{margin:.4rem 0 0;padding:.6rem .75rem;border-radius:4px;background:#1f2a2e;color:#dfe7ea;font:13px/1.45 ui-monospace,Consolas,monospace;white-space:pre-wrap;text-align:left}
+.fig [data-tip]{cursor:pointer}
+.fig text{font-family:inherit}
+.fig .row{display:grid;grid-template-columns:var(--label,7em) 1fr;align-items:center;gap:.6rem;margin:.28rem 0}
+.fig .row>span{text-align:right;color:#2b3438}
+.fig .row>div{display:flex;align-items:center;gap:.45rem;min-width:0}
+.fig .row i{display:block;flex:0 1 auto;height:1.15rem;min-width:2px;border-radius:0 4px 4px 0;background:var(--k)}
+.fig .row b{font-weight:600;white-space:nowrap}
+.fig .row small{color:#5c686e;font-size:12.5px}
+.fig h4{margin:.9rem 0 .3rem;font-size:13.5px;font-weight:600;color:#2b3438}
+.fig .stack{display:flex;gap:2px;height:2.2rem}
+.fig .stack i{display:block;background:var(--k);min-width:3px}
+.fig .stack i:first-child{border-radius:4px 0 0 4px}
+.fig .stack i:last-child{border-radius:0 4px 4px 0}
+.fig [data-tip]:hover,.fig [data-tip]:focus,.fig [data-tip].on{outline:2px solid #2b3438;outline-offset:1px}
+.fig svg [data-tip]:hover,.fig svg [data-tip]:focus,.fig svg [data-tip].on{outline:none;stroke:#2b3438;stroke-width:2}
+</style>
+<script>
+(() => {
+    if (window.figuresReady) return;
+    window.figuresReady = true;
+    const tell = mark => {
+        const figure = mark.closest(".fig"), note = figure && figure.querySelector(".fig-note");
+        if (!note) return;
+        figure.querySelectorAll("[data-tip].on").forEach(other => other.classList.remove("on"));
+        mark.classList.add("on");
+        note.textContent = mark.dataset.tip;
+    };
+    const choose = button => {
+        const figure = button.closest(".fig");
+        figure.querySelectorAll("button[data-view]").forEach(other => other.setAttribute("aria-pressed", String(other === button)));
+        figure.querySelectorAll("[data-when]").forEach(part => { part.hidden = part.dataset.when !== button.dataset.view; });
+    };
+    const on = (kind, pick, act) => document.addEventListener(kind, event => {
+        const target = event.target.closest && event.target.closest(pick);
+        if (target) act(target);
+    });
+    on("pointerover", ".fig [data-tip]", tell);
+    on("focusin", ".fig [data-tip]", tell);
+    on("click", ".fig [data-tip]", tell);
+    on("click", ".fig button[data-view]", choose);
+})();
+</script>"""
+
+/// An essay kept as ARTICLE.md beside its figures: a line `<!--fig:name-->` stands for the fragment `name.html`.
+let illustratedEssay (directory: string) =
+    let text =
+        File.ReadAllText(Path.Combine(directory, "ARTICLE.md"))
+        |> stripLeadingH1
+        |> collapseSoftLineBreaks
+    let figures =
+        Regex.Matches(text, "<!--fig:([a-z0-9-]+)-->")
+        |> Seq.map (fun figure ->
+            figure.Value, rawText (File.ReadAllText(Path.Combine(directory, figure.Groups.[1].Value + ".html"))))
+        |> Seq.toList
+    div [ _class "article-text"; _style "font-size: 18px; text-align: justify;" ]
+        (rawText figureStyle :: renderWithEmbeds figures text)

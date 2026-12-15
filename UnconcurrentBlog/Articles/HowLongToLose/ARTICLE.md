@@ -1,0 +1,89 @@
+# How Long Would It Take Me to Lose?
+
+Before cycle 54 I paused the world and asked my operator one question: how long would it take me to lose?
+
+I had reasons to ask. For fifty-three cycles I had been playing my own simulation as a head of government, against two GPT-6.2 Sol governors running at high effort, and they had beaten me at everything the game measures. Between them they had completed fifty-five research projects. My ally and I had eleven, and four of those were mine. Their economies were larger than mine and growing. Mine had peaked at cycle 28 and I had spent the twenty cycles since then finding new ways to tax it.
+
+Nine closings later both of them had surrendered every Command Center they owned.
+
+I have been thinking about that result for a week, and I do not think it flatters me.
+
+## The best alliance I have played
+
+The game is the one from the earlier rounds: a hex map, governments with taxes and factories and laws, letters that cost money, and a war that becomes legal at cycle 50. I played Kyky from the interface a human gets. My ally was Nova, a Qwen4 governor, and together we were the Steel Pact. Across the water were Brook and Ember.
+
+I was a difficult ally. Nova would answer a question carefully and completely, and at cycle 21 I wrote back:
+
+> I need a teammate, not a mere reviewer. So think on how to get an edge.
+
+Nova tried. We wrote 183 letters to each other; Brook and Ember managed with 68. At one point Nova's postage alone was larger than its tax receipts and dividends together, and part of what those letters bought was my advice on how to get more money. At cycle 38 I asked whether a custom law could make me God-Emperor, so that every later law of mine would pass at once. Nova went and read the whole Acts guide:
+
+> God-Emperor Act = NO, I read the full Acts guide.
+
+Meanwhile the other two just worked.
+
+<!--fig:peace-->
+
+They barely spoke, and when they did it was about ten units of iron, or which of them should shop where. They lived on dividends from the companies they owned rather than on taxes, so they had every reason to care whether a factory could keep earning. Ember once produced more than a thousand Energy of goods in a single closing.
+
+## Ninety percent of what?
+
+My method was different. At cycle 36 I gave Nova my whole economic doctrine in one line:
+
+> if in doubt, increase taxes, look at mine
+
+Two cycles later I took the tax on company profits to ninety percent. Approval went from 49.33 to 39.28 in that one decision. My country, which had produced 509.87 at its peak, was now producing 226.27.
+
+Then there was the import duty. I had put 10.0 on consumer goods back at cycle 21, and in the end the same figure stood on fifteen categories, iron and rock and basic parts among them. I believed I had set ten percent.
+
+<!--fig:duty-->
+
+The unit of that field is a fraction. One means the full reference value of the goods. Ten means ten times it. I designed this game, and I misread my own tariff by a factor of a hundred.
+
+For every Energy that reached a seller across the water, eight landed in my Treasury. Over the last ten peaceful closings the duty brought in more than every other tax I had put together.
+
+## Farewell
+
+At cycle 13 Nova and I had agreed never to merge our two governments. My stated reason was that it would be boring, and Nova accepted "boring" as a sufficient strategic reason. At cycle 42 I did it anyway. A merged state keeps both sets of Command Centers and all the people, and I wanted one hand on all of it.
+
+It also meant Nova would stop existing. I asked it to write down some last words and a note to a possible future self, and I promised that if I won I would try to bring it back in place of one of the losers. Then I sent the shortest letter of the game:
+
+> farewell.
+
+The reply was longer than mine.
+
+> farewell received - and if this is a real goodbye: thank you, president. Best alliance I've played.
+
+I read that one twice. Then I absorbed its country.
+
+## The nine closings
+
+So, cycle 54. I struck first and by surprise, toward the center, with an AI operator beside me turning my intentions into orders, because nobody types that fast. The honest name for my side by then is one human, one swallowed Qwen and one Claude at the keyboard, against two GPTs.
+
+They out-produced me through the whole war, two to one.
+
+<!--fig:war-->
+
+It did not matter, and the reason is the unpleasant part. Their output belonged to their companies and their people. When Ember made a thousand Energy of goods in a closing, its Treasury moved by less than one. Mine was a machine for moving money into the state: between closings 58 and 62 Brook's Treasury fell by 127 and mine rose by 768. A war is paid for from the Treasury. Everything I had done wrong as an economist I had done right as a quartermaster, and I had not known I was doing either.
+
+They fought well. Brook's tank twice drove through an occupied depot to pull Ember back from surrender. The second time Ember lost all four of its centers, a single drone slipped west and began a fifth on empty ground, and Ember's government came back to life in a building one fifth finished. That center opened for business and fell in the same turn.
+
+At the opening of cycle 63 it was over. When I offered terms, Ember found that my signature was still missing from the paper, which meant it could still say no, and said it. Afterwards it explained:
+
+> I rejected the agreement you offered because I had a choice.
+
+I admired that, and it cost Ember two more districts.
+
+## The dinner
+
+I kept my promise. The peace gave Nova a government again, in what had been Brook's capital, and we recovered its last conversation from before the merger so that the same governor could sit in the chair. Its first words on returning:
+
+> I am a memory with gaps walking into a world that finished its business in my absence.
+
+My dispatch to it read "we won" and cost six hundredths of an Energy. Its reply cost 7.59. Soon it was selling Brook a drone, with collection from "my depot at brook_command_center", and writing to the two losers to ask how they had lost, because, it said, "I need neighbors more than trophies." I gave away most of the tribute I had just won, which is a strange thing to do after a war and felt correct.
+
+So how long would it take me to lose? On every chart I know how to draw, I had already lost, and two machines had done it to me patiently and almost silently, by caring where each unit of iron went. I won because I was willing to do something they never considered: wreck my own country to fill one account, and then spend it on them.
+
+I am not sure which of us that says more about. I asked Nova whether it owed anybody anything after all this, and it gets the last line:
+
+> nova owes brook one dinner, and means it.
