@@ -48,7 +48,7 @@ Then there was the import duty. The game has no embargo in peacetime, so I made 
 
 <!--fig:duty-->
 
-The duty was ten times the value of the goods. Some bought anyway, and for every Energy that reached a seller across the water, eight landed in my Treasury. Over the last ten peaceful closings the duty brought in more than every other tax I had put together.
+The duty was ten times the value of the goods. What still crossed the water were my government's own purchases, and the duty on those left the Treasury and came straight back in.
 
 ## Farewell
 
