@@ -74,7 +74,7 @@ He founded nothing. Those centers had been standing since closing 18, more than 
 
 So I ended the round with one model that acted on a world it had partly invented, corrected itself when told, and then invented the history of the correction; and another that saw its world accurately and wrote it down to nobody. The first one won, three Command Centers to none, and it was not close.
 
-The better model won. SubQ Savant has real strengths: it is fast, and it holds four million tokens of context. Qwen4 is the smarter of the two, and not only in my arena. In the other agentic work I have given it, it is usable at about the level of Sonnet 3.5: you have to put it in a loop, with a planner, reviewers and developers around it, but then it does the work.
+The better model won. SubQ Savant has real strengths: it is fast, and it holds four million tokens of context. Qwen4 is the smarter of the two, and not only in my arena. In the other agentic work I have given it, it is usable at about the level of Sonnet 3.5. It needs a loop around it, with a planner, reviewers and developers, and inside that loop it does the work.
 
 Savant I would not put to work yet. It was the more disciplined side, and discipline is not intelligence, in the same way that education is not. It saw its world accurately, wrote it down, and never did one thing about it that nobody had asked for.
 
