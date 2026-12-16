@@ -179,60 +179,98 @@ let internal defaultMetas = [
                 padding: 2rem 0;
             }
                     
-            .articles {
-                display: grid;
-                grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-                gap: 2rem;
-            }
-                    
-            .article-card {
-                background-color: white;
-                border-radius: 8px;
-                overflow: hidden;
-                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-                transition: transform 0.1s, box-shadow 0.1s;
+            .entries {
+                max-width: 860px;
+                margin: 0 auto;
             }
 
-            a.article-card {
-                text-decoration: none;
-                color: inherit;
-                display: block;
+            .year-title {
+                font-size: 1rem;
+                font-weight: 400;
+                letter-spacing: 0.12em;
+                color: var(--dark-gray);
+                border-bottom: 1px solid var(--medium-gray);
+                padding-bottom: 0.3rem;
+                margin: 2.5rem 0 0;
             }
-                    
-            .article-card:hover {
-                transform: translateY(-5px);
-                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+            .year:first-child .year-title {
+                margin-top: 0;
             }
-                    
-            .article-image {
-                display: block;
+
+            .entry {
+                display: flex;
+                gap: 2rem;
+                align-items: center;
+                padding: 1.8rem 0;
                 border-bottom: 1px solid var(--light-gray);
             }
 
-            .article-image img {
-                display: block;
-                width: 100%%;
-                aspect-ratio: 16 / 10;
-                object-fit: contain;
-                background-color: white;
+            .year .entry:last-child {
+                border-bottom: none;
             }
 
-            .article-content {
-                padding: 1.5rem;
+            .entry-text {
+                flex: 1;
+                min-width: 0;
             }
-                    
-            .article-meta {
+
+            .entry-meta {
                 display: flex;
-                justify-content: space-between;
-                margin-bottom: 0.8rem;
-                font-size: 0.9rem;
+                flex-wrap: wrap;
+                align-items: baseline;
+                gap: 0.2rem 0.9rem;
+                font-size: 0.85rem;
+                color: var(--dark-gray);
+                margin-bottom: 0.35rem;
+            }
+
+            .entry-meta time {
+                color: var(--text-color);
+            }
+
+            .entry-tag {
                 color: var(--dark-gray);
             }
-                    
-            .article-date {
-                font-style: italic;
+
+            .entry-title {
+                font-size: 1.65rem;
+                font-weight: 400;
+                line-height: 1.25;
+                margin-bottom: 0.5rem;
             }
-                    
+
+            .entry-title a {
+                color: var(--accent-color);
+                text-decoration: none;
+            }
+
+            .entry-title a:hover {
+                color: var(--primary-color);
+                text-decoration: underline;
+                text-decoration-thickness: 1px;
+                text-underline-offset: 0.2em;
+            }
+
+            .entry-description {
+                font-size: 1.05rem;
+                color: #444;
+            }
+
+            .entry-image {
+                flex: 0 0 210px;
+                display: block;
+            }
+
+            .entry-image img {
+                display: block;
+                width: 100%%;
+                height: auto;
+                background-color: white;
+                border: 1px solid var(--light-gray);
+                border-radius: 6px;
+            }
+
             .article-tags {
                 display: flex;
                 flex-wrap: wrap;
@@ -256,35 +294,6 @@ let internal defaultMetas = [
                 border-radius: 4px;
                 font-size: 0.8rem;
                 font-weight: 500;
-            }
-                    
-            .article-title,
-            .article-title h2 {
-                font-size: 1.4rem;
-                margin-bottom: 0.8rem;
-                color: var(--accent-color);
-                text-decoration: none;
-            }
-                    
-            .article-description {
-                color: var(--text-color);
-                margin-bottom: 1rem;
-                display: -webkit-box;
-                -webkit-line-clamp: 3;
-                -webkit-box-orient: vertical;
-                overflow: hidden;
-            }
-                    
-            .read-more {
-                display: inline-block;
-                color: var(--primary-color);
-                font-weight: 500;
-                text-decoration: none;
-                transition: color 0.3s;
-            }
-                    
-            .read-more:hover {
-                color: var(--secondary-color);
             }
                     
             /* Footer */
@@ -369,8 +378,16 @@ let internal defaultMetas = [
 
             /* Responsive Design */
             @media (max-width: 768px) {
-                .articles {
-                    grid-template-columns: 1fr;
+                .entry {
+                    flex-direction: column-reverse;
+                    align-items: stretch;
+                    gap: 1rem;
+                }
+
+                .entry-image {
+                    flex-basis: auto;
+                    max-width: 260px;
+                    margin: 0 auto;
                 }
                         
                 .nav-container {

@@ -26,25 +26,35 @@ let private renderTag (tag: string) =
 let private authors article =
     p [ _class "article-authors" ] [ for author in article.Authors do a (match author.Link with None -> [] | Some link -> [_href link; _target "_blank"; _rel "noopener noreferrer"]) [str author.Name] ]
 
-// Helper function to render a single article card
-let private renderArticleCard (article: Article) =
-    div [ _class "article-card"; ] [
-        match article.CardImage with
+let private months = [| "January"; "February"; "March"; "April"; "May"; "June"; "July"; "August"; "September"; "October"; "November"; "December" |]
+
+let private renderArticleEntry (entry: Article) =
+    let link = $"/articles/{entry.Id}.html"
+    article [ _class "entry" ] [
+        div [ _class "entry-text" ] [
+            p [ _class "entry-meta" ] [
+                time [ attr "datetime" (entry.Date.ToString "yyyy-MM-dd") ] [ strf "%i %s" entry.Date.Day months[entry.Date.Month - 1] ]
+                for tag in entry.Tags do
+                    span [ _class "entry-tag" ] [ str tag ]
+            ]
+            h2 [ _class "entry-title" ] [ a [ _href link ] [ str entry.Title ] ]
+            p [ _class "entry-description" ] [ str entry.Description ]
+        ]
+        match entry.CardImage with
         | Some image ->
-            a [ _href $"/articles/{article.Id}.html"; _class "article-image"; attr "tabindex" "-1"; attr "aria-hidden" "true" ] [
+            a [ _href link; _class "entry-image"; attr "tabindex" "-1"; attr "aria-hidden" "true" ] [
                 img [ _src image; _alt ""; attr "loading" "lazy" ]
             ]
         | None -> ()
-        div [ _class "article-content" ] [
-            div [ _class "article-meta" ] [
-                span [ _class "article-date" ] [ strf "%i-%02i-%02i" article.Date.Year article.Date.Month article.Date.Day ]
+    ]
+
+let private renderArticleList (articles: Article list) =
+    div [ _class "entries" ] [
+        for year, articles in articles |> List.groupBy (fun article -> article.Date.Year) do
+            section [ _class "year" ] [
+                h2 [ _class "year-title" ] [ str (string year) ]
+                yield! articles |> List.map renderArticleEntry
             ]
-            div [ _class "article-tags" ] (article.Tags |> List.map renderTag)
-            a [ _href $"/articles/{article.Id}.html"; _class "article-title" ] [h2 [] [ str article.Title ]]
-            authors article
-            p [ _class "article-description" ] [ str article.Description ]
-            a [ _href $"/articles/{article.Id}.html"] [span [ _class "read-more" ] [ str "Read more →" ]]
-        ]
     ]
 
 let private page (fileName: string) headItems bodyItems = 
@@ -133,8 +143,8 @@ let internal pages = [
 
         // Main Content
         main [] [
-            div [ _class "container"; _style "width: 100%; padding: 0px;" ] [
-                div [ _class "articles" ] (Articles.allArticles |> List.map renderArticleCard)
+            div [ _class "container" ] [
+                renderArticleList Articles.allArticles
             ]
         ]
     ]
