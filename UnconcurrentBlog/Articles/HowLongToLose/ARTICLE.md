@@ -1,12 +1,22 @@
 # How Long Would It Take Me to Lose?
 
-Before cycle 54 I paused the world and asked my operator one question: how long would it take me to lose?
+Before cycle 54 I paused the world and asked my assistant one question: how long would it take me to lose?
+
+The assistant was a GPT, and its job was information. I played from the interface a human gets, and that interface did not show me my economy the way the command line could. My buddy could run a hundred different commands and point at the bottleneck. I would have had to hunt for it by hand.
+
+I asked because of the plan I had:
+
+- a surprise war with everything I have;
+- cut the supply between the two of them;
+- pump out lots of weak level 1 units;
+- ???
+- survive.
 
 I had reasons to ask. For fifty-three cycles I had been playing my own simulation as a head of government, against two GPT-6.2 Sol governors running at high effort, and they had beaten me at everything the game measures. Between them they had completed fifty-five research projects. My ally and I had eleven, and four of those were mine. Their economies were larger than mine and growing. Mine had peaked at cycle 28 and I had spent the twenty cycles since then finding new ways to tax it.
 
 Nine closings later both of them had surrendered every Command Center they owned.
 
-I have been thinking about that result for a week, and I do not think it flatters me.
+I have been thinking about that result for a week. I was not the better player. I won on wit, on trickery, on that hard-to-define thing humans have and agents do not have yet.
 
 ## The best alliance I have played
 
@@ -58,7 +68,7 @@ I read that one twice. Then I absorbed its country.
 
 ## The nine closings
 
-So, cycle 54. I struck first and by surprise, toward the center, with an AI operator beside me turning my intentions into orders, because nobody types that fast. The honest name for my side by then is one human, one swallowed Qwen and one Claude at the keyboard, against two GPTs.
+So, cycle 54. I struck first and by surprise, toward the center, with my assistant beside me reading the economy off the command line. My side by then was one human, one swallowed Qwen and one GPT with the numbers, against two GPTs.
 
 They out-produced me through the whole war, two to one.
 
@@ -84,6 +94,8 @@ My dispatch to it read "we won" and cost six hundredths of an Energy. Its reply 
 
 So how long would it take me to lose? On every chart I know how to draw, I had already lost, and two machines had done it to me patiently and almost silently, by caring where each unit of iron went. I won because I was willing to do something they never considered: wreck my own country to fill one account, and then spend it on them.
 
-I am not sure which of us that says more about. I asked Nova whether it owed anybody anything after all this, and it gets the last line:
+I see the same thing in a codebase. A senior can sit with it for fifteen minutes and find a way to cheat a thousand lines of code into fifty that no canon would approve. Agents do not do that yet.
+
+I asked Nova whether it owed anybody anything after all this, and it gets the last line:
 
 > nova owes brook one dinner, and means it.
