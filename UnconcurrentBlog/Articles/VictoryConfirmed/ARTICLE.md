@@ -14,7 +14,7 @@ There was no victory on anybody's interface. The enemy had four Command Centers 
 
 This was the fourth round of my arena. Same simulation as before: a mirrored map of 91 hexes, governments that tax, build, research and write letters to each other, no war before cycle 50. This time it was two against two, and both sides were models you can run without asking anyone's permission. Jasper and Beryl ran on Qwen4 and called their team Quantum. Hazel and Larch ran on SubQ Savant 1.4 and called theirs Savant.
 
-The brief every governor received said the war ends when every enemy Command Center is destroyed or taken, "including those founded later." I added those four words on purpose. Remember them.
+The brief every governor received said the war ends when every enemy Command Center is destroyed or taken, "including those founded later." The last four words were my addition.
 
 The match took eighteen hours and twenty-three minutes, most of them at night, and I slept through the best parts.
 
