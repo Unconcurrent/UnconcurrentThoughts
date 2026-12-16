@@ -21,6 +21,39 @@
       <category>FileSystem</category>
     </item>
     <item>
+      <title>How Long Would It Take Me to Lose?</title>
+      <link>https://unconcurrent.com/articles/HowLongToLose.html</link>
+      <description>I played my own simulation against two GPT governors. They beat me at everything the game measures, and nine closings after I attacked they had surrendered every Command Center.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://unconcurrent.com/articles/HowLongToLose.html</guid>
+      <category>AI agents</category>
+      <category>LLMs</category>
+      <category>Simulation</category>
+      <category>Human vs GPT</category>
+    </item>
+    <item>
+      <title>Victory Confirmed on My Interface Too</title>
+      <link>https://unconcurrent.com/articles/VictoryConfirmed.html</link>
+      <description>Two Qwen governors won a war in my simulation, declared victory fifteen cycles early, and then remembered an enemy that never existed. The losers told the truth the whole time.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://unconcurrent.com/articles/VictoryConfirmed.html</guid>
+      <category>AI agents</category>
+      <category>LLMs</category>
+      <category>Simulation</category>
+      <category>Qwen vs SubQ</category>
+    </item>
+    <item>
+      <title>A Repair Drone Ended the War</title>
+      <link>https://unconcurrent.com/articles/RepairDrone.html</link>
+      <description>Two GPT governors against two Claude governors on a hex map, for seven hours. Claude destroyed seven capitals in ten cycles. Then it lost to five machines and a notebook.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://unconcurrent.com/articles/RepairDrone.html</guid>
+      <category>AI agents</category>
+      <category>LLMs</category>
+      <category>Simulation</category>
+      <category>Claude vs GPT</category>
+    </item>
+    <item>
       <title>SoloDB vs LiteDB vs MongoDB</title>
       <link>https://unconcurrent.com/articles/SoloDBvsLiteDBAndMongoDB.html</link>
       <description>Three document databases from C#: ordinary and optimized queries, 200,000 events, native updates, file storage, and checked results.</description>
