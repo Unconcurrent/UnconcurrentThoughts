@@ -48,7 +48,7 @@ I turned mine into a war economy. All the money would go round the government: f
 
 Two cycles later I took the tax on company profits to ninety percent. Approval went from 49.33 to 39.28 in that one decision. At cycle 41 I set it back to sixty, where it stayed. My country, which had produced 509.87 at its peak, was now producing 226.27.
 
-In the ten closings before the war about a thousand Energy went through my Treasury each closing. Brook's took in 134. Most of mine went out as orders to my own drones, which bought the materials and built seven fortresses and three power stations while the robotics factories turned out warbots. It came back as 190 in tax on profits and 173 in tax on wages and sales.
+In the ten closings before the war about a thousand Energy went through my Treasury each closing. Brook's took in 134. Most of mine went out as orders to my own drones, which bought the materials and built seven fortresses and three power stations while the robotics factories turned out warbots. It came back as 194 from company profits and 173 in tax on wages and sales.
 
 <!--fig:loop-->
 
