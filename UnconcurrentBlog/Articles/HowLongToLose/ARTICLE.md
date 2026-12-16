@@ -76,11 +76,19 @@ They out-produced me through the whole war, two to one.
 
 It did not matter, because mine was a war economy and theirs were not. Their output belonged to their companies and their people. When Ember made a thousand Energy of goods in a closing, its Treasury moved by less than one. I had turned my country into a loop: the government paid the war industry, the factories, the iron, the resources; the war industry paid the people; and the people paid it back to the government in high taxes. That is why my economy looked so small on every chart. Between closings 58 and 62 Brook's Treasury fell by 127 and mine rose by 768. A war is paid for from the Treasury.
 
+My first move was the obvious one. In cycle 54 I ordered ten warbots onto the center tile, 0,0, the front line. A Brook tank took that tile in the same cycle, and my ten were back in the capital at the end of it.
+
 <!--fig:feint-->
+
+So I turned around. There is another land bridge in the north-west, over -1,-1 and -2,0, and it was not defended: Ember had one warbot in that whole quarter. One of mine walked across it in cycle 54 and took the tile at -3,1, which carries more buildings than any other tile in the world. In cycle 55 seven more followed.
 
 <!--fig:bridge-->
 
+That hub changed hands for the rest of the war. I took it in cycles 54, 57, 58, 59 and 61, and each time a Brook tank or Ember's one warbot freed it again. Behind it was the uranium. Ember had claimed the only uranium tile on the map, at -2,-2, in cycle 21, and had two mines on it. The one way to it by land goes through the Command Center at -3,-1. I took that in cycle 58 to cut them from it, and in cycle 59 a single warbot walked onto the uranium tile and I had the whole industry.
+
 <!--fig:uranium-->
+
+Then the railguns, a sort of artillery. A railgun has 20 hit points where a warbot has 150, and it stands behind the tanks. To find them I attacked along the whole front: in cycles 60 and 61 over 0,0 and over Brook's bridge at 1,1 at once, and out again. Three railguns died at -1,3 in cycle 60. In cycle 62 ten warbots drove from my capital to -3,3 in a single cycle and the last four died. They had ten railguns in that war and lost all ten. I built twelve warbots in those nine cycles and lost seven. The two of them built three machines between them. They never left the defensive, and it felt to me as if their supply lines were narrow.
 
 <!--fig:railgun-->
 
