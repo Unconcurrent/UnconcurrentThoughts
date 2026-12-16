@@ -51,21 +51,6 @@ Milliseconds; lower is faster. The fastest column is bold.
 
 Milliseconds; lower is faster. The fastest column is bold.
 
-### Separate preparation observations
-
-<div style="overflow-x: auto;">
-
-| Operation | SoloDB 1.4.3 | SoloDB 1.3.0 | LiteDB 5.0.21 | MongoDB 8.3.11 |
-|---|---:|---:|---:|---:|
-| Build common indexes and prepare statistics | 1,162.29 | 1,033.25 | 12,409.49 | **932.76** |
-| Prepare seven retained read shapes | 217.49 | 143.95 | 24.64 | **7.62** |
-
-</div>
-
-Milliseconds; lower is faster. The fastest column is bold.
-
-Preparation is different work in each engine: SoloDB translates the queries, LiteDB and MongoDB only build client objects.
-
 ### Separate file-edit workloads
 
 <div style="overflow-x: auto;">

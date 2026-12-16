@@ -141,13 +141,11 @@ Paging is where 1.4 moved the most, and the reason is a single choice inside SQL
 
 Files moved as much. Uploading 200 files takes 29.5 ms instead of 138.6, and reading their first kilobyte takes half the time it did. Editing inside a large file is up to four times as fast as in 1.3. Against LiteDB and MongoDB, which read the whole file, change it and write it back, it is fifty to several hundred times faster.
 
-Two costs paid once went up: building the indexes takes 1.16 s instead of 1.03, and preparing the seven compiled queries 217 ms instead of 144.
-
 ## MongoDB and LiteDB
 
 MongoDB earns its own paragraph again. It sells itself as ACID, and a standalone server still cannot run a transaction over more than one document: even on a single machine I had to set up and initialize a replica set first. Last time the 200,000-document insert did not fit in a 2 GiB cache and died with error 388, and it still needs 4 GiB. Once it runs, it pays for being a server. A thousand point lookups take 258 ms, against 9.8 in SoloDB. Counting every document takes 27.8 ms; SoloDB answers in 0.16. Uploading the files takes 511 ms, seventeen times SoloDB's 29.5. It wins the bulk insert and the ten sequential pages, with a separate server, a replica set and four gigabytes of cache behind it.
 
-LiteDB runs inside the application like SoloDB, so it has no server to blame. It needs 12.4 s to build the indexes SoloDB builds in 1.16, 97 ms to count what SoloDB counts in 0.16, and 1.6 s for the ten pages SoloDB returns in 47 ms. Grouping 200,000 users by the first letter of their name takes it 1.24 s, and SoloDB 77 ms.
+LiteDB runs inside the application like SoloDB, so it has no server to blame. It needs 97 ms to count what SoloDB counts in 0.16, and 1.6 s for the ten pages SoloDB returns in 47 ms. Grouping 200,000 users by the first letter of their name takes it 1.24 s, and SoloDB 77 ms.
 
 <!-- comparison-results -->
 
