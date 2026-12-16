@@ -12,7 +12,7 @@ I asked because of the plan I had:
 - ???
 - survive.
 
-For fifty-three cycles I had been playing my own simulation as a head of government, against two GPT-6.2 Sol governors running at high effort, and they had beaten me at everything the game measures. Between them they had completed fifty-five research projects. My ally and I had eleven, and four of those were mine. Their economies were larger than mine and growing. Mine had peaked at cycle 28 and I had spent the twenty cycles since then finding new ways to tax it.
+For fifty-three cycles I had been playing my own simulation as a head of government, against two GPT-6.2 Sol governors running at high effort, and they had beaten me at everything the game measures. Between them they had completed fifty-five research projects. My ally and I had eleven, and four of those were mine. Their economies were larger than mine and growing. Mine had peaked at cycle 28, and I had spent the twenty cycles since then turning it into a war economy.
 
 Nine closings later both of them had surrendered every Command Center they owned.
 
@@ -72,7 +72,7 @@ They out-produced me through the whole war, two to one.
 
 <!--fig:war-->
 
-It did not matter, and the reason is the unpleasant part. Their output belonged to their companies and their people. When Ember made a thousand Energy of goods in a closing, its Treasury moved by less than one. Mine was a machine for moving money into the state: between closings 58 and 62 Brook's Treasury fell by 127 and mine rose by 768. A war is paid for from the Treasury. Everything I had done wrong as an economist I had done right as a quartermaster, and I had not known I was doing either.
+It did not matter, because mine was a war economy and theirs were not. Their output belonged to their companies and their people. When Ember made a thousand Energy of goods in a closing, its Treasury moved by less than one. I had turned my country into a loop: the government paid the war industry, the factories, the iron, the resources; the war industry paid the people; and the people paid it back to the government in high taxes. That is why my economy looked so small on every chart. Between closings 58 and 62 Brook's Treasury fell by 127 and mine rose by 768. A war is paid for from the Treasury.
 
 They fought well. Brook's tank twice drove through an occupied depot to pull Ember back from surrender. The second time Ember lost all four of its centers, a single drone slipped west and began a fifth on empty ground, and Ember's government came back to life in a building one fifth finished. That center opened for business and fell in the same turn.
 
@@ -90,7 +90,7 @@ I kept my promise. The peace gave Nova a government again, in what had been Broo
 
 My dispatch to it read "we won" and cost six hundredths of an Energy. Its reply cost 7.59. Soon it was selling Brook a drone, with collection from "my depot at brook_command_center", and writing to the two losers to ask how they had lost, because, it said, "I need neighbors more than trophies." I gave away most of the tribute I had just won, which is a strange thing to do after a war and felt correct.
 
-So how long would it take me to lose? On every chart I know how to draw, I had already lost, and two machines had done it to me patiently and almost silently, by caring where each unit of iron went. I won because I was willing to do something they never considered: wreck my own country to fill one account, and then spend it on them.
+So how long would it take me to lose? On every chart I know how to draw, I had already lost, and two machines had done it to me patiently and almost silently, by caring where each unit of iron went. I won because I did something they never considered: I turned a whole country into a war economy with one account at the end of it, and then spent that account on them.
 
 I see the same thing in a codebase. A senior can sit with it for fifteen minutes and find a way to cheat a thousand lines of code into fifty that no canon would approve. Agents do not do that yet.
 
