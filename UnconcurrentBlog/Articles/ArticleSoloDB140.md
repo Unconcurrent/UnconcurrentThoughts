@@ -76,7 +76,7 @@ int[] values = JsonValue.ParseInto<int[]>(json);
 Console.WriteLine(values.Length);
 ```
 
-I measured both routes inside the same package. The direct one won all 156 comparisons, and at the median it needed 44% of the tree's time. SoloDB writes its own documents the same way.
+Against its own tree route it won all 156 comparisons, at the median in 44% of the time. Against the two JSON libraries every .NET developer already has, the picture is the same. A typical model is written in 0.42 µs by SoloDB, 1.19 by System.Text.Json with its source generator, and 3.08 by Newtonsoft; it is read back in 1.66, 2.37 and 5.09. An array of 4,096 numbers takes SoloDB 41 µs to write, System.Text.Json 87 and Newtonsoft 254. The one case System.Text.Json wins clearly is a single long string, which it writes four times faster, and it allocates less when writing, because it rents its buffer from a pool where SoloDB grows its own. SoloDB writes its own documents the same way.
 
 ## Numbers that stay numbers
 
@@ -149,10 +149,10 @@ LiteDB runs inside the application like SoloDB, so it has no server to blame. It
 
 <!-- comparison-results -->
 
-And the JSON comparison, for one 225-character model:
+And the JSON comparison, median microseconds per operation over UTF-8, with managed bytes in brackets:
 
 <!-- typed-json-results -->
 
-Everything here can be run again: the [method](/benchmarks/document-databases/METHODOLOGY.md), the [runner](/benchmarks/document-databases/Program.cs) and its [project](/benchmarks/document-databases/DocumentDatabases.csproj), the samples for [SoloDB 1.4.3](/benchmarks/document-databases/release-1.4/solodb-1.4.3.json), [SoloDB 1.3.0](/benchmarks/document-databases/release-1.4/solodb-1.3.0.json), [LiteDB 5.0.21](/benchmarks/document-databases/release-1.4/litedb-5.0.21.json) and [MongoDB 8.3.11](/benchmarks/document-databases/release-1.4/mongodb-8.3.11.json), and the [JSON report](/benchmarks/typed-json/comparison.md) with its [runner](/benchmarks/typed-json/TypedJsonComparison.cs).
+Everything here can be run again: the [method](/benchmarks/document-databases/METHODOLOGY.md), the [runner](/benchmarks/document-databases/Program.cs) and its [project](/benchmarks/document-databases/DocumentDatabases.csproj), the samples for [SoloDB 1.4.3](/benchmarks/document-databases/release-1.4/solodb-1.4.3.json), [SoloDB 1.3.0](/benchmarks/document-databases/release-1.4/solodb-1.3.0.json), [LiteDB 5.0.21](/benchmarks/document-databases/release-1.4/litedb-5.0.21.json) and [MongoDB 8.3.11](/benchmarks/document-databases/release-1.4/mongodb-8.3.11.json), and the JSON reports [against System.Text.Json and Newtonsoft](/benchmarks/typed-json/engines.md) and [against the tree route](/benchmarks/typed-json/comparison.md) with their [runner](/benchmarks/typed-json/TypedJsonComparison.cs).
 
 The [changelog](https://github.com/Unconcurrent/SoloDB/blob/master/CHANGELOG.md) lists every change with an example, and the [documentation](https://solodb.org/docs.html) covers each of these in depth.

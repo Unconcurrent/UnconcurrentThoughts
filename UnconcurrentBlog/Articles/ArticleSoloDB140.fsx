@@ -7,7 +7,7 @@ open ArticleTools
 
 let private articleBodyMd =
     let results = IO.File.ReadAllText(IO.Path.Combine(__SOURCE_DIRECTORY__, "ArticleSoloDB140Results.md"))
-    let json = results.IndexOf("### Direct typed JSON")
+    let json = results.IndexOf("### JSON against")
     IO.File.ReadAllText(IO.Path.Combine(__SOURCE_DIRECTORY__, "ArticleSoloDB140.md"))
         .Replace("<!-- comparison-results -->", results.Substring(0, json))
         .Replace("<!-- typed-json-results -->", results.Substring json)

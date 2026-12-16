@@ -68,21 +68,23 @@ Milliseconds; lower is faster. The fastest column is bold.
 
 Each sample starts from the same 6.25 MiB file. SoloDB writes at the offset and resizes in place; LiteDB and MongoDB read, change and replace the whole file.
 
-### Direct typed JSON and the tree route
+### JSON against System.Text.Json and Newtonsoft
 
 <div style="overflow-x: auto;">
 
-| Route | Operation | Direct, µs | Through JsonValue, µs | Direct, managed B | Tree, managed B |
-|---|---|---:|---:|---:|---:|
-| ordinary | write-utf16 | 0.401 | 2.551 | 1288 | 3240 |
-| ordinary | write-utf8 | 0.338 | 2.864 | 688 | 2640 |
-| ordinary | read-utf16 | 1.303 | 5.010 | 304 | 3928 |
-| ordinary | read-utf8 | 1.357 | 4.421 | 304 | 3928 |
-| generated | write-utf16 | 0.407 | 2.669 | 1288 | 3240 |
-| generated | write-utf8 | 0.347 | 2.826 | 688 | 2640 |
-| generated | read-utf16 | 1.339 | 5.160 | 304 | 3928 |
-| generated | read-utf8 | 1.359 | 4.426 | 304 | 3928 |
+| Case | Operation | SoloDB 1.4.3 | System.Text.Json | Newtonsoft 13.0.4 |
+|---|---|---:|---:|---:|
+| Model, 237 B | Write | **0.415** (696) | 1.187 (264) | 3.084 (2,792) |
+| Model, 237 B | Read | **1.664** (416) | 2.370 (960) | 5.089 (3,728) |
+| Nested, escaped Unicode | Write | **0.636** (1,296) | 1.614 (344) | 3.557 (3,592) |
+| Nested, escaped Unicode | Read | **2.552** (1,640) | 3.035 (1,016) | 5.932 (6,072) |
+| String of 1,202 characters | Write | 1.859 (3,456) | **0.409** (1,232) | 1.821 (9,128) |
+| String of 1,202 characters | Read | 0.617 (2,424) | **0.335** (2,424) | 3.191 (11,336) |
+| int[9] | Write | **0.111** (200) | 0.325 (48) | 0.860 (1,064) |
+| int[9] | Read | **0.424** (208) | 0.517 (280) | 1.277 (2,784) |
+| int[4096], 21 KB | Write | **41.4** (87,072) | 87.1 (21,448) | 254.2 (212,384) |
+| int[4096], 21 KB | Read | **149.3** (32,976) | 191.1 (49,456) | 321.2 (192,840) |
 
 </div>
 
-A 225-character model. Each time is the median of five batches of 1,000 operations; bytes are managed allocations per call.
+Microseconds; lower is faster; the fastest is bold. System.Text.Json uses its source generator. Median of five batches after warm-up; SoloDB's build-time generated route is within 5% of these and allocates the same. The full report has UTF-16 as well.

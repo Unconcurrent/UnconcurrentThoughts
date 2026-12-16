@@ -61,7 +61,7 @@ ReadOnlySpan&lt;<span class="hljs-built_in" style="color: #4EC9B0;">byte</span>&
 <span class="hljs-built_in" style="color: #4EC9B0;">int</span>[] values = JsonValue.ParseInto&lt;<span class="hljs-built_in" style="color: #4EC9B0;">int</span>[]&gt;(json);
 Console.WriteLine(values.Length);
 </code></pre></div>
-<p>I measured both routes inside the same package. The direct one won all 156 comparisons, and at the median it needed 44% of the tree's time. SoloDB writes its own documents the same way.</p><br>
+<p>Against its own tree route it won all 156 comparisons, at the median in 44% of the time. Against the two JSON libraries every .NET developer already has, the picture is the same. A typical model is written in 0.42 µs by SoloDB, 1.19 by System.Text.Json with its source generator, and 3.08 by Newtonsoft; it is read back in 1.66, 2.37 and 5.09. An array of 4,096 numbers takes SoloDB 41 µs to write, System.Text.Json 87 and Newtonsoft 254. The one case System.Text.Json wins clearly is a single long string, which it writes four times faster, and it allocates less when writing, because it rents its buffer from a pool where SoloDB grows its own. SoloDB writes its own documents the same way.</p><br>
 <h2 id="numbers-that-stay-numbers">Numbers that stay numbers</h2><hr style="opacity: 0.1;">
 <p>Before 1.4 a Decimal went into the document as a JSON number, and SQLite reads JSON numbers as doubles. A double holds about sixteen significant digits, which is fine for a temperature and not for money: two amounts that differed further down were equal to SQLite, in a filter, in a sort and in an index.</p><br>
 <p>In 1.4 Decimal and BigInteger values are stored exactly, in a form that sorts in numerical order, so <code style="background-color: #d7d7d7; color: black;">Where</code>, <code style="background-color: #d7d7d7; color: black;">OrderBy</code> and indexes work on the real value. BigInteger is no longer squeezed through the Decimal range on the way, and a new <code style="background-color: #d7d7d7; color: black;">DecimalMath</code> class does square roots, logarithms and trigonometry on decimals without a trip through Double.</p><br>
@@ -331,89 +331,94 @@ articles.EnsureSearchIndex(<span class="hljs-string" style="color: #D69D85;">&qu
 </div>
 <p>Milliseconds; lower is faster. The fastest column is bold.</p><br>
 <p>Each sample starts from the same 6.25 MiB file. SoloDB writes at the offset and resizes in place; LiteDB and MongoDB read, change and replace the whole file.</p><br>
-<p>And the JSON comparison, for one 225-character model:</p><br>
-<h3 id="direct-typed-json-and-the-tree-route">Direct typed JSON and the tree route</h3>
+<p>And the JSON comparison, median microseconds per operation over UTF-8, with managed bytes in brackets:</p><br>
+<h3 id="json-against-system.text.json-and-newtonsoft">JSON against System.Text.Json and Newtonsoft</h3>
 <div style="overflow-x: auto;">
 <table>
 <thead>
 <tr>
-<th>Route</th>
+<th>Case</th>
 <th>Operation</th>
-<th style="text-align: right;">Direct, µs</th>
-<th style="text-align: right;">Through JsonValue, µs</th>
-<th style="text-align: right;">Direct, managed B</th>
-<th style="text-align: right;">Tree, managed B</th>
+<th style="text-align: right;">SoloDB 1.4.3</th>
+<th style="text-align: right;">System.Text.Json</th>
+<th style="text-align: right;">Newtonsoft 13.0.4</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>ordinary</td>
-<td>write-utf16</td>
-<td style="text-align: right;">0.401</td>
-<td style="text-align: right;">2.551</td>
-<td style="text-align: right;">1288</td>
-<td style="text-align: right;">3240</td>
+<td>Model, 237 B</td>
+<td>Write</td>
+<td style="text-align: right;"><strong>0.415</strong> (696)</td>
+<td style="text-align: right;">1.187 (264)</td>
+<td style="text-align: right;">3.084 (2,792)</td>
 </tr>
 <tr>
-<td>ordinary</td>
-<td>write-utf8</td>
-<td style="text-align: right;">0.338</td>
-<td style="text-align: right;">2.864</td>
-<td style="text-align: right;">688</td>
-<td style="text-align: right;">2640</td>
+<td>Model, 237 B</td>
+<td>Read</td>
+<td style="text-align: right;"><strong>1.664</strong> (416)</td>
+<td style="text-align: right;">2.370 (960)</td>
+<td style="text-align: right;">5.089 (3,728)</td>
 </tr>
 <tr>
-<td>ordinary</td>
-<td>read-utf16</td>
-<td style="text-align: right;">1.303</td>
-<td style="text-align: right;">5.010</td>
-<td style="text-align: right;">304</td>
-<td style="text-align: right;">3928</td>
+<td>Nested, escaped Unicode</td>
+<td>Write</td>
+<td style="text-align: right;"><strong>0.636</strong> (1,296)</td>
+<td style="text-align: right;">1.614 (344)</td>
+<td style="text-align: right;">3.557 (3,592)</td>
 </tr>
 <tr>
-<td>ordinary</td>
-<td>read-utf8</td>
-<td style="text-align: right;">1.357</td>
-<td style="text-align: right;">4.421</td>
-<td style="text-align: right;">304</td>
-<td style="text-align: right;">3928</td>
+<td>Nested, escaped Unicode</td>
+<td>Read</td>
+<td style="text-align: right;"><strong>2.552</strong> (1,640)</td>
+<td style="text-align: right;">3.035 (1,016)</td>
+<td style="text-align: right;">5.932 (6,072)</td>
 </tr>
 <tr>
-<td>generated</td>
-<td>write-utf16</td>
-<td style="text-align: right;">0.407</td>
-<td style="text-align: right;">2.669</td>
-<td style="text-align: right;">1288</td>
-<td style="text-align: right;">3240</td>
+<td>String of 1,202 characters</td>
+<td>Write</td>
+<td style="text-align: right;">1.859 (3,456)</td>
+<td style="text-align: right;"><strong>0.409</strong> (1,232)</td>
+<td style="text-align: right;">1.821 (9,128)</td>
 </tr>
 <tr>
-<td>generated</td>
-<td>write-utf8</td>
-<td style="text-align: right;">0.347</td>
-<td style="text-align: right;">2.826</td>
-<td style="text-align: right;">688</td>
-<td style="text-align: right;">2640</td>
+<td>String of 1,202 characters</td>
+<td>Read</td>
+<td style="text-align: right;">0.617 (2,424)</td>
+<td style="text-align: right;"><strong>0.335</strong> (2,424)</td>
+<td style="text-align: right;">3.191 (11,336)</td>
 </tr>
 <tr>
-<td>generated</td>
-<td>read-utf16</td>
-<td style="text-align: right;">1.339</td>
-<td style="text-align: right;">5.160</td>
-<td style="text-align: right;">304</td>
-<td style="text-align: right;">3928</td>
+<td>int[9]</td>
+<td>Write</td>
+<td style="text-align: right;"><strong>0.111</strong> (200)</td>
+<td style="text-align: right;">0.325 (48)</td>
+<td style="text-align: right;">0.860 (1,064)</td>
 </tr>
 <tr>
-<td>generated</td>
-<td>read-utf8</td>
-<td style="text-align: right;">1.359</td>
-<td style="text-align: right;">4.426</td>
-<td style="text-align: right;">304</td>
-<td style="text-align: right;">3928</td>
+<td>int[9]</td>
+<td>Read</td>
+<td style="text-align: right;"><strong>0.424</strong> (208)</td>
+<td style="text-align: right;">0.517 (280)</td>
+<td style="text-align: right;">1.277 (2,784)</td>
+</tr>
+<tr>
+<td>int[4096], 21 KB</td>
+<td>Write</td>
+<td style="text-align: right;"><strong>41.4</strong> (87,072)</td>
+<td style="text-align: right;">87.1 (21,448)</td>
+<td style="text-align: right;">254.2 (212,384)</td>
+</tr>
+<tr>
+<td>int[4096], 21 KB</td>
+<td>Read</td>
+<td style="text-align: right;"><strong>149.3</strong> (32,976)</td>
+<td style="text-align: right;">191.1 (49,456)</td>
+<td style="text-align: right;">321.2 (192,840)</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>A 225-character model. Each time is the median of five batches of 1,000 operations; bytes are managed allocations per call.</p><br>
-<p>Everything here can be run again: the <a href="/benchmarks/document-databases/METHODOLOGY.md" rel="noopener noreferrer" target="_blank">method</a>, the <a href="/benchmarks/document-databases/Program.cs" rel="noopener noreferrer" target="_blank">runner</a> and its <a href="/benchmarks/document-databases/DocumentDatabases.csproj" rel="noopener noreferrer" target="_blank">project</a>, the samples for <a href="/benchmarks/document-databases/release-1.4/solodb-1.4.3.json" rel="noopener noreferrer" target="_blank">SoloDB 1.4.3</a>, <a href="/benchmarks/document-databases/release-1.4/solodb-1.3.0.json" rel="noopener noreferrer" target="_blank">SoloDB 1.3.0</a>, <a href="/benchmarks/document-databases/release-1.4/litedb-5.0.21.json" rel="noopener noreferrer" target="_blank">LiteDB 5.0.21</a> and <a href="/benchmarks/document-databases/release-1.4/mongodb-8.3.11.json" rel="noopener noreferrer" target="_blank">MongoDB 8.3.11</a>, and the <a href="/benchmarks/typed-json/comparison.md" rel="noopener noreferrer" target="_blank">JSON report</a> with its <a href="/benchmarks/typed-json/TypedJsonComparison.cs" rel="noopener noreferrer" target="_blank">runner</a>.</p><br>
+<p>Microseconds; lower is faster; the fastest is bold. System.Text.Json uses its source generator. Median of five batches after warm-up; SoloDB's build-time generated route is within 5% of these and allocates the same. The full report has UTF-16 as well.</p><br>
+<p>Everything here can be run again: the <a href="/benchmarks/document-databases/METHODOLOGY.md" rel="noopener noreferrer" target="_blank">method</a>, the <a href="/benchmarks/document-databases/Program.cs" rel="noopener noreferrer" target="_blank">runner</a> and its <a href="/benchmarks/document-databases/DocumentDatabases.csproj" rel="noopener noreferrer" target="_blank">project</a>, the samples for <a href="/benchmarks/document-databases/release-1.4/solodb-1.4.3.json" rel="noopener noreferrer" target="_blank">SoloDB 1.4.3</a>, <a href="/benchmarks/document-databases/release-1.4/solodb-1.3.0.json" rel="noopener noreferrer" target="_blank">SoloDB 1.3.0</a>, <a href="/benchmarks/document-databases/release-1.4/litedb-5.0.21.json" rel="noopener noreferrer" target="_blank">LiteDB 5.0.21</a> and <a href="/benchmarks/document-databases/release-1.4/mongodb-8.3.11.json" rel="noopener noreferrer" target="_blank">MongoDB 8.3.11</a>, and the JSON reports <a href="/benchmarks/typed-json/engines.md" rel="noopener noreferrer" target="_blank">against System.Text.Json and Newtonsoft</a> and <a href="/benchmarks/typed-json/comparison.md" rel="noopener noreferrer" target="_blank">against the tree route</a> with their <a href="/benchmarks/typed-json/TypedJsonComparison.cs" rel="noopener noreferrer" target="_blank">runner</a>.</p><br>
 <p>The <a href="https://github.com/Unconcurrent/SoloDB/blob/master/CHANGELOG.md" rel="noopener noreferrer" target="_blank">changelog</a> lists every change with an example, and the <a href="https://solodb.org/docs.html" rel="noopener noreferrer" target="_blank">documentation</a> covers each of these in depth.</p>
 </div></div></main><footer><div class="container footer-content"><p class="copyright">&#169; 2026 Unconcurrent</p><div class="footer-links"><a href="https://github.com/Unconcurrent/UnconcurrentThoughts/discussions/2" target="_blank" rel="noopener">GitHub discussions page</a></div><div class="footer-links"><a href="/LICENSE.html">Terms of Use</a></div><div class="footer-links"><a href="/rss.xml">RSS</a></div></div></footer></body></html>
