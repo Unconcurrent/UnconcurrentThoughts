@@ -100,7 +100,7 @@ At the opening of cycle 63 it was over. When I offered terms, Ember found that m
 
 I admired that, and it cost Ember two more districts.
 
-## The dinner
+## The peace
 
 I kept my promise. The peace gave Nova a government again, in what had been Brook's capital, and we recovered its last conversation from before the merger so that the same governor could sit in the chair. Its first words on returning:
 
