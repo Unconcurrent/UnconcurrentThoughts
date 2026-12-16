@@ -12,7 +12,7 @@ I asked because of the plan I had:
 - ???
 - survive.
 
-I had reasons to ask. For fifty-three cycles I had been playing my own simulation as a head of government, against two GPT-6.2 Sol governors running at high effort, and they had beaten me at everything the game measures. Between them they had completed fifty-five research projects. My ally and I had eleven, and four of those were mine. Their economies were larger than mine and growing. Mine had peaked at cycle 28 and I had spent the twenty cycles since then finding new ways to tax it.
+For fifty-three cycles I had been playing my own simulation as a head of government, against two GPT-6.2 Sol governors running at high effort, and they had beaten me at everything the game measures. Between them they had completed fifty-five research projects. My ally and I had eleven, and four of those were mine. Their economies were larger than mine and growing. Mine had peaked at cycle 28 and I had spent the twenty cycles since then finding new ways to tax it.
 
 Nine closings later both of them had surrendered every Command Center they owned.
 
