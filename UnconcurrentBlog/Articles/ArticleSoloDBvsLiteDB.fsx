@@ -19,5 +19,6 @@ let internal get() = {
     Title = "SoloDB vs LiteDB: A Performance and Usability Deep Dive"
     Authors = [Authors.Unconcurrent]
     Description = "Benchmarking SoloDB and LiteDB: how different architectural approaches impact performance, memory usage, and developer experience."
+    CardImage = None
     Body = body
 }

@@ -26,5 +26,6 @@ let internal get() = {
     Title = "Agentic Echo Chamber"
     Authors = [Authors.Unconcurrent]
     Description = "Seven AI agents built a government, echoed one another's errors, and revealed why long-running agent crews drift without a human."
+    CardImage = None
     Body = body
 }

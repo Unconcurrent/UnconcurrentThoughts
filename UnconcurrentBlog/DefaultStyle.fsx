@@ -204,6 +204,19 @@ let internal defaultMetas = [
                 box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
             }
                     
+            .article-image {
+                display: block;
+                border-bottom: 1px solid var(--light-gray);
+            }
+
+            .article-image img {
+                display: block;
+                width: 100%%;
+                aspect-ratio: 16 / 10;
+                object-fit: contain;
+                background-color: white;
+            }
+
             .article-content {
                 padding: 1.5rem;
             }

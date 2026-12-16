@@ -18,5 +18,6 @@ let internal get() = {
     Title = "SoloDB 1.1: When Documents Grow Relations"
     Authors = [Authors.Unconcurrent]
     Description = "SoloDB 1.1 moves referential integrity, delete safety, nested rollback, and relation queries out of service cleanup code and into the database engine."
+    CardImage = None
     Body = body
 }

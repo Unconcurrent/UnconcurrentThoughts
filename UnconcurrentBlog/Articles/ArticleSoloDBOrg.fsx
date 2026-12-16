@@ -19,5 +19,6 @@ let internal get() = {
     Title = "Introducing solodb.org"
     Authors = [Authors.Unconcurrent]
     Description = "SoloDB now has a dedicated website with documentation, examples, and getting started guides."
+    CardImage = None
     Body = body
 }

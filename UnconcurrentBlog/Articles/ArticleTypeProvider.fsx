@@ -220,5 +220,6 @@ let internal get() = {
     Title = "Tutorial on Implementing a F# Type Provider At Home"
     Authors = [Authors.Unconcurrent]
     Description = "A detailed walkthrough on creating a compile-time F# Type Provider that transforms strings using case inversion using Visual Studio 2022."
+    CardImage = None
     Body = body
 }

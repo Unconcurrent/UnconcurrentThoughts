@@ -29,6 +29,12 @@ let private authors article =
 // Helper function to render a single article card
 let private renderArticleCard (article: Article) =
     div [ _class "article-card"; ] [
+        match article.CardImage with
+        | Some image ->
+            a [ _href $"/articles/{article.Id}.html"; _class "article-image"; attr "tabindex" "-1"; attr "aria-hidden" "true" ] [
+                img [ _src image; _alt ""; attr "loading" "lazy" ]
+            ]
+        | None -> ()
         div [ _class "article-content" ] [
             div [ _class "article-meta" ] [
                 span [ _class "article-date" ] [ strf "%i-%02i-%02i" article.Date.Year article.Date.Month article.Date.Day ]

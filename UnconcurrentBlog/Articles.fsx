@@ -4,6 +4,9 @@
 #load "Authors.fsx"
 #load "ArticleTools.fsx"
 #load "ArticlePreprocessor.fsx"
+#load "Articles/ArticleHowLongToLose.fsx"
+#load "Articles/ArticleVictoryConfirmed.fsx"
+#load "Articles/ArticleRepairDrone.fsx"
 #load "Articles/ArticleBeatingCppWithFsharp.fsx"
 #load "Articles/ArticleCommonUndergroundII.fsx"
 #load "Articles/ArticleCommonUnderground.fsx"
@@ -18,6 +21,9 @@
 #endif
 
 let internal allArticles = [
+    ArticleHowLongToLose.get()
+    ArticleVictoryConfirmed.get()
+    ArticleRepairDrone.get()
     ArticleSoloDB140.get()
     ArticleSoloDBvsLiteDBAndMongoDB.get()
     ArticleBeatingCppWithFsharp.get()
@@ -35,4 +41,7 @@ let internal staticFiles = [
     yield! ArticleCommonUnderground.staticFiles
     yield! ArticleSoloDBvsLiteDBAndMongoDB.staticFiles
     yield! ArticleSoloDB140.staticFiles
+    yield! ArticleRepairDrone.staticFiles
+    yield! ArticleVictoryConfirmed.staticFiles
+    yield! ArticleHowLongToLose.staticFiles
 ]

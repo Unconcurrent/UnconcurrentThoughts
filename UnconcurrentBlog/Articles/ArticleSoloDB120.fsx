@@ -18,5 +18,6 @@ let internal get() = {
     Title = "SoloDB 1.2: From String Builder to Typed SQL"
     Authors = [Authors.Unconcurrent]
     Description = "SoloDB 1.2.0 broadens LINQ support over DBRefMany relations. Supported queries stay inside SQLite. Unsupported shapes are rejected immediately."
+    CardImage = None
     Body = body
 }
