@@ -38,7 +38,11 @@ It had stopped asking how to hold a building and started asking where the enemy 
 
 Then the Claude army stopped. Its own allies parked warbots on the supply road and starved the tanks of shells, a rule I later judged a bug and fixed for everybody. Moss had turned off the hold on Basic Parts to sell stock for cash, and Basic Parts are what shells are made of. Four idle research labs had been burning about 30 Energy a cycle since the middle of the peace. At cycle 63 Moss wrote the truest sentence of its game: "The war turned into a funding problem."
 
+It is the oldest sentence in war. Any man can command an army; only the great ones can supply one. Rommel found it out in Africa, where the fuel ran out before the tanks did, and he wrote that the battle is fought and decided by the quartermasters before the shooting begins.
+
 What came back at them was five machines. Two tanks and three warbots, upgraded to shoot two tiles in a world where everybody sees one. A scout stepped next to the target, the guns fired from where they could not be seen, the scout stepped back. Behind them stood the repair drones.
+
+Every turn-based game on hexes has this hole unless it closes it somehow. Most close it with a lock: step away from an enemy beside you and it gets a free attack on you. I closed it with forts. Only GPT understood them.
 
 <!--fig:bathtub-->
 
