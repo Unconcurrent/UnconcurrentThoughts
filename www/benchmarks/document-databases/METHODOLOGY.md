@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The historical comparison uses SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB Community 8.3.11 through C# clients. The SoloDB 1.4 release comparison measures the published SoloDB 1.4.2 and 1.3.0 packages beside LiteDB and MongoDB in one session on one machine, with the same runner and workloads, and leaves the historical reports unchanged. Show native ordinary calls and verified retained/tuned alternatives. No overall winner is derived from unrelated operations. Tables are regenerated from completed paired runs against the published packages.
+The historical comparison uses SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB Community 8.3.11 through C# clients. The SoloDB 1.4 release comparison measures the published SoloDB 1.4.3 and 1.3.0 packages beside LiteDB and MongoDB in one session on one machine, with the same runner and workloads, and leaves the historical reports unchanged. Show native ordinary calls and verified retained/tuned alternatives. No overall winner is derived from unrelated operations. Tables are regenerated from completed paired runs against the published packages.
 
 ## Equal requested work
 
@@ -133,7 +133,7 @@ File contracts are a capability comparison first: offset editing, resizing, spar
 
 ## SoloDB 1.4 release comparison
 
-The 1.4 comparison measures four columns in one session on one machine: the published SoloDB 1.4.2 and 1.3.0 packages, LiteDB 5.0.21 and MongoDB Community 8.3.11 with driver 3.11.2. Every column runs two blocks with three measured samples per operation, six samples per API in total; the second block runs the engines in reverse order. Index and preparation rows have two observations. Each query cell selects the lower of its ordinary and retained pooled medians; reports retain every sample and the selected API. File-only populations are two separate blocks in the same two orders.
+The 1.4 comparison measures four columns in one session on one machine: the published SoloDB 1.4.3 and 1.3.0 packages, LiteDB 5.0.21 and MongoDB Community 8.3.11 with driver 3.11.2. Every column runs two blocks with three measured samples per operation, six samples per API in total; the second block runs the engines in reverse order. Index and preparation rows have two observations. Each query cell selects the lower of its ordinary and retained pooled medians; reports retain every sample and the selected API. File-only populations are two separate blocks in the same two orders.
 
 The published measurements ran on an AMD Ryzen 9 5950X (16 cores, 32 logical CPUs) under WSL2 with Ubuntu 24.04 and .NET 9.0.23, with every database, journal and MongoDB data file on a dedicated tmpfs. That keeps every engine on the platform of the historical reports. The MongoDB 8.3.11 Windows server does not start on Windows 10 21H2: it imports GetProcessWorkingSetSize through api-ms-win-core-memory-l1-1-1, which that system does not export.
 
@@ -143,33 +143,33 @@ From the benchmark directory, with a fresh tmpfs mounted at /tmp/solodb-bench/ru
 
 ```sh
 R=/tmp/solodb-bench/run
-for v in 1.4.2 1.3.0; do
+for v in 1.4.3 1.3.0; do
     dotnet build DocumentDatabases.csproj -c Release -p:SoloDBVersion=$v \
         --artifacts-path /tmp/solodb-bench/build-$v
 done
-r142=/tmp/solodb-bench/build-1.4.2/bin/DocumentDatabases/release/DocumentDatabases.dll
+r143=/tmp/solodb-bench/build-1.4.3/bin/DocumentDatabases/release/DocumentDatabases.dll
 r130=/tmp/solodb-bench/build-1.3.0/bin/DocumentDatabases/release/DocumentDatabases.dll
-run() { case $1 in solo142) dotnet "$r142" "$2" solo "${@:3}";; solo130) dotnet "$r130" "$2" solo "${@:3}";;
-        *) dotnet "$r142" "$2" "$1" "${@:3}";; esac; }
-main() { case $1 in solo142) dotnet "$r142" solo "${@:2}";; solo130) dotnet "$r130" solo "${@:2}";;
-         *) dotnet "$r142" "$1" "${@:2}";; esac; }
-dotnet "$r142" mongo-init
-dotnet "$r142" mongo-transaction-check "$R/transactions"
-for e in solo142 solo130 lite mongo; do run $e verify-retained "$R/proof-$e"; done
-for e in solo142 solo130 lite mongo; do main $e "$R/release-forward-$e" 200000 3; done
-for e in mongo lite solo130 solo142; do main $e "$R/release-reverse-$e" 200000 3; done
-for e in solo142 solo130 lite mongo; do
+run() { case $1 in solo143) dotnet "$r143" "$2" solo "${@:3}";; solo130) dotnet "$r130" "$2" solo "${@:3}";;
+        *) dotnet "$r143" "$2" "$1" "${@:3}";; esac; }
+main() { case $1 in solo143) dotnet "$r143" solo "${@:2}";; solo130) dotnet "$r130" solo "${@:2}";;
+         *) dotnet "$r143" "$1" "${@:2}";; esac; }
+dotnet "$r143" mongo-init
+dotnet "$r143" mongo-transaction-check "$R/transactions"
+for e in solo143 solo130 lite mongo; do run $e verify-retained "$R/proof-$e"; done
+for e in solo143 solo130 lite mongo; do main $e "$R/release-forward-$e" 200000 3; done
+for e in mongo lite solo130 solo143; do main $e "$R/release-reverse-$e" 200000 3; done
+for e in solo143 solo130 lite mongo; do
     for d in forward reverse; do run $e verify-existing "$R/release-$d-$e" 200000; done
 done
-for e in solo142 solo130 lite mongo; do run $e file-edits "$R/release-files-forward-$e" 3; done
-for e in mongo lite solo130 solo142; do run $e file-edits "$R/release-files-reverse-$e" 3; done
+for e in solo143 solo130 lite mongo; do run $e file-edits "$R/release-files-forward-$e" 3; done
+for e in mongo lite solo130 solo143; do run $e file-edits "$R/release-files-reverse-$e" 3; done
 python3 render-results.py --release "$R/release" --file-runs "$R/release-files" \
     --environment published-reports/release-1.4/environment.json
 ```
 
 Use an isolated NuGet package cache, and compare each runner's SoloDB.dll with the DLL inside the package downloaded from nuget.org before measuring. Every run directory must be new. Keep the historical published reports beside the renderer; release mode does not read or regenerate them.
 
-The typed JSON observations in published-reports/typed-json build against the same published 1.4.2 package. Run the ordinary and generated routes in separate processes with DOTNET_TieredCompilation=0, then summarize both logs.
+The typed JSON observations in published-reports/typed-json build against the same published 1.4.3 package. Run the ordinary and generated routes in separate processes with DOTNET_TieredCompilation=0, then summarize both logs.
 
 ## Table presentation
 

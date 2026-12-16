@@ -6,7 +6,7 @@
     "system": "Ubuntu 24.04.1 under WSL2, Linux 6.18.54.1-microsoft-standard-WSL2, 31 GiB available to the system",
     "storage": "every database, journal and MongoDB data file on a dedicated tmpfs",
     "runtime": ".NET 9.0.23, server garbage collection",
-    "packages": "SoloDB 1.4.2 and 1.3.0, LiteDB 5.0.21, MongoDB.Driver 3.11.2, Microsoft.Data.Sqlite 9.0.20, all from nuget.org",
+    "packages": "SoloDB 1.4.3 and 1.3.0, LiteDB 5.0.21, MongoDB.Driver 3.11.2, Microsoft.Data.Sqlite 9.0.20",
     "mongodb": "MongoDB Community 8.3.11, single-node replica set, 4 GiB WiredTiger cache"
   },
   "blocks": [
@@ -22,7 +22,7 @@
         "Random10Pages",
         "GroupBy"
       ],
-      "indexMs": 12440.4639,
+      "indexMs": 12451.7622,
       "runtime": "9.0.23",
       "logicalCpus": 32,
       "bodyChars": {
@@ -31,504 +31,504 @@
       },
       "inserts": [
         {
-          "ms": 2741.9354,
-          "managedBytes": 3390505792
+          "ms": 2666.9628,
+          "managedBytes": 3390490336
         },
         {
-          "ms": 2661.5587,
-          "managedBytes": 3432110504
+          "ms": 2626.1429,
+          "managedBytes": 3432105096
         },
         {
-          "ms": 2638.8603,
-          "managedBytes": 3487205632
+          "ms": 2624.8661,
+          "managedBytes": 3487199592
         }
       ],
       "compile": {
-        "ms": 24.7878
+        "ms": 24.8885
       },
       "measurements": [
         {
           "name": "Count0.ordinary",
-          "medianMs": 95.3247,
+          "medianMs": 94.7888,
           "samples": [
             {
-              "ms": 95.3247,
+              "ms": 94.5877,
               "managedBytes": 180396808
             },
             {
-              "ms": 95.085,
+              "ms": 94.7888,
               "managedBytes": 180396808
             },
             {
-              "ms": 99.7975,
+              "ms": 99.3713,
               "managedBytes": 180396808
             }
           ]
         },
         {
           "name": "Count1.ordinary",
-          "medianMs": 79.6249,
+          "medianMs": 76.3133,
           "samples": [
             {
-              "ms": 82.0294,
+              "ms": 118.8594,
               "managedBytes": 81657456
             },
             {
-              "ms": 77.3181,
+              "ms": 73.4109,
               "managedBytes": 81657456
             },
             {
-              "ms": 79.6249,
+              "ms": 76.3133,
               "managedBytes": 81657456
             }
           ]
         },
         {
           "name": "Count1.optimized",
-          "medianMs": 20.8373,
+          "medianMs": 20.1707,
           "samples": [
             {
-              "ms": 23.0622,
+              "ms": 19.8404,
               "managedBytes": 36776968
             },
             {
-              "ms": 20.5585,
+              "ms": 20.6549,
               "managedBytes": 36776968
             },
             {
-              "ms": 20.8373,
+              "ms": 20.1707,
               "managedBytes": 36776968
             }
           ]
         },
         {
           "name": "Count2.ordinary",
-          "medianMs": 422.3777,
+          "medianMs": 398.5565,
           "samples": [
             {
-              "ms": 423.8676,
+              "ms": 388.7409,
               "managedBytes": 458944864
             },
             {
-              "ms": 420.0972,
+              "ms": 398.5565,
               "managedBytes": 458944864
             },
             {
-              "ms": 422.3777,
-              "managedBytes": 458944864
+              "ms": 445.0877,
+              "managedBytes": 13057666712
             }
           ]
         },
         {
           "name": "Count2.optimized",
-          "medianMs": 423.0513,
+          "medianMs": 398.7974,
           "samples": [
             {
-              "ms": 425.7261,
+              "ms": 398.7974,
               "managedBytes": 458910200
             },
             {
-              "ms": 423.0513,
+              "ms": 393.3569,
               "managedBytes": 458909912
             },
             {
-              "ms": 418.0848,
+              "ms": 402.6546,
               "managedBytes": 458910200
             }
           ]
         },
         {
           "name": "Count3.ordinary",
-          "medianMs": 440.4742,
+          "medianMs": 428.1054,
           "samples": [
             {
-              "ms": 428.4566,
+              "ms": 428.1054,
               "managedBytes": 413161096
             },
             {
-              "ms": 448.2556,
+              "ms": 433.7445,
               "managedBytes": 413161096
             },
             {
-              "ms": 440.4742,
+              "ms": 422.1696,
               "managedBytes": 413161096
             }
           ]
         },
         {
           "name": "Count3.optimized",
-          "medianMs": 428.3499,
+          "medianMs": 403.9092,
           "samples": [
             {
-              "ms": 460.7375,
-              "managedBytes": 13644683224
+              "ms": 399.9006,
+              "managedBytes": 401949776
             },
             {
-              "ms": 428.3499,
-              "managedBytes": 401974400
+              "ms": 408.1809,
+              "managedBytes": 401949776
             },
             {
-              "ms": 411.1822,
+              "ms": 403.9092,
               "managedBytes": 401949776
             }
           ]
         },
         {
           "name": "Page0.ordinary",
-          "medianMs": 161.6754,
+          "medianMs": 158.9602,
           "samples": [
             {
-              "ms": 173.6335,
+              "ms": 166.767,
               "managedBytes": 201451656
             },
             {
-              "ms": 155.8955,
+              "ms": 156.6916,
               "managedBytes": 201451656
             },
             {
-              "ms": 161.6754,
+              "ms": 158.9602,
               "managedBytes": 201451656
             }
           ]
         },
         {
           "name": "Page5000.ordinary",
-          "medianMs": 163.1488,
+          "medianMs": 159.7662,
           "samples": [
             {
-              "ms": 167.0311,
+              "ms": 159.7662,
               "managedBytes": 201732536
             },
             {
-              "ms": 163.1488,
+              "ms": 160.9287,
               "managedBytes": 201732536
             },
             {
-              "ms": 162.1226,
+              "ms": 157.5708,
               "managedBytes": 201732536
             }
           ]
         },
         {
           "name": "Sequential10Pages.ordinary",
-          "medianMs": 1612.2689,
+          "medianMs": 1600.3628,
           "samples": [
             {
-              "ms": 1683.7118,
+              "ms": 1613.2335,
               "managedBytes": 2014765848
             },
             {
-              "ms": 1612.2689,
+              "ms": 1600.3628,
               "managedBytes": 2014765848
             },
             {
-              "ms": 1606.4662,
+              "ms": 1599.2783,
               "managedBytes": 2014765848
             }
           ]
         },
         {
           "name": "Random10Pages.ordinary",
-          "medianMs": 1655.128,
+          "medianMs": 1603.8014,
           "samples": [
             {
-              "ms": 1655.128,
+              "ms": 1597.3507,
               "managedBytes": 2027718608
             },
             {
-              "ms": 1614.8685,
+              "ms": 1603.8014,
               "managedBytes": 2027718608
             },
             {
-              "ms": 1659.9203,
-              "managedBytes": 22403542200
+              "ms": 1696.2178,
+              "managedBytes": 22434803856
             }
           ]
         },
         {
           "name": "Point1000.ordinary",
-          "medianMs": 31.2286,
+          "medianMs": 36.0585,
           "samples": [
             {
-              "ms": 31.2286,
+              "ms": 36.0585,
               "managedBytes": 49702432
             },
             {
-              "ms": 53.8957,
+              "ms": 51.0883,
               "managedBytes": 49702432
             },
             {
-              "ms": 31.1454,
+              "ms": 31.5567,
               "managedBytes": 49702432
             }
           ]
         },
         {
           "name": "Point1000.optimized",
-          "medianMs": 64.8281,
+          "medianMs": 58.4019,
           "samples": [
             {
-              "ms": 64.8281,
+              "ms": 58.4019,
               "managedBytes": 51860672
             },
             {
-              "ms": 34.5691,
+              "ms": 36.1295,
               "managedBytes": 51860672
             },
             {
-              "ms": 67.0374,
+              "ms": 71.9504,
               "managedBytes": 51860672
             }
           ]
         },
         {
           "name": "GroupBy.ordinary",
-          "medianMs": 1261.3794,
+          "medianMs": 1235.7913,
           "samples": [
             {
-              "ms": 1275.7506,
+              "ms": 1237.2537,
               "managedBytes": 1818967640
             },
             {
-              "ms": 1260.561,
+              "ms": 1235.7913,
               "managedBytes": 1818967640
             },
             {
-              "ms": 1261.3794,
+              "ms": 1231.1494,
               "managedBytes": 1818967640
             }
           ]
         },
         {
           "name": "Concurrent4x50.ordinary",
-          "medianMs": 4558.6586,
+          "medianMs": 4729.5596,
           "samples": [
             {
-              "ms": 4532.1003,
-              "managedBytes": 16331199136
+              "ms": 4655.7539,
+              "managedBytes": 16330118264
             },
             {
-              "ms": 4558.6586,
-              "managedBytes": 16329135672
+              "ms": 4764.159,
+              "managedBytes": 16328126376
             },
             {
-              "ms": 4593.5787,
-              "managedBytes": 16331159944
+              "ms": 4729.5596,
+              "managedBytes": 16329025104
             }
           ]
         },
         {
           "name": "Concurrent4x50.optimized",
-          "medianMs": 1317.036,
+          "medianMs": 1306.4184,
           "samples": [
             {
-              "ms": 1317.036,
-              "managedBytes": 7354936208
+              "ms": 1264.4139,
+              "managedBytes": 7354936976
             },
             {
-              "ms": 1321.5664,
-              "managedBytes": 7354938600
+              "ms": 1306.4184,
+              "managedBytes": 7354950112
             },
             {
-              "ms": 1316.7591,
-              "managedBytes": 7354936744
+              "ms": 1344.6427,
+              "managedBytes": 7354947824
             }
           ]
         },
         {
           "name": "Write200Files",
-          "medianMs": 148.2868,
+          "medianMs": 150.2004,
           "samples": [
             {
-              "ms": 183.6428,
-              "managedBytes": 149785288
+              "ms": 184.3121,
+              "managedBytes": 149784664
             },
             {
-              "ms": 148.2868,
-              "managedBytes": 149017448
+              "ms": 149.0794,
+              "managedBytes": 149018304
             },
             {
-              "ms": 146.0455,
-              "managedBytes": 149573032
+              "ms": 150.2004,
+              "managedBytes": 149574832
             }
           ]
         },
         {
           "name": "Read200x1KB",
-          "medianMs": 21.0035,
+          "medianMs": 17.2995,
           "samples": [
             {
-              "ms": 21.0035,
+              "ms": 16.6875,
               "managedBytes": 28273640
             },
             {
-              "ms": 27.7669,
+              "ms": 22.834,
               "managedBytes": 28273640
             },
             {
-              "ms": 18.5848,
+              "ms": 17.2995,
               "managedBytes": 28273640
             }
           ]
         },
         {
           "name": "RandomRead200x1KB.ordinary",
-          "medianMs": 21.9185,
+          "medianMs": 17.8838,
           "samples": [
             {
-              "ms": 21.9185,
+              "ms": 17.8838,
               "managedBytes": 28273936
             },
             {
-              "ms": 28.4212,
+              "ms": 28.9673,
               "managedBytes": 28273936
             },
             {
-              "ms": 16.6742,
-              "managedBytes": 28273936
+              "ms": 17.1529,
+              "managedBytes": 28273648
             }
           ]
         },
         {
           "name": "RandomRead200x1KB.optimized",
-          "medianMs": 17.1915,
+          "medianMs": 17.7196,
           "samples": [
             {
-              "ms": 36.8968,
+              "ms": 38.2543,
               "managedBytes": 28273936
             },
             {
-              "ms": 17.1915,
+              "ms": 17.1194,
               "managedBytes": 28273936
             },
             {
-              "ms": 16.7822,
+              "ms": 17.7196,
               "managedBytes": 28273936
             }
           ]
         },
         {
           "name": "FileEditRange",
-          "medianMs": 39.506,
+          "medianMs": 38.5272,
           "samples": [
             {
-              "ms": 39.506,
+              "ms": 37.5082,
               "managedBytes": 25226496
             },
             {
-              "ms": 39.9718,
+              "ms": 40.4043,
               "managedBytes": 25179504
             },
             {
-              "ms": 39.3326,
+              "ms": 38.5272,
               "managedBytes": 25230592
             }
           ]
         },
         {
           "name": "FileExtendGap",
-          "medianMs": 249.7813,
+          "medianMs": 248.9666,
           "samples": [
             {
-              "ms": 356.3796,
+              "ms": 356.1211,
               "managedBytes": 245287872
             },
             {
-              "ms": 244.5897,
+              "ms": 245.1569,
               "managedBytes": 244774608
             },
             {
-              "ms": 249.7813,
+              "ms": 248.9666,
               "managedBytes": 244754272
             }
           ]
         },
         {
           "name": "FileGrow",
-          "medianMs": 59.9134,
+          "medianMs": 54.5895,
           "samples": [
             {
-              "ms": 55.9299,
+              "ms": 54.5895,
               "managedBytes": 39852392
             },
             {
-              "ms": 63.4704,
+              "ms": 64.4453,
               "managedBytes": 39827928
             },
             {
-              "ms": 59.9134,
+              "ms": 51.1134,
               "managedBytes": 39781232
             }
           ]
         },
         {
           "name": "FileTruncate",
-          "medianMs": 26.8048,
+          "medianMs": 27.5296,
           "samples": [
             {
-              "ms": 25.9281,
+              "ms": 27.5296,
               "managedBytes": 14042432
             },
             {
-              "ms": 26.8048,
+              "ms": 27.7381,
               "managedBytes": 14015568
             },
             {
-              "ms": 28.1013,
+              "ms": 27.3057,
               "managedBytes": 14008704
             }
           ]
         },
         {
           "name": "ComplexNativeUpdate",
-          "medianMs": 159.6398,
+          "medianMs": 157.6678,
           "samples": [
             {
-              "ms": 166.5862,
-              "managedBytes": 228860648
+              "ms": 172.373,
+              "managedBytes": 228860424
             },
             {
-              "ms": 159.6398,
-              "managedBytes": 228909848
+              "ms": 157.6678,
+              "managedBytes": 228860424
             },
             {
-              "ms": 152.4494,
-              "managedBytes": 228860648
+              "ms": 154.372,
+              "managedBytes": 228860424
             }
           ]
         },
         {
           "name": "IndexedTagCount.ordinary",
-          "medianMs": 112.7068,
+          "medianMs": 107.5353,
           "samples": [
             {
-              "ms": 108.1111,
-              "managedBytes": -58788784976
-            },
-            {
-              "ms": 112.7068,
+              "ms": 104.8406,
               "managedBytes": 94425504
             },
             {
-              "ms": 113.2683,
+              "ms": 109.7032,
+              "managedBytes": 94425504
+            },
+            {
+              "ms": 107.5353,
               "managedBytes": 94425504
             }
           ]
         },
         {
           "name": "IndexedTagCount.optimized",
-          "medianMs": 20.9828,
+          "medianMs": 20.3837,
           "samples": [
             {
-              "ms": 20.6048,
+              "ms": 40.5634,
               "managedBytes": 36108928
             },
             {
-              "ms": 40.6917,
+              "ms": 20.0532,
               "managedBytes": 36108928
             },
             {
-              "ms": 20.9828,
+              "ms": 20.3837,
               "managedBytes": 36108928
             }
           ]
@@ -614,7 +614,7 @@
         "Random10Pages",
         "GroupBy"
       ],
-      "indexMs": 12707.1253,
+      "indexMs": 12367.223,
       "runtime": "9.0.23",
       "logicalCpus": 32,
       "bodyChars": {
@@ -623,504 +623,504 @@
       },
       "inserts": [
         {
-          "ms": 2676.0392,
-          "managedBytes": 3390484696
+          "ms": 2643.7085,
+          "managedBytes": 3390482616
         },
         {
-          "ms": 2677.5274,
-          "managedBytes": 3432101168
+          "ms": 2591.2262,
+          "managedBytes": 3432101936
         },
         {
-          "ms": 2630.5422,
-          "managedBytes": 3487205248
+          "ms": 2550.9271,
+          "managedBytes": 3487203512
         }
       ],
       "compile": {
-        "ms": 24.5255
+        "ms": 24.3974
       },
       "measurements": [
         {
           "name": "Count0.ordinary",
-          "medianMs": 106.6498,
+          "medianMs": 100.4023,
           "samples": [
             {
-              "ms": 106.6498,
-              "managedBytes": -11246116752
+              "ms": 130.8704,
+              "managedBytes": 180399176
             },
             {
-              "ms": 118.5802,
-              "managedBytes": 11606920648
+              "ms": 94.7195,
+              "managedBytes": 180396808
             },
             {
-              "ms": 98.7599,
+              "ms": 100.4023,
               "managedBytes": 180396808
             }
           ]
         },
         {
           "name": "Count1.ordinary",
-          "medianMs": 79.8988,
+          "medianMs": 85.2234,
           "samples": [
             {
-              "ms": 121.1116,
-              "managedBytes": 81657576
+              "ms": 113.9994,
+              "managedBytes": 81657456
             },
             {
-              "ms": 78.8837,
-              "managedBytes": 81657576
+              "ms": 85.2234,
+              "managedBytes": 81657456
             },
             {
-              "ms": 79.8988,
-              "managedBytes": 81657576
+              "ms": 76.3828,
+              "managedBytes": 81657456
             }
           ]
         },
         {
           "name": "Count1.optimized",
-          "medianMs": 21.431,
+          "medianMs": 20.6003,
           "samples": [
             {
-              "ms": 20.7445,
+              "ms": 20.4993,
               "managedBytes": 36776968
             },
             {
-              "ms": 21.431,
+              "ms": 21.3071,
               "managedBytes": 36776968
             },
             {
-              "ms": 22.7945,
+              "ms": 20.6003,
               "managedBytes": 36776968
             }
           ]
         },
         {
           "name": "Count2.ordinary",
-          "medianMs": 431.8821,
+          "medianMs": 421.2677,
           "samples": [
             {
-              "ms": 431.8821,
-              "managedBytes": 458944976
+              "ms": 427.9623,
+              "managedBytes": 458945344
             },
             {
-              "ms": 431.4531,
-              "managedBytes": 458944976
+              "ms": 421.2677,
+              "managedBytes": 458945344
             },
             {
-              "ms": 441.658,
-              "managedBytes": 458944976
+              "ms": 419.6356,
+              "managedBytes": 458945344
             }
           ]
         },
         {
           "name": "Count2.optimized",
-          "medianMs": 427.0954,
+          "medianMs": 424.2998,
           "samples": [
             {
-              "ms": 431.5707,
+              "ms": 424.2998,
               "managedBytes": 458910200
             },
             {
-              "ms": 427.0954,
+              "ms": 420.7546,
               "managedBytes": 458910200
             },
             {
-              "ms": 425.0844,
+              "ms": 424.7714,
               "managedBytes": 458910200
             }
           ]
         },
         {
           "name": "Count3.ordinary",
-          "medianMs": 426.7082,
+          "medianMs": 422.1067,
           "samples": [
             {
-              "ms": 431.8849,
+              "ms": 422.1067,
               "managedBytes": 413161096
             },
             {
-              "ms": 425.7553,
+              "ms": 426.2578,
               "managedBytes": 413161096
             },
             {
-              "ms": 426.7082,
+              "ms": 421.4345,
               "managedBytes": 413161096
             }
           ]
         },
         {
           "name": "Count3.optimized",
-          "medianMs": 400.7368,
+          "medianMs": 412.6105,
           "samples": [
             {
-              "ms": 405.9387,
-              "managedBytes": 401949776
+              "ms": 456.9315,
+              "managedBytes": 13411484656
             },
             {
-              "ms": 400.7368,
-              "managedBytes": 401949776
+              "ms": 412.6105,
+              "managedBytes": 401974400
             },
             {
-              "ms": 396.7418,
+              "ms": 394.3094,
               "managedBytes": 401949776
             }
           ]
         },
         {
           "name": "Page0.ordinary",
-          "medianMs": 163.9942,
+          "medianMs": 168.4076,
           "samples": [
             {
-              "ms": 173.8288,
-              "managedBytes": 201451776
+              "ms": 169.2504,
+              "managedBytes": 201451656
             },
             {
-              "ms": 157.168,
-              "managedBytes": 201451776
+              "ms": 158.0355,
+              "managedBytes": 201451656
             },
             {
-              "ms": 163.9942,
-              "managedBytes": 201451776
+              "ms": 168.4076,
+              "managedBytes": 201451656
             }
           ]
         },
         {
           "name": "Page5000.ordinary",
-          "medianMs": 163.8633,
+          "medianMs": 162.4613,
           "samples": [
             {
-              "ms": 165.8512,
-              "managedBytes": 201732656
+              "ms": 160.7883,
+              "managedBytes": 201732536
             },
             {
-              "ms": 163.8633,
-              "managedBytes": 201732656
+              "ms": 162.4613,
+              "managedBytes": 201732536
             },
             {
-              "ms": 156.8375,
-              "managedBytes": 201732368
+              "ms": 162.9328,
+              "managedBytes": 201732536
             }
           ]
         },
         {
           "name": "Sequential10Pages.ordinary",
-          "medianMs": 1605.3047,
+          "medianMs": 1619.6529,
           "samples": [
             {
-              "ms": 1618.3929,
-              "managedBytes": 2014767048
+              "ms": 1620.8322,
+              "managedBytes": 2014765848
             },
             {
-              "ms": 1605.3047,
-              "managedBytes": 2014767048
+              "ms": 1615.1802,
+              "managedBytes": 2014765848
             },
             {
-              "ms": 1601.8943,
-              "managedBytes": 2014767048
+              "ms": 1619.6529,
+              "managedBytes": 2014765848
             }
           ]
         },
         {
           "name": "Random10Pages.ordinary",
-          "medianMs": 1630.3333,
+          "medianMs": 1638.3846,
           "samples": [
             {
-              "ms": 1612.655,
-              "managedBytes": 2027719808
+              "ms": 1632.6048,
+              "managedBytes": 2027718608
             },
             {
-              "ms": 1670.9866,
-              "managedBytes": 21764994264
+              "ms": 1648.4235,
+              "managedBytes": 2027718608
             },
             {
-              "ms": 1630.3333,
-              "managedBytes": 2027719808
+              "ms": 1638.3846,
+              "managedBytes": 2027718608
             }
           ]
         },
         {
           "name": "Point1000.ordinary",
-          "medianMs": 31.2593,
+          "medianMs": 42.5052,
           "samples": [
             {
-              "ms": 31.0937,
+              "ms": 58.514,
               "managedBytes": 49702432
             },
             {
-              "ms": 53.8701,
+              "ms": 42.5052,
               "managedBytes": 49702432
             },
             {
-              "ms": 31.2593,
+              "ms": 31.6468,
               "managedBytes": 49702432
             }
           ]
         },
         {
           "name": "Point1000.optimized",
-          "medianMs": 68.8477,
+          "medianMs": 67.3707,
           "samples": [
             {
-              "ms": 71.3557,
+              "ms": 75.5425,
               "managedBytes": 51860672
             },
             {
-              "ms": 34.8374,
+              "ms": 34.9199,
               "managedBytes": 51860672
             },
             {
-              "ms": 68.8477,
+              "ms": 67.3707,
               "managedBytes": 51860672
             }
           ]
         },
         {
           "name": "GroupBy.ordinary",
-          "medianMs": 1263.6385,
+          "medianMs": 1247.0432,
           "samples": [
             {
-              "ms": 1253.7613,
-              "managedBytes": 1818967640
+              "ms": 1245.6444,
+              "managedBytes": 1818967800
             },
             {
-              "ms": 1263.6385,
-              "managedBytes": 1818967640
+              "ms": 1247.0432,
+              "managedBytes": 1818967800
             },
             {
-              "ms": 1275.4123,
-              "managedBytes": 1818967640
+              "ms": 1296.3817,
+              "managedBytes": 25075527264
             }
           ]
         },
         {
           "name": "Concurrent4x50.ordinary",
-          "medianMs": 4808.295,
+          "medianMs": 4603.0917,
           "samples": [
             {
-              "ms": 4910.5328,
-              "managedBytes": 16329142448
+              "ms": 4584.207,
+              "managedBytes": 16331178200
             },
             {
-              "ms": 4783.4296,
-              "managedBytes": 16330180256
+              "ms": 4721.2081,
+              "managedBytes": 16329128280
             },
             {
-              "ms": 4808.295,
-              "managedBytes": 16326096160
+              "ms": 4603.0917,
+              "managedBytes": 16331156208
             }
           ]
         },
         {
           "name": "Concurrent4x50.optimized",
-          "medianMs": 1400.4123,
+          "medianMs": 1373.7127,
           "samples": [
             {
-              "ms": 1419.5452,
-              "managedBytes": 7354949008
+              "ms": 1373.7127,
+              "managedBytes": 7354936952
             },
             {
-              "ms": 1353.2284,
-              "managedBytes": 7354935840
+              "ms": 1350.1438,
+              "managedBytes": 7354944264
             },
             {
-              "ms": 1400.4123,
-              "managedBytes": 7354943112
+              "ms": 1386.9458,
+              "managedBytes": 7354935848
             }
           ]
         },
         {
           "name": "Write200Files",
-          "medianMs": 156.8572,
+          "medianMs": 157.8605,
           "samples": [
             {
-              "ms": 169.4892,
-              "managedBytes": 149784928
+              "ms": 178.6191,
+              "managedBytes": 149785224
             },
             {
-              "ms": 147.9312,
-              "managedBytes": 149018512
+              "ms": 151.7762,
+              "managedBytes": 149016424
             },
             {
-              "ms": 156.8572,
-              "managedBytes": 149574272
+              "ms": 157.8605,
+              "managedBytes": 149573352
             }
           ]
         },
         {
           "name": "Read200x1KB",
-          "medianMs": 16.719,
+          "medianMs": 18.5096,
           "samples": [
             {
-              "ms": 16.5065,
+              "ms": 16.3551,
               "managedBytes": 28273640
             },
             {
-              "ms": 21.5824,
+              "ms": 33.986,
               "managedBytes": 28273640
             },
             {
-              "ms": 16.719,
+              "ms": 18.5096,
               "managedBytes": 28273640
             }
           ]
         },
         {
           "name": "RandomRead200x1KB.ordinary",
-          "medianMs": 17.9524,
+          "medianMs": 18.0306,
           "samples": [
             {
-              "ms": 37.166,
+              "ms": 18.0306,
               "managedBytes": 28273936
             },
             {
-              "ms": 17.9524,
+              "ms": 17.2307,
               "managedBytes": 28273936
             },
             {
-              "ms": 17.2873,
+              "ms": 28.2534,
               "managedBytes": 28273936
             }
           ]
         },
         {
           "name": "RandomRead200x1KB.optimized",
-          "medianMs": 19.4009,
+          "medianMs": 18.427,
           "samples": [
             {
-              "ms": 36.5264,
+              "ms": 37.5744,
               "managedBytes": 28273936
             },
             {
-              "ms": 19.4009,
+              "ms": 18.427,
               "managedBytes": 28273936
             },
             {
-              "ms": 16.5111,
+              "ms": 16.0025,
               "managedBytes": 28273936
             }
           ]
         },
         {
           "name": "FileEditRange",
-          "medianMs": 37.0022,
+          "medianMs": 33.8491,
           "samples": [
             {
-              "ms": 36.207,
+              "ms": 34.3113,
               "managedBytes": 25226496
             },
             {
-              "ms": 37.0022,
+              "ms": 33.8033,
               "managedBytes": 25179504
             },
             {
-              "ms": 38.6573,
+              "ms": 33.8491,
               "managedBytes": 25230592
             }
           ]
         },
         {
           "name": "FileExtendGap",
-          "medianMs": 245.9387,
+          "medianMs": 254.1693,
           "samples": [
             {
-              "ms": 355.3081,
+              "ms": 358.2139,
               "managedBytes": 245287872
             },
             {
-              "ms": 244.2105,
+              "ms": 254.1693,
               "managedBytes": 244774608
             },
             {
-              "ms": 245.9387,
+              "ms": 245.8253,
               "managedBytes": 244754272
             }
           ]
         },
         {
           "name": "FileGrow",
-          "medianMs": 58.3049,
+          "medianMs": 54.505,
           "samples": [
             {
-              "ms": 56.0245,
+              "ms": 50.7133,
               "managedBytes": 39852392
             },
             {
-              "ms": 67.0376,
+              "ms": 58.8023,
               "managedBytes": 39827928
             },
             {
-              "ms": 58.3049,
+              "ms": 54.505,
               "managedBytes": 39781232
             }
           ]
         },
         {
           "name": "FileTruncate",
-          "medianMs": 26.8241,
+          "medianMs": 28.9353,
           "samples": [
             {
-              "ms": 26.8241,
+              "ms": 28.1884,
               "managedBytes": 14042432
             },
             {
-              "ms": 26.4405,
+              "ms": 28.9353,
               "managedBytes": 14015568
             },
             {
-              "ms": 27.4361,
+              "ms": 32.1242,
               "managedBytes": 14008704
             }
           ]
         },
         {
           "name": "ComplexNativeUpdate",
-          "medianMs": 154.328,
+          "medianMs": 158.3704,
           "samples": [
             {
-              "ms": 162.9417,
-              "managedBytes": 228861104
+              "ms": 162.547,
+              "managedBytes": 228860912
             },
             {
-              "ms": 154.328,
-              "managedBytes": 228861104
+              "ms": 158.3704,
+              "managedBytes": 228860952
             },
             {
-              "ms": 152.0094,
-              "managedBytes": 228861104
+              "ms": 157.0863,
+              "managedBytes": 228860952
             }
           ]
         },
         {
           "name": "IndexedTagCount.ordinary",
-          "medianMs": 113.4085,
+          "medianMs": 110.2589,
           "samples": [
             {
-              "ms": 113.4085,
-              "managedBytes": -58942514040
-            },
-            {
-              "ms": 112.3014,
+              "ms": 106.2473,
               "managedBytes": 94425504
             },
             {
-              "ms": 113.6995,
+              "ms": 110.2589,
+              "managedBytes": 94425504
+            },
+            {
+              "ms": 151.7299,
               "managedBytes": 94425504
             }
           ]
         },
         {
           "name": "IndexedTagCount.optimized",
-          "medianMs": 20.4352,
+          "medianMs": 25.9465,
           "samples": [
             {
-              "ms": 20.8478,
+              "ms": 40.4563,
               "managedBytes": 36108928
             },
             {
-              "ms": 19.9716,
+              "ms": 20.5926,
               "managedBytes": 36108928
             },
             {
-              "ms": 20.4352,
+              "ms": 25.9465,
               "managedBytes": 36108928
             }
           ]
@@ -1196,115 +1196,115 @@
     }
   ],
   "mediansMs": {
-    "Count0.ordinary": 99.2787,
-    "Count1.ordinary": 79.76185,
-    "Count1.optimized": 21.134149999999998,
-    "Count2.ordinary": 427.66035,
-    "Count2.optimized": 425.40525,
-    "Count3.ordinary": 430.17075,
-    "Count3.optimized": 408.56045,
-    "Page0.ordinary": 162.8348,
-    "Page5000.ordinary": 163.50605000000002,
-    "Sequential10Pages.ordinary": 1609.36755,
-    "Random10Pages.ordinary": 1642.73065,
-    "Point1000.ordinary": 31.243949999999998,
-    "Point1000.optimized": 65.93275,
-    "GroupBy.ordinary": 1262.50895,
-    "Concurrent4x50.ordinary": 4688.504150000001,
-    "Concurrent4x50.optimized": 1337.3973999999998,
-    "Write200Files": 152.572,
-    "Read200x1KB": 19.794150000000002,
-    "RandomRead200x1KB.ordinary": 19.935450000000003,
-    "RandomRead200x1KB.optimized": 18.2962,
-    "FileEditRange": 38.99495,
-    "FileExtendGap": 247.86,
-    "FileGrow": 59.10915,
-    "FileTruncate": 26.81445,
-    "ComplexNativeUpdate": 156.9839,
-    "IndexedTagCount.ordinary": 112.98755,
-    "IndexedTagCount.optimized": 20.726300000000002,
-    "Count0.optimized": 99.2787,
-    "GroupBy.optimized": 1262.50895,
-    "Page0.optimized": 162.8348,
-    "Page5000.optimized": 163.50605000000002,
-    "Random10Pages.optimized": 1642.73065,
-    "Sequential10Pages.optimized": 1609.36755,
-    "Insert200000": 2668.7989500000003,
-    "Prepare": 24.65665,
-    "Index": 12573.794600000001
+    "Count0.ordinary": 97.08005,
+    "Count1.ordinary": 80.8031,
+    "Count1.optimized": 20.5498,
+    "Count2.ordinary": 420.45165,
+    "Count2.optimized": 411.7046,
+    "Count3.ordinary": 424.2137,
+    "Count3.optimized": 406.04505,
+    "Page0.ordinary": 162.8636,
+    "Page5000.ordinary": 160.8585,
+    "Sequential10Pages.ordinary": 1614.20685,
+    "Random10Pages.ordinary": 1635.4947000000002,
+    "Point1000.ordinary": 39.281850000000006,
+    "Point1000.optimized": 62.8863,
+    "GroupBy.ordinary": 1241.44905,
+    "Concurrent4x50.ordinary": 4688.481,
+    "Concurrent4x50.optimized": 1347.39325,
+    "Write200Files": 154.81835,
+    "Read200x1KB": 17.90455,
+    "RandomRead200x1KB.ordinary": 17.9572,
+    "RandomRead200x1KB.optimized": 18.0733,
+    "FileEditRange": 35.90975,
+    "FileExtendGap": 251.56795,
+    "FileGrow": 54.547250000000005,
+    "FileTruncate": 27.963250000000002,
+    "ComplexNativeUpdate": 158.01909999999998,
+    "IndexedTagCount.ordinary": 108.61925,
+    "IndexedTagCount.optimized": 23.269550000000002,
+    "Count0.optimized": 97.08005,
+    "GroupBy.optimized": 1241.44905,
+    "Page0.optimized": 162.8636,
+    "Page5000.optimized": 160.8585,
+    "Random10Pages.optimized": 1635.4947000000002,
+    "Sequential10Pages.optimized": 1614.20685,
+    "Insert200000": 2625.5045,
+    "Prepare": 24.64295,
+    "Index": 12409.4926
   },
   "selectedQueries": {
     "Count0": {
-      "medianMs": 99.2787,
+      "medianMs": 97.08005,
       "variant": "ordinary",
-      "ordinaryMs": 99.2787,
-      "alternativeMs": 99.2787
+      "ordinaryMs": 97.08005,
+      "alternativeMs": 97.08005
     },
     "Count1": {
-      "medianMs": 21.134149999999998,
+      "medianMs": 20.5498,
       "variant": "alternative",
-      "ordinaryMs": 79.76185,
-      "alternativeMs": 21.134149999999998
+      "ordinaryMs": 80.8031,
+      "alternativeMs": 20.5498
     },
     "Count2": {
-      "medianMs": 425.40525,
+      "medianMs": 411.7046,
       "variant": "alternative",
-      "ordinaryMs": 427.66035,
-      "alternativeMs": 425.40525
+      "ordinaryMs": 420.45165,
+      "alternativeMs": 411.7046
     },
     "Count3": {
-      "medianMs": 408.56045,
+      "medianMs": 406.04505,
       "variant": "alternative",
-      "ordinaryMs": 430.17075,
-      "alternativeMs": 408.56045
+      "ordinaryMs": 424.2137,
+      "alternativeMs": 406.04505
     },
     "Page0": {
-      "medianMs": 162.8348,
+      "medianMs": 162.8636,
       "variant": "ordinary",
-      "ordinaryMs": 162.8348,
-      "alternativeMs": 162.8348
+      "ordinaryMs": 162.8636,
+      "alternativeMs": 162.8636
     },
     "Page5000": {
-      "medianMs": 163.50605000000002,
+      "medianMs": 160.8585,
       "variant": "ordinary",
-      "ordinaryMs": 163.50605000000002,
-      "alternativeMs": 163.50605000000002
+      "ordinaryMs": 160.8585,
+      "alternativeMs": 160.8585
     },
     "Sequential10Pages": {
-      "medianMs": 1609.36755,
+      "medianMs": 1614.20685,
       "variant": "ordinary",
-      "ordinaryMs": 1609.36755,
-      "alternativeMs": 1609.36755
+      "ordinaryMs": 1614.20685,
+      "alternativeMs": 1614.20685
     },
     "Random10Pages": {
-      "medianMs": 1642.73065,
+      "medianMs": 1635.4947000000002,
       "variant": "ordinary",
-      "ordinaryMs": 1642.73065,
-      "alternativeMs": 1642.73065
+      "ordinaryMs": 1635.4947000000002,
+      "alternativeMs": 1635.4947000000002
     },
     "Point1000": {
-      "medianMs": 31.243949999999998,
+      "medianMs": 39.281850000000006,
       "variant": "ordinary",
-      "ordinaryMs": 31.243949999999998,
-      "alternativeMs": 65.93275
+      "ordinaryMs": 39.281850000000006,
+      "alternativeMs": 62.8863
     },
     "GroupBy": {
-      "medianMs": 1262.50895,
+      "medianMs": 1241.44905,
       "variant": "ordinary",
-      "ordinaryMs": 1262.50895,
-      "alternativeMs": 1262.50895
+      "ordinaryMs": 1241.44905,
+      "alternativeMs": 1241.44905
     },
     "Concurrent4x50": {
-      "medianMs": 1337.3973999999998,
+      "medianMs": 1347.39325,
       "variant": "alternative",
-      "ordinaryMs": 4688.504150000001,
-      "alternativeMs": 1337.3973999999998
+      "ordinaryMs": 4688.481,
+      "alternativeMs": 1347.39325
     },
     "IndexedTagCount": {
-      "medianMs": 20.726300000000002,
+      "medianMs": 23.269550000000002,
       "variant": "alternative",
-      "ordinaryMs": 112.98755,
-      "alternativeMs": 20.726300000000002
+      "ordinaryMs": 108.61925,
+      "alternativeMs": 23.269550000000002
     }
   },
   "fileEdits": {
@@ -1344,73 +1344,73 @@
         "measurements": [
           {
             "name": "FileEditRange",
-            "medianMs": 50.6855,
+            "medianMs": 51.2696,
             "samples": [
               {
-                "ms": 50.6855,
+                "ms": 53.1597,
                 "managedBytes": 24598704
               },
               {
-                "ms": 47.6991,
+                "ms": 49.2811,
                 "managedBytes": 24766056
               },
               {
-                "ms": 53.8917,
+                "ms": 51.2696,
                 "managedBytes": 24788360
               }
             ]
           },
           {
             "name": "FileExtendGap",
-            "medianMs": 392.0889,
+            "medianMs": 255.8117,
             "samples": [
               {
-                "ms": 392.0889,
-                "managedBytes": 244530440
+                "ms": 376.8779,
+                "managedBytes": 244529152
               },
               {
-                "ms": 429.4781,
-                "managedBytes": 245202680
+                "ms": 250.8873,
+                "managedBytes": 245210560
               },
               {
-                "ms": 344.0733,
-                "managedBytes": 244865608
+                "ms": 255.8117,
+                "managedBytes": 244866040
               }
             ]
           },
           {
             "name": "FileGrow",
-            "medianMs": 57.4274,
+            "medianMs": 53.6549,
             "samples": [
               {
-                "ms": 53.0723,
-                "managedBytes": 39863496
+                "ms": 53.6549,
+                "managedBytes": 39863448
               },
               {
-                "ms": 66.7169,
+                "ms": 60.4987,
                 "managedBytes": 39896880
               },
               {
-                "ms": 57.4274,
+                "ms": 47.7851,
                 "managedBytes": 39918472
               }
             ]
           },
           {
             "name": "FileTruncate",
-            "medianMs": 26.2629,
+            "medianMs": 26.7534,
             "samples": [
               {
-                "ms": 26.2629,
-                "managedBytes": 14130584
+                "ms": 26.6674,
+                "managedBytes": 14130648
               },
               {
-                "ms": 25.9009,
+                "ms": 26.7534,
                 "managedBytes": 14100680
               },
               {
-                "ms": 28.9857,
-                "managedBytes": 14102928
+                "ms": 27.4706,
+                "managedBytes": 14102976
               }
             ]
           }
@@ -1458,73 +1458,73 @@
         "measurements": [
           {
             "name": "FileEditRange",
-            "medianMs": 49.9098,
+            "medianMs": 49.6046,
             "samples": [
               {
-                "ms": 49.9098,
-                "managedBytes": 24598792
+                "ms": 56.7738,
+                "managedBytes": 24598704
               },
               {
-                "ms": 46.7881,
-                "managedBytes": 24766144
+                "ms": 49.6046,
+                "managedBytes": 24766056
               },
               {
-                "ms": 50.6564,
-                "managedBytes": 24788448
+                "ms": 47.9405,
+                "managedBytes": 24788360
               }
             ]
           },
           {
             "name": "FileExtendGap",
-            "medianMs": 248.8678,
+            "medianMs": 263.8969,
             "samples": [
               {
-                "ms": 325.796,
-                "managedBytes": 244530528
+                "ms": 414.6007,
+                "managedBytes": 244525848
               },
               {
-                "ms": 246.541,
-                "managedBytes": 245236072
+                "ms": 263.8969,
+                "managedBytes": 245202696
               },
               {
-                "ms": 248.8678,
-                "managedBytes": 244862360
+                "ms": 254.468,
+                "managedBytes": 244865160
               }
             ]
           },
           {
             "name": "FileGrow",
-            "medianMs": 45.3749,
+            "medianMs": 44.373,
             "samples": [
               {
-                "ms": 45.3749,
-                "managedBytes": 39863584
+                "ms": 43.5786,
+                "managedBytes": 39863448
               },
               {
-                "ms": 46.2102,
-                "managedBytes": 39896968
+                "ms": 46.0136,
+                "managedBytes": 39896880
               },
               {
-                "ms": 44.6693,
-                "managedBytes": 39918560
+                "ms": 44.373,
+                "managedBytes": 39918472
               }
             ]
           },
           {
             "name": "FileTruncate",
-            "medianMs": 28.8643,
+            "medianMs": 25.9855,
             "samples": [
               {
-                "ms": 23.3632,
-                "managedBytes": 14130672
+                "ms": 23.8435,
+                "managedBytes": 14130648
               },
               {
-                "ms": 28.8643,
-                "managedBytes": 14100768
+                "ms": 25.9855,
+                "managedBytes": 14100680
               },
               {
-                "ms": 29.815,
-                "managedBytes": 14103016
+                "ms": 26.7123,
+                "managedBytes": 14102976
               }
             ]
           }
@@ -1539,10 +1539,10 @@
       }
     ],
     "mediansMs": {
-      "FileEditRange": 50.2831,
-      "FileExtendGap": 334.93465000000003,
-      "FileGrow": 49.64125,
-      "FileTruncate": 27.5636
+      "FileEditRange": 50.4371,
+      "FileExtendGap": 259.8543,
+      "FileGrow": 46.89935,
+      "FileTruncate": 26.68985
     }
   }
 }

@@ -367,7 +367,7 @@ sealed class MongoStore : Store
     public object StreamFeatures() {using var s=files.OpenDownloadStream(0);return new{s.CanRead,s.CanWrite,s.CanSeek};}
     public override long StorageBytes()=>db.RunCommand<MB.BsonDocument>(new MB.BsonDocument {{"dbStats",1},{"scale",1}})["indexSize"].ToInt64();
     public object Storage()=>db.RunCommand<MB.BsonDocument>(new MB.BsonDocument {{"dbStats",1},{"scale",1}}).ToJson();
-    public override object Settings()=>new {Server=db.RunCommand<MB.BsonDocument>(new MB.BsonDocument("buildInfo",1))["version"].AsString,Driver=typeof(MongoClient).Assembly.GetName().Version.ToString(),WriteConcern="w:majority,j:true",ReadConcern="snapshot",ReadPreference="primary",WriteTransactions="one committed transaction per insert batch or bulk update",Deployment="single-node replica set, localhost bubblewrap",Storage=db.RunCommand<MB.BsonDocument>(new MB.BsonDocument("serverStatus",1))["storageEngine"].ToJson()};
+    public override object Settings()=>new {Server=db.RunCommand<MB.BsonDocument>(new MB.BsonDocument("buildInfo",1))["version"].AsString,Driver=typeof(MongoClient).Assembly.GetName().Version.ToString(),WriteConcern="w:majority,j:true",ReadConcern="snapshot",ReadPreference="primary",WriteTransactions="one committed transaction per insert batch or bulk update",Deployment="single-node replica set, localhost",Storage=db.RunCommand<MB.BsonDocument>(new MB.BsonDocument("serverStatus",1))["storageEngine"].ToJson()};
     public void VerifyTransactions()
     {
         Insert(new List<Event>{new Event {Id=1,Body="original",System="ui console",MachineName="NOD",AggId="AB",Username="aser"},new Event {Id=2,Body="original",System="ui console",MachineName="NOD",AggId="AB",Username="aser"}});

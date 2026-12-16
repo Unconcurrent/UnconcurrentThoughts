@@ -1,10 +1,10 @@
-SoloDB 1.4 is on NuGet. The current release is 1.4.2.
+SoloDB 1.4.3 is on NuGet.
 
 ```bash
-dotnet add package SoloDB
+dotnet add package SoloDB --version 1.4.3
 ```
 
-SoloDB is an embedded .NET document database backed by SQLite JSONB. Version 1.4 adds generated type operations for NativeAOT, direct typed JSON conversion, exact Decimal and BigInteger storage and queries, filesystem events and references to files and directories. 1.4.2 adds full-text search and databases stored in streams or files that you supply. The same operation policies serve ordinary JIT applications, so NativeAOT support does not create a separate database implementation.
+SoloDB is an embedded .NET document database backed by SQLite JSONB. Version 1.4 adds generated type operations for NativeAOT, direct typed JSON conversion, exact Decimal and BigInteger storage and queries, filesystem events and references to files and directories. The 1.4 series also brings full-text search and databases stored in streams or files that you supply. Version 1.4.3 fixes ordered paging, search under NativeAOT and character serialization. It also lets writers make progress during backups and compacted exports and updates the bundled SQLite to 3.54.0. The same operation policies serve ordinary JIT applications, so NativeAOT support does not create a separate database implementation.
 
 ## Generate operations for your own models
 
@@ -121,7 +121,7 @@ Documents can now hold FileRef, DirectoryRef and their Many forms. References re
 
 New document-reference edges must leave affected persisted paths acyclic and at most ten hops long; existing deep or cyclic reference graphs remain readable and repairable by removal. Nontransactional saves are last-writer-wins, and failed saves require reloading before retry where documented. Explicit membership patches retain their meanings; they are not automatic merging of arbitrary read/modify/write intentions.
 
-## Full-text search in 1.4.2
+## Full-text search
 
 Declare the stored string fields to search, with a weight for each. SoloDB builds the index from existing documents and maintains it in the same transaction as every insert, update and delete:
 
@@ -143,7 +143,7 @@ var matches = articles.SearchIn("text", SearchQuery.TypeAhead("sqlite pag"))
     .ToArray();
 ```
 
-Search runs on SQLite FTS5 and composes with ordinary LINQ filters, paging, set operations and Compile. Hits carry the original document and a score taken from SQLite's BM25 rank; Text and Snippet belong inside the database projection. Literal modes escape their input, while Fts5Syntax accepts SQLite's own query grammar. Changing a declaration needs a larger version number, and the replacement is built and backfilled before the old index is retired, in one transaction. Search in 1.4.2 runs in JIT applications; in a NativeAOT executable SearchIn raises NotSupportedException, because it builds its default rank ordering with a runtime-generic Queryable.OrderBy call that has no native code.
+Search runs on SQLite FTS5 and composes with ordinary LINQ filters, paging, set operations and Compile. Hits carry the original document and a score taken from SQLite's BM25 rank; Text and Snippet belong inside the database projection. Literal modes escape their input, while Fts5Syntax accepts SQLite's own query grammar. Changing a declaration needs a larger version number, and the replacement is built and backfilled before the old index is retired, in one transaction. In 1.4.3, `SearchIn` uses typed LINQ calls for the default ordering by rank and then document ID. The NativeAOT compiler can now see both calls ahead of time.
 
 ## Databases in supplied storage
 
@@ -161,26 +161,30 @@ child.GetCollection<Article>().Insert(new Article { Title = "First title" });
 
 The parent's file streams write only the affected chunks; the child is not copied or reopened per update. Writable storage requires an explicit coordination choice. SingleProcessInMemory covers one process sharing the same supplied object, File coordination covers separate participants on one host, and the coordination interface is public. Keep the main image and its journal or log together across reopenings. For an ordinary database file, `new SoloDB("app.db")` remains the way to open it.
 
-## Performance with the requested work intact
+For an online backup, `BackupTo` now copies up to 128 pages at a time. SQLite releases its source read lock between batches, giving writers a chance to commit. Writes through another connection can restart the copy, so a busy database may need a quieter period to finish. For a compacted export, `VacuumTo` reads directly from a WAL database. With a rollback journal it first makes a temporary copy, so allow space for the uncompressed database.
 
-The database comparison repeats the original 200,000-event workload with the published packages from NuGet: SoloDB 1.4.2 and 1.3.0, LiteDB 5.0.21, and MongoDB Community 8.3.11 through driver 3.11.2. All four columns were measured in one session on 16 December 2026, on an AMD Ryzen 9 5950X with 16 cores, under WSL2 with Ubuntu 24.04 and .NET 9.0.23, with every database, journal and MongoDB data file on tmpfs. Ordinary and retained calls return the same 100 complete models in the same timestamp order, and every field is checked. Counts are exact and fresh, point reads use the same existing IDs, and grouping checks complete keys and totals.
+## Performance on 200,000 events
+
+I repeated the original 200,000-event workload with SoloDB 1.4.3 and 1.3.0, LiteDB 5.0.21 and MongoDB Community 8.3.11 through driver 3.11.2. All four columns were measured in one session on 16 December 2026, on an AMD Ryzen 9 5950X with 16 cores, under WSL2 with Ubuntu 24.04 and .NET 9.0.23, with every database, journal and MongoDB data file on tmpfs. Ordinary and retained calls return the same 100 complete models in the same timestamp order, and every field is checked. Counts are exact and fresh, point reads use the same existing IDs, and grouping checks complete keys and totals.
 
 Each engine ran two blocks of three samples per operation, the second block in reverse engine order. Each query cell shows the lower of the ordinary and retained medians; the reports keep both populations. Insertions have six samples. Index construction and preparation have two observations.
 
-Against 1.3.0, the release reads files twice as fast, uploads them almost five times as fast and edits them in place 1.6 to 3.8 times as fast. The 1,000 point lookups and the indexed tag count take about a third less time. Counts, grouping, insertion and the complex update stay within a few percent of 1.3.0. Building the common indexes takes 18% longer, and preparing the seven retained read shapes 56% longer.
+The first page takes 2.11 ms in SoloDB 1.4.3, down from 6.87 ms in 1.3.0. The important detail is which side of the join SQLite reads first. In 1.4.2 it could scan all 200,000 documents to find the 100 on a page. Now it starts with the ordered page of IDs and fetches each document by primary key. At offset 5,000 the page takes 12.10 ms, down from 18.09 ms.
 
-Paged reads are slower in 1.4.2. A page attaches its 100 documents through a join that SQLite drives from the collection side, so every page reads all 200,000 rows: the first page takes 78.59 ms against 6.86 ms in 1.3.0, and ten sequential pages take 826.05 ms against 95.27 ms. 1.3.0 fetched each of the 100 documents by its primary key.
+MongoDB was fastest for ten sequential pages at 38.35 ms, followed by SoloDB 1.4.3 at 46.50 ms and 1.3.0 at 72.82 ms. For ten pseudorandom pages the order changed. SoloDB 1.4.3 took 219.11 ms, 1.3.0 took 255.89 ms and MongoDB took 1,262.74 ms.
+
+Reading the first KiB of 200 files took 5.25 ms, about half the time in 1.3.0. Uploading the files took 29.52 ms against 138.60 ms. For reads within a single chunk, SoloDB now looks up the exact file ID and chunk number. Larger reads still use an ordered range. There are also two up-front costs. Compared with 1.3.0, building the common indexes took 12% longer and preparing the seven retained queries took 51% longer.
 
 <!-- comparison-results -->
 
 The reports also record managed client allocations; they do not include SQLite native memory or MongoDB server memory.
 
-The typed JSON pair compares direct typed operations with SoloDB's explicit JsonValue tree route in the same 1.4.2 package and environment, on .NET 10.0.16. Ordinary discovery and generated registration run in separate processes with tiered compilation disabled. UTF-8 and UTF-16 writes publish owning outputs, and reads check complete values. This pair does not measure NativeAOT throughput, System.Text.Json or Newtonsoft.Json performance.
+The typed JSON pair compares direct typed operations with SoloDB's explicit JsonValue tree route in the same 1.4.3 package and environment, on .NET 10.0.16. Ordinary discovery and generated registration run in separate processes with tiered compilation disabled. UTF-8 and UTF-16 writes publish owning outputs, and reads check complete values. This pair does not measure NativeAOT throughput, System.Text.Json or Newtonsoft.Json performance.
 
-Both routes cover the same 35 output cases. Direct conversion is faster in all 152 matched operation cells, taking between 11% and 84% of the tree route's time. Twenty cells are direct-only: the tree's Decimal numbers cannot represent the widest floating-point, Half and BigInteger values, and JsonValue.Serialize raises InvalidCastException for a Char. The model below is one of the matched cases.
+Both routes cover 35 output cases. The direct route had the lower median in all 156 matched comparisons. Its time ranged from 12% to 99% of the tree route's time, with a median ratio of 44%. The closest pair was effectively a tie. The 16 direct-only results come from four values where the tree route could not produce identical JSON, one each for Single, Double, Half and BigInteger. In 1.4.3, `JsonValue.Serialize` writes a Char as its numeric UTF-16 code unit. Both routes wrote `65535` for `char.MaxValue` in UTF-8 and UTF-16. The model below is one of the matched cases.
 
 <!-- typed-json-results -->
 
-Download the [measurement method](/benchmarks/document-databases/METHODOLOGY.md), [database runner](/benchmarks/document-databases/Program.cs), [project](/benchmarks/document-databases/DocumentDatabases.csproj), the samples for [SoloDB 1.4.2](/benchmarks/document-databases/release-1.4/solodb-1.4.2.json), [SoloDB 1.3.0](/benchmarks/document-databases/release-1.4/solodb-1.3.0.json), [LiteDB 5.0.21](/benchmarks/document-databases/release-1.4/litedb-5.0.21.json) and [MongoDB 8.3.11](/benchmarks/document-databases/release-1.4/mongodb-8.3.11.json), and the [typed JSON report](/benchmarks/typed-json/comparison.md) with its [runner](/benchmarks/typed-json/TypedJsonComparison.cs). The [renderer](/benchmarks/document-databases/render-results.py) uses the same pooled-median and API-selection functions for the historical reports and this comparison.
+Download the [measurement method](/benchmarks/document-databases/METHODOLOGY.md), [database runner](/benchmarks/document-databases/Program.cs), [project](/benchmarks/document-databases/DocumentDatabases.csproj), the samples for [SoloDB 1.4.3](/benchmarks/document-databases/release-1.4/solodb-1.4.3.json), [SoloDB 1.3.0](/benchmarks/document-databases/release-1.4/solodb-1.3.0.json), [LiteDB 5.0.21](/benchmarks/document-databases/release-1.4/litedb-5.0.21.json) and [MongoDB 8.3.11](/benchmarks/document-databases/release-1.4/mongodb-8.3.11.json), and the [typed JSON report](/benchmarks/typed-json/comparison.md) with its [runner](/benchmarks/typed-json/TypedJsonComparison.cs). The [renderer](/benchmarks/document-databases/render-results.py) uses the same pooled-median and API-selection functions for the historical reports and this comparison.
 
-The [changelog](https://github.com/Unconcurrent/SoloDB/blob/master/CHANGELOG.md) lists the 1.4.2 changes with examples, and the [documentation](https://solodb.org/docs.html) supplies registration, direct JSON, search, storage and filesystem recipes. The [source repository](https://github.com/Unconcurrent/SoloDB) remains the home for the library.
+The [changelog](https://github.com/Unconcurrent/SoloDB/blob/master/CHANGELOG.md) lists the 1.4.3 changes with examples, and the [documentation](https://solodb.org/docs.html) supplies registration, direct JSON, search, storage and filesystem recipes. The [source repository](https://github.com/Unconcurrent/SoloDB) remains the home for the library.

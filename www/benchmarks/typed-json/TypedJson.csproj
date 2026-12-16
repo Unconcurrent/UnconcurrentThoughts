@@ -4,7 +4,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>BenchMaster</AssemblyName>
     <Nullable>enable</Nullable>
-    <SoloDBVersion Condition="'$(SoloDBVersion)' == ''">1.4.2</SoloDBVersion>
+    <SoloDBVersion Condition="'$(SoloDBVersion)' == ''">1.4.3</SoloDBVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="SoloDB" Version="$(SoloDBVersion)" />

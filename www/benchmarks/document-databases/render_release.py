@@ -4,7 +4,7 @@ from report_reduction import best_variant, file_medians, main_medians, public_bl
 
 # One column per measured package. Every column comes from the same machine and session.
 ENGINES = [
- ('solo142','solo','SoloDB 1.4.2','solodb-1.4.2'),
+ ('solo143','solo','SoloDB 1.4.3','solodb-1.4.3'),
  ('solo130','solo','SoloDB 1.3.0','solodb-1.3.0'),
  ('lite','lite','LiteDB 5.0.21','litedb-5.0.21'),
  ('mongo','mongo','MongoDB 8.3.11','mongodb-8.3.11')]

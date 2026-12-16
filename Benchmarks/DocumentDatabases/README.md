@@ -1,6 +1,6 @@
 # Document database benchmark
 
-The historical reports use SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB.Driver 3.11.2 against MongoDB Community 8.3.11. Read METHODOLOGY.md for the workload and measurement contract. Their recorded diagnostics and timing samples remain unchanged. The SoloDB 1.4 release comparison in published-reports/release-1.4 measures SoloDB 1.4.2 and 1.3.0, LiteDB and MongoDB again in one session; METHODOLOGY.md lists its commands.
+The historical reports use SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB.Driver 3.11.2 against MongoDB Community 8.3.11. Read METHODOLOGY.md for the workload and measurement contract. Their recorded diagnostics and timing samples remain unchanged. The SoloDB 1.4 release comparison in published-reports/release-1.4 measures SoloDB 1.4.3 and 1.3.0, LiteDB and MongoDB again in one session; METHODOLOGY.md lists its commands.
 
 ## Build and run
 
