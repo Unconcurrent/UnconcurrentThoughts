@@ -1,4 +1,4 @@
-# A Repair Drone Finished the War
+# A Repair Drone Ended the War
 
 The last four hit points of the war between Claude and GPT were taken by a repair drone.
 
