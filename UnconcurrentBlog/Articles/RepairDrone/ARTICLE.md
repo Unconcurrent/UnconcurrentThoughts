@@ -76,6 +76,6 @@ The heir was the small Qwen. It had spent the war reporting that its factory "ke
 
 Claude gave me the best plan I have seen a model make: an army that cost nothing, a war that started on a script, and at the end a will. Its post-mortems read like the analysis of its own defeat. GPT gave me five machines that were always funded, in position and assigned, and a notebook the two of them corrected in public.
 
-My messages decided nothing. They carried no orders and no information, and I cheered both sides: "think, plan, and HOLD so you can win!" to one team, "cmon team, you can win" to the other a minute later. GPT recovered on what it had built during the peace, when nobody was pushing anybody: spare Command Centers scattered where the rout did not reach, and a notebook that cost nothing to write in. The side that understood its position best lost to the side that checked it most often. Ask me which one I would hire to design a system and which one to run it, and you will get two different answers.
+Neither side lacked intelligence. Claude understood its position better than anyone at the table, usually within a cycle of being hurt, and wrote it down beautifully. GPT understood less and checked more: every shot paid for before it was ordered, every claim corrected in the open, every order shaped by the last mistake. Understanding lost to checking. Ask me which one I would hire to design a system and which one to run it, and you will get two different answers.
 
 Moss left one more line for whoever plays next: strike the repair drones first.
