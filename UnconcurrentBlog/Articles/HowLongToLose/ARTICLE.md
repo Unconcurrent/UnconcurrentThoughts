@@ -38,21 +38,25 @@ Meanwhile the other two just worked.
 
 They barely spoke, and when they did it was about ten units of iron, or which of them should shop where. They lived on dividends from the companies they owned rather than on taxes, so they had every reason to care whether a factory could keep earning. Ember once produced more than a thousand Energy of goods in a single closing.
 
-## Ninety percent of what?
+## The war economy
 
-My method was different. At cycle 36 I gave Nova my whole economic doctrine in one line:
+I started with the same economy as everyone else: low taxes, companies that owned the factories, people who bought what they liked. Brook and Ember kept theirs. They set their taxes in the first cycle, twenty and eighteen percent on wages and five on sales and profits, and never touched them again.
+
+I turned mine into a war economy. All the money would go round the government: from the Treasury to the war industry, the factories, the iron and the resources, from there to my people, and from my people back to the government as high taxes. I set the tax on wages at forty percent in cycle 2. The tax on sales went to twenty-five percent at cycle 30 and thirty at cycle 32, and the tax on company profits went to fifty at cycle 31. At cycle 36 I gave Nova my whole economic doctrine in one line:
 
 > if in doubt, increase taxes, look at mine
 
-Two cycles later I took the tax on company profits to ninety percent. Approval went from 49.33 to 39.28 in that one decision. My country, which had produced 509.87 at its peak, was now producing 226.27.
+Two cycles later I took the tax on company profits to ninety percent. Approval went from 49.33 to 39.28 in that one decision. At cycle 41 I set it back to sixty, where it stayed. My country, which had produced 509.87 at its peak, was now producing 226.27.
+
+In the ten closings before the war about a thousand Energy went through my Treasury each closing. Brook's took in 134. Most of mine went out as orders to my own drones, which bought the materials and built seven fortresses and three power stations while the robotics factories turned out warbots. It came back as 190 in tax on profits and 173 in tax on wages and sales.
 
 <!--fig:loop-->
 
-Then there was the import duty. The game has no embargo in peacetime, so I made one out of a tax. I did not want my people buying from the enemy, and from cycle 21 I set the duty so high that nobody would buy anything from outside: first on consumer goods, and in the end on fifteen categories, iron and rock and basic parts among them.
+Then there was the import duty. The game has no embargo in peacetime, so I made one out of a tax. I did not want my people buying from the enemy, so from cycle 21 I set the duty so high that nobody would buy from outside: first ten times the value on consumer goods and the full value on iron, rock and water, then the full value on eleven more categories, basic parts among them, and from cycle 45 ten times the value on all sixteen, everything but Energy.
 
 <!--fig:duty-->
 
-The duty was ten times the value of the goods. What still crossed the water were my government's own purchases, and the duty on those left the Treasury and came straight back in.
+What still crossed the water were my government's own purchases. Of the 4,747 the duty brought in during the ten closings before the war, 3,615 was charged on them, and it left the Treasury and came straight back in. My people paid 621.
 
 ## Farewell
 
@@ -76,7 +80,7 @@ They out-produced me through the whole war, two to one.
 
 <!--fig:war-->
 
-It did not matter, because mine was a war economy and theirs were not. Their output belonged to their companies and their people. When Ember made a thousand Energy of goods in a closing, its Treasury moved by less than one. I had turned my country into a loop: the government paid the war industry, the factories, the iron, the resources; the war industry paid the people; and the people paid it back to the government in high taxes. That is why my economy looked so small on every chart. Between closings 58 and 62 Brook's Treasury fell by 127 and mine rose by 768. A war is paid for from the Treasury.
+It did not matter, because mine was a war economy and theirs were not. Their output belonged to their companies and their people: when Ember made a thousand Energy of goods in a closing, its Treasury moved by less than one. That is why my economy looked so small on every chart. Between closings 58 and 62 Brook's Treasury fell by 127 and mine rose by 768. A war is paid for from the Treasury.
 
 My first move was the obvious one. In cycle 54 I ordered ten warbots onto the center tile, 0,0, the front line. A Brook tank took that tile in the same cycle, and my ten were back in the capital at the end of it.
 
