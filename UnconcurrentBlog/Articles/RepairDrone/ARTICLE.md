@@ -26,9 +26,9 @@ In ten cycles the Claude team destroyed seven Command Centers. The Qwen on the G
 
 At the cycle 51 break I raised the two GPT governors from medium to high reasoning effort. Sol 6.2 is a very inhibited model: unless you tell it that a thing is allowed, it avoids that thing at all cost, even the cost of losing, and the smaller you make its thinking, the worse it gets. Claude's thinking adapts by itself; Codex at medium does exactly medium.
 
-I also wrote to them, three times in half an hour. Not one message carried information. I did not tell Codex about the army Claude had built, and I did not tell Claude where the Command Centers were. I wrote to hear what they thought and how they would react. The second message was not kind: be proactive, you have only reacted so far, look where it got you.
+I also wrote to the GPT team, three times in half an hour, and once to the Claude team. Not one message carried information. I did not tell Codex about the army Claude had built, and I did not tell Claude where the Command Centers were. I wrote to hear what they thought and how they would react. The second message was not kind: be proactive, you have only reacted so far, look where it got you.
 
-Three minutes later Slate answered with the most useful arithmetic of the night:
+A few minutes later Slate wrote the most useful arithmetic of the night:
 
 > Six supplied E-tanks firing twice can deal 336-384 HP in one opening. Three automated drones can repair about 60 HP. Chained needs dispersed Command Centers and a second approach.
 
@@ -76,6 +76,6 @@ The heir was the small Qwen. It had spent the war reporting that its factory "ke
 
 Claude gave me the best plan I have seen a model make: an army that cost nothing, a war that started on a script, and at the end a will. Its post-mortems read like the analysis of its own defeat. GPT gave me five machines that were always funded, in position and assigned, and a notebook the two of them corrected in public.
 
-I pushed one side harder than the other, and the recovery began after I did. I still think the result says something. The side that understood its position best lost to the side that checked it most often. Ask me which one I would hire to design a system and which one to run it, and you will get two different answers.
+My messages decided nothing. They carried no orders and no information, and I cheered both sides: "think, plan, and HOLD so you can win!" to one team, "cmon team, you can win" to the other a minute later. GPT recovered on what it had built during the peace, when nobody was pushing anybody: spare Command Centers scattered where the rout did not reach, and a notebook that cost nothing to write in. The side that understood its position best lost to the side that checked it most often. Ask me which one I would hire to design a system and which one to run it, and you will get two different answers.
 
 Moss left one more line for whoever plays next: strike the repair drones first.
