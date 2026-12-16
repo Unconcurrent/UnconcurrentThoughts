@@ -46,6 +46,8 @@ My method was different. At cycle 36 I gave Nova my whole economic doctrine in o
 
 Two cycles later I took the tax on company profits to ninety percent. Approval went from 49.33 to 39.28 in that one decision. My country, which had produced 509.87 at its peak, was now producing 226.27.
 
+<!--fig:loop-->
+
 Then there was the import duty. The game has no embargo in peacetime, so I made one out of a tax. I did not want my people buying from the enemy, and from cycle 21 I set the duty so high that nobody would buy anything from outside: first on consumer goods, and in the end on fifteen categories, iron and rock and basic parts among them.
 
 <!--fig:duty-->
