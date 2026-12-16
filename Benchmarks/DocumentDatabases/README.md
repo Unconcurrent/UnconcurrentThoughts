@@ -1,12 +1,12 @@
 # Document database benchmark
 
-The historical reports use SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB.Driver 3.11.2 against MongoDB Community 8.3.11. Read METHODOLOGY.md for the workload and measurement contract. Their recorded diagnostics and timing samples remain unchanged.
+The historical reports use SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB.Driver 3.11.2 against MongoDB Community 8.3.11. Read METHODOLOGY.md for the workload and measurement contract. Their recorded diagnostics and timing samples remain unchanged. The SoloDB 1.4 release comparison in published-reports/release-1.4 measures SoloDB 1.4.2 and 1.3.0, LiteDB and MongoDB again in one session; METHODOLOGY.md lists its commands.
 
 ## Build and run
 
-Use .NET 9 or newer and put artifacts and databases under /tmp. Restore SoloDB from NuGet after publication. For a local release candidate with the same version as a previously restored package, use an isolated package cache and NuGet source mapping that resolves SoloDB only from the candidate directory. Adding another source alone can still select the cached package. Verify that the runner output SoloDB.dll matches the DLL inside the candidate package before measuring.
+Use .NET 9 or newer and put artifacts and databases under /tmp. Restore SoloDB from nuget.org with an isolated package cache, so that no locally built package with the same version can be selected, and verify that the runner output SoloDB.dll matches the DLL inside the published package before measuring.
 
-The project defaults to the historical SoloDB 1.3.0 package. Select another actual package with `-p:SoloDBVersion=VERSION` during restore and build. A locally prepared package is development evidence, even when its version matches a published package; it does not establish release availability.
+The project defaults to the historical SoloDB 1.3.0 package. Select another published package with `-p:SoloDBVersion=VERSION` during restore and build.
 
 ```sh
 dotnet build DocumentDatabases.csproj -c Release --artifacts-path /tmp/document-build

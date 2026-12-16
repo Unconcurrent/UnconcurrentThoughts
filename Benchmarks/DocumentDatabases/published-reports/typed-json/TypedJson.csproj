@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>BenchMaster</AssemblyName>
+    <Nullable>enable</Nullable>
+    <SoloDBVersion Condition="'$(SoloDBVersion)' == ''">1.4.2</SoloDBVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="SoloDB" Version="$(SoloDBVersion)" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+</Project>

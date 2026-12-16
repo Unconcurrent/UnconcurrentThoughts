@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The historical comparison uses SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB Community 8.3.11 through C# clients. A new SoloDB run selects its actual package explicitly while preserving those workloads and historical reports. Show native ordinary calls and verified retained/tuned alternatives. No overall winner is derived from unrelated operations. Tables are regenerated from completed paired runs against the packaged candidate.
+The historical comparison uses SoloDB 1.3.0, LiteDB 5.0.21 and MongoDB Community 8.3.11 through C# clients. The SoloDB 1.4 release comparison measures the published SoloDB 1.4.2 and 1.3.0 packages beside LiteDB and MongoDB in one session on one machine, with the same runner and workloads, and leaves the historical reports unchanged. Show native ordinary calls and verified retained/tuned alternatives. No overall winner is derived from unrelated operations. Tables are regenerated from completed paired runs against the published packages.
 
 ## Equal requested work
 
@@ -24,7 +24,7 @@ An explicit hint selects an existing index; adding an index changes the schema. 
 
 ## SoloDB API coverage
 
-Historical coverage was checked against the actual 1.3.0 release-candidate package, including C# and F# consumers. The 1.4 candidate uses the same unchanged runner with its package version selected explicitly; package-only migration/reopen and retained-query admission are verified before measurement. Compile supports retained sequences, ordered sequences, scalar terminals and client materializers, with zero through three invocation parameters. The runner prepares direct LongCount delegates for each count shape, a parameterized page, a Single point lookup and a grouped projection. Sequence delegates return IEnumerable, without an IQueryable adapter. Values bind on each invocation and results remain fresh.
+Historical coverage was checked against the actual 1.3.0 release-candidate package, including C# and F# consumers. The 1.4 release comparison selects each SoloDB package version explicitly, verifies that the runner's SoloDB.dll is the one inside the published package, and checks retained-query admission before measurement. Compile supports retained sequences, ordered sequences, scalar terminals and client materializers, with zero through three invocation parameters. The runner prepares direct LongCount delegates for each count shape, a parameterized page, a Single point lookup and a grouped projection. Sequence delegates return IEnumerable, without an IQueryable adapter. Values bind on each invocation and results remain fresh.
 
 ### Counts
 
@@ -131,29 +131,45 @@ File contracts are a capability comparison first: offset editing, resizing, spar
 7. For SoloDB, use public `GetSQL` and `ExplainQueryPlan` on fresh page queries at offsets 0 and 5000 and the original grouped projection. These diagnostics do not capture count terminals, `GetById`, retained compiled execution or parameter bindings. Keep explanation and its prepared-cache clearing at the original untimed schema phases, preserving later preparation and checked warm calls. Retain native plans for LiteDB and actual MongoDB commands with explains. Historical SoloDB trace captures remain historical evidence. Plans support the interpretation; they do not establish which runtime branch executed.
 8. Treat managed client allocation as its own metric. MongoDB server memory and native allocations require separate accounting and cannot be ranked by the C# client's allocation counter.
 
-## Candidate comparison
+## SoloDB 1.4 release comparison
 
-The separate 1.4 comparison adds a new column beside the retained historical SoloDB, LiteDB and MongoDB results. It uses two SoloDB-only blocks with three measured samples per operation, six samples per API in total. Index and preparation rows have two observations. Each query cell selects the lower of its ordinary and retained pooled medians; reports retain every sample and the selected API. File-only populations remain separate. The current and historical runtime/CPU environments are stated in the article; these observations do not establish a contemporaneous whole-engine ranking.
+The 1.4 comparison measures four columns in one session on one machine: the published SoloDB 1.4.2 and 1.3.0 packages, LiteDB 5.0.21 and MongoDB Community 8.3.11 with driver 3.11.2. Every column runs two blocks with three measured samples per operation, six samples per API in total; the second block runs the engines in reverse order. Index and preparation rows have two observations. Each query cell selects the lower of its ordinary and retained pooled medians; reports retain every sample and the selected API. File-only populations are two separate blocks in the same two orders.
 
-Use render-results.py with --candidate-solo and --file-runs prefixes for the new outputs. This mode writes the candidate report and article table include only. It checks that historical stored medians reproduce from their own samples and leaves historical articles and reports unchanged. The original renderer mode and the candidate mode share reduction and API selection.
+The published measurements ran on an AMD Ryzen 9 5950X (16 cores, 32 logical CPUs) under WSL2 with Ubuntu 24.04 and .NET 9.0.23, with every database, journal and MongoDB data file on a dedicated tmpfs. That keeps every engine on the platform of the historical reports. The MongoDB 8.3.11 Windows server does not start on Windows 10 21H2: it imports GetProcessWorkingSetSize through api-ms-win-core-memory-l1-1-1, which that system does not export.
 
-From the benchmark directory, after making the selected 1.4.0 package available:
+Use render-results.py with --release, --file-runs and --environment for the new outputs. This mode writes the four public reports under published-reports/release-1.4 and the article table include only. The original renderer mode and the release mode share reduction and API selection.
+
+From the benchmark directory, with a fresh tmpfs mounted at /tmp/solodb-bench/run and MongoDB started as in the README with its --dbpath on that tmpfs:
 
 ```sh
-dotnet build DocumentDatabases.csproj -c Release -p:SoloDBVersion=1.4.0 \
-    --artifacts-path /tmp/solodb140-build
-runner=/tmp/solodb140-build/bin/DocumentDatabases/release/DocumentDatabases.dll
-dotnet "$runner" verify-retained solo /tmp/solodb140-admission
-for direction in forward reverse; do
-    dotnet "$runner" solo "/tmp/solodb140-$direction-solo" 200000 3
-    dotnet "$runner" verify-existing solo "/tmp/solodb140-$direction-solo" 200000
-    dotnet "$runner" file-edits solo "/tmp/solodb140-files-$direction-solo" 3
+R=/tmp/solodb-bench/run
+for v in 1.4.2 1.3.0; do
+    dotnet build DocumentDatabases.csproj -c Release -p:SoloDBVersion=$v \
+        --artifacts-path /tmp/solodb-bench/build-$v
 done
-python3 render-results.py --candidate-solo /tmp/solodb140 \
-    --file-runs /tmp/solodb140-files
+r142=/tmp/solodb-bench/build-1.4.2/bin/DocumentDatabases/release/DocumentDatabases.dll
+r130=/tmp/solodb-bench/build-1.3.0/bin/DocumentDatabases/release/DocumentDatabases.dll
+run() { case $1 in solo142) dotnet "$r142" "$2" solo "${@:3}";; solo130) dotnet "$r130" "$2" solo "${@:3}";;
+        *) dotnet "$r142" "$2" "$1" "${@:3}";; esac; }
+main() { case $1 in solo142) dotnet "$r142" solo "${@:2}";; solo130) dotnet "$r130" solo "${@:2}";;
+         *) dotnet "$r142" "$1" "${@:2}";; esac; }
+dotnet "$r142" mongo-init
+dotnet "$r142" mongo-transaction-check "$R/transactions"
+for e in solo142 solo130 lite mongo; do run $e verify-retained "$R/proof-$e"; done
+for e in solo142 solo130 lite mongo; do main $e "$R/release-forward-$e" 200000 3; done
+for e in mongo lite solo130 solo142; do main $e "$R/release-reverse-$e" 200000 3; done
+for e in solo142 solo130 lite mongo; do
+    for d in forward reverse; do run $e verify-existing "$R/release-$d-$e" 200000; done
+done
+for e in solo142 solo130 lite mongo; do run $e file-edits "$R/release-files-forward-$e" 3; done
+for e in mongo lite solo130 solo142; do run $e file-edits "$R/release-files-reverse-$e" 3; done
+python3 render-results.py --release "$R/release" --file-runs "$R/release-files" \
+    --environment published-reports/release-1.4/environment.json
 ```
 
-Every run directory must be new. Before public availability, use the private package with an isolated restore cache and source mapping selecting SoloDB from that package directory. A local package and preview do not establish publication. Keep the historical published reports beside the renderer; candidate mode reads them without regenerating their observations.
+Use an isolated NuGet package cache, and compare each runner's SoloDB.dll with the DLL inside the package downloaded from nuget.org before measuring. Every run directory must be new. Keep the historical published reports beside the renderer; release mode does not read or regenerate them.
+
+The typed JSON observations in published-reports/typed-json build against the same published 1.4.2 package. Run the ordinary and generated routes in separate processes with DOTNET_TieredCompilation=0, then summarize both logs.
 
 ## Table presentation
 
@@ -179,7 +195,7 @@ References: [C# transactions](https://www.mongodb.com/docs/drivers/csharp/curren
 
 ## Editorial acceptance
 
-Explain the exact client work behind preparation timings; do not rank different preparation tasks as equivalent query compilation. The article must give an evidence-bound reason to choose SoloDB for an embedded .NET workload, using measured reads, typed ordinary and compiled APIs, and native editable-file behavior. Keep competitor advantages and limitations accurate. Generate every table from the new package runs and leave no unresolved article TODO. Review the rendered article and all linked reproduction artifacts before the local commit; do not push.
+Explain the exact client work behind preparation timings; do not rank different preparation tasks as equivalent query compilation. The article must give an evidence-bound reason to choose SoloDB for an embedded .NET workload, using measured reads, typed ordinary and compiled APIs, and native editable-file behavior. Keep competitor advantages and limitations accurate. Generate every table from the new package runs and leave no unresolved article TODO. Review the rendered article and all linked reproduction artifacts before the local commit.
 
 
 The file-edit table uses separate forward/reverse file-only blocks, three measured samples per block. Initial length is 6,553,600 bytes; patch length is 102,400 bytes; offsets are 409,600 and 104,857,600 bytes; grow and truncate lengths are 13,107,200 and 3,276,800 bytes. These are independent of the 64 KiB random-read fixtures. Raw file-edit reports preserve exact bounds, settings and sample populations.

@@ -4,3015 +4,2995 @@
     "case": "decimal-output-0",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.132,
-      "min_us": 0.117,
-      "max_us": 0.183,
+      "median_us": 0.227,
+      "min_us": 0.226,
+      "max_us": 0.298,
       "bytes": 304.0
     },
     "indirect": {
-      "median_us": 0.154,
-      "min_us": 0.151,
-      "max_us": 0.22,
+      "median_us": 0.278,
+      "min_us": 0.273,
+      "max_us": 0.339,
       "bytes": 344.0
     },
-    "ratio": 0.8571428571428572
+    "ratio": 0.816546762589928
   },
   {
     "route": "ordinary",
     "case": "decimal-output-0",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.085,
-      "min_us": 0.079,
-      "max_us": 0.153,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.115,
-      "min_us": 0.112,
-      "max_us": 0.169,
-      "bytes": 224.0
-    },
-    "ratio": 0.7391304347826088
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-1",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.07,
-      "min_us": 0.062,
-      "max_us": 0.135,
-      "bytes": 304.0
-    },
-    "indirect": {
-      "median_us": 0.192,
-      "min_us": 0.118,
-      "max_us": 0.709,
-      "bytes": 344.0
-    },
-    "ratio": 0.36458333333333337
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-1",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.055,
-      "min_us": 0.054,
-      "max_us": 0.091,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.119,
-      "min_us": 0.109,
-      "max_us": 0.162,
-      "bytes": 224.0
-    },
-    "ratio": 0.46218487394957986
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-2",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.082,
-      "min_us": 0.081,
-      "max_us": 0.083,
-      "bytes": 320.0
-    },
-    "indirect": {
-      "median_us": 0.146,
-      "min_us": 0.142,
-      "max_us": 0.152,
-      "bytes": 360.0
-    },
-    "ratio": 0.5616438356164384
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-2",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.071,
-      "min_us": 0.07,
-      "max_us": 0.073,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.146,
-      "min_us": 0.141,
-      "max_us": 0.561,
-      "bytes": 224.0
-    },
-    "ratio": 0.4863013698630137
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-3",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.144,
-      "min_us": 0.135,
-      "max_us": 0.152,
-      "bytes": 328.0
-    },
-    "indirect": {
-      "median_us": 0.158,
+      "median_us": 0.173,
       "min_us": 0.155,
-      "max_us": 0.162,
-      "bytes": 368.0
-    },
-    "ratio": 0.9113924050632911
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-3",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.061,
-      "min_us": 0.058,
-      "max_us": 0.062,
-      "bytes": 192.0
-    },
-    "indirect": {
-      "median_us": 0.149,
-      "min_us": 0.146,
-      "max_us": 0.151,
-      "bytes": 232.0
-    },
-    "ratio": 0.40939597315436244
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-4",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.151,
-      "min_us": 0.15,
-      "max_us": 0.156,
-      "bytes": 344.0
-    },
-    "indirect": {
-      "median_us": 0.198,
-      "min_us": 0.192,
-      "max_us": 0.293,
-      "bytes": 384.0
-    },
-    "ratio": 0.7626262626262625
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-4",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.137,
-      "min_us": 0.136,
-      "max_us": 0.146,
-      "bytes": 200.0
-    },
-    "indirect": {
-      "median_us": 0.184,
-      "min_us": 0.181,
-      "max_us": 0.194,
-      "bytes": 240.0
-    },
-    "ratio": 0.7445652173913044
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-5",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.16,
-      "min_us": 0.157,
-      "max_us": 0.162,
-      "bytes": 368.0
-    },
-    "indirect": {
-      "median_us": 0.204,
-      "min_us": 0.203,
-      "max_us": 0.259,
-      "bytes": 408.0
-    },
-    "ratio": 0.7843137254901962
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-5",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.15,
-      "min_us": 0.147,
-      "max_us": 0.167,
-      "bytes": 208.0
-    },
-    "indirect": {
-      "median_us": 0.199,
-      "min_us": 0.195,
-      "max_us": 0.208,
-      "bytes": 248.0
-    },
-    "ratio": 0.7537688442211055
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-6",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.143,
-      "min_us": 0.142,
-      "max_us": 0.147,
-      "bytes": 368.0
-    },
-    "indirect": {
-      "median_us": 0.171,
-      "min_us": 0.17,
-      "max_us": 0.18,
-      "bytes": 408.0
-    },
-    "ratio": 0.8362573099415204
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-6",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.131,
-      "min_us": 0.13,
-      "max_us": 0.132,
-      "bytes": 208.0
-    },
-    "indirect": {
-      "median_us": 0.167,
-      "min_us": 0.166,
-      "max_us": 0.174,
-      "bytes": 248.0
-    },
-    "ratio": 0.7844311377245509
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-7",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.153,
-      "min_us": 0.148,
-      "max_us": 0.154,
-      "bytes": 360.0
-    },
-    "indirect": {
-      "median_us": 0.213,
-      "min_us": 0.21,
-      "max_us": 0.271,
-      "bytes": 400.0
-    },
-    "ratio": 0.7183098591549296
-  },
-  {
-    "route": "ordinary",
-    "case": "decimal-output-7",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.147,
-      "min_us": 0.144,
-      "max_us": 0.154,
-      "bytes": 208.0
+      "max_us": 0.248,
+      "bytes": 184.0
     },
     "indirect": {
       "median_us": 0.206,
-      "min_us": 0.2,
-      "max_us": 0.214,
-      "bytes": 248.0
+      "min_us": 0.202,
+      "max_us": 0.271,
+      "bytes": 224.0
     },
-    "ratio": 0.7135922330097088
+    "ratio": 0.8398058252427184
   },
   {
     "route": "ordinary",
-    "case": "output-byte",
+    "case": "decimal-output-1",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.072,
-      "min_us": 0.061,
-      "max_us": 0.208,
-      "bytes": 312.0
+      "median_us": 0.235,
+      "min_us": 0.231,
+      "max_us": 0.246,
+      "bytes": 304.0
     },
     "indirect": {
-      "median_us": 0.118,
-      "min_us": 0.116,
-      "max_us": 0.168,
-      "bytes": 352.0
+      "median_us": 0.33,
+      "min_us": 0.32,
+      "max_us": 0.39,
+      "bytes": 344.0
     },
-    "ratio": 0.6101694915254238
+    "ratio": 0.712121212121212
   },
   {
     "route": "ordinary",
-    "case": "output-byte",
+    "case": "decimal-output-1",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.05,
-      "min_us": 0.049,
-      "max_us": 0.089,
+      "median_us": 0.164,
+      "min_us": 0.163,
+      "max_us": 0.174,
       "bytes": 184.0
     },
     "indirect": {
-      "median_us": 0.111,
-      "min_us": 0.106,
-      "max_us": 0.149,
+      "median_us": 0.25,
+      "min_us": 0.237,
+      "max_us": 0.27,
       "bytes": 224.0
     },
-    "ratio": 0.45045045045045046
+    "ratio": 0.656
   },
   {
     "route": "ordinary",
-    "case": "output-sbyte",
+    "case": "decimal-output-2",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.061,
-      "min_us": 0.06,
-      "max_us": 0.103,
-      "bytes": 312.0
-    },
-    "indirect": {
-      "median_us": 0.129,
-      "min_us": 0.126,
-      "max_us": 0.173,
-      "bytes": 352.0
-    },
-    "ratio": 0.4728682170542635
-  },
-  {
-    "route": "ordinary",
-    "case": "output-sbyte",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.049,
-      "min_us": 0.047,
-      "max_us": 0.092,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.118,
-      "min_us": 0.115,
-      "max_us": 0.163,
-      "bytes": 224.0
-    },
-    "ratio": 0.41525423728813565
-  },
-  {
-    "route": "ordinary",
-    "case": "output-int16",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.064,
-      "min_us": 0.062,
-      "max_us": 0.291,
+      "median_us": 0.258,
+      "min_us": 0.245,
+      "max_us": 0.295,
       "bytes": 320.0
     },
     "indirect": {
-      "median_us": 0.133,
-      "min_us": 0.129,
-      "max_us": 0.181,
+      "median_us": 0.361,
+      "min_us": 0.348,
+      "max_us": 0.429,
       "bytes": 360.0
     },
-    "ratio": 0.48120300751879697
+    "ratio": 0.7146814404432134
   },
   {
     "route": "ordinary",
-    "case": "output-int16",
+    "case": "decimal-output-2",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.054,
-      "min_us": 0.049,
-      "max_us": 0.091,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.133,
-      "min_us": 0.126,
-      "max_us": 0.172,
-      "bytes": 224.0
-    },
-    "ratio": 0.40601503759398494
-  },
-  {
-    "route": "ordinary",
-    "case": "output-uint16",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.063,
-      "min_us": 0.059,
-      "max_us": 0.248,
-      "bytes": 312.0
-    },
-    "indirect": {
-      "median_us": 0.127,
-      "min_us": 0.123,
-      "max_us": 0.171,
-      "bytes": 352.0
-    },
-    "ratio": 0.49606299212598426
-  },
-  {
-    "route": "ordinary",
-    "case": "output-uint16",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.05,
-      "min_us": 0.047,
-      "max_us": 0.09,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.113,
-      "min_us": 0.111,
-      "max_us": 0.166,
-      "bytes": 224.0
-    },
-    "ratio": 0.4424778761061947
-  },
-  {
-    "route": "ordinary",
-    "case": "output-int32",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.131,
-      "min_us": 0.128,
-      "max_us": 0.173,
-      "bytes": 328.0
-    },
-    "indirect": {
-      "median_us": 0.156,
-      "min_us": 0.149,
-      "max_us": 0.199,
-      "bytes": 368.0
-    },
-    "ratio": 0.8397435897435898
-  },
-  {
-    "route": "ordinary",
-    "case": "output-int32",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.053,
-      "min_us": 0.051,
-      "max_us": 0.1,
-      "bytes": 192.0
-    },
-    "indirect": {
-      "median_us": 0.141,
-      "min_us": 0.138,
-      "max_us": 0.183,
-      "bytes": 232.0
-    },
-    "ratio": 0.3758865248226951
-  },
-  {
-    "route": "ordinary",
-    "case": "output-uint32",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.134,
-      "min_us": 0.132,
-      "max_us": 0.178,
-      "bytes": 328.0
-    },
-    "indirect": {
-      "median_us": 0.154,
-      "min_us": 0.149,
-      "max_us": 0.201,
-      "bytes": 368.0
-    },
-    "ratio": 0.8701298701298702
-  },
-  {
-    "route": "ordinary",
-    "case": "output-uint32",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.052,
-      "min_us": 0.05,
-      "max_us": 0.097,
-      "bytes": 192.0
-    },
-    "indirect": {
-      "median_us": 0.14,
-      "min_us": 0.138,
-      "max_us": 0.186,
-      "bytes": 232.0
-    },
-    "ratio": 0.3714285714285714
-  },
-  {
-    "route": "ordinary",
-    "case": "output-int64",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.147,
-      "min_us": 0.145,
+      "median_us": 0.179,
+      "min_us": 0.17,
       "max_us": 0.185,
-      "bytes": 344.0
-    },
-    "indirect": {
-      "median_us": 0.197,
-      "min_us": 0.189,
-      "max_us": 0.38,
-      "bytes": 384.0
-    },
-    "ratio": 0.7461928934010151
-  },
-  {
-    "route": "ordinary",
-    "case": "output-int64",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.142,
-      "min_us": 0.132,
-      "max_us": 0.177,
-      "bytes": 200.0
-    },
-    "indirect": {
-      "median_us": 0.196,
-      "min_us": 0.192,
-      "max_us": 0.231,
-      "bytes": 240.0
-    },
-    "ratio": 0.7244897959183673
-  },
-  {
-    "route": "ordinary",
-    "case": "output-uint64",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.157,
-      "min_us": 0.145,
-      "max_us": 0.355,
-      "bytes": 344.0
-    },
-    "indirect": {
-      "median_us": 0.192,
-      "min_us": 0.189,
-      "max_us": 0.24,
-      "bytes": 384.0
-    },
-    "ratio": 0.8177083333333334
-  },
-  {
-    "route": "ordinary",
-    "case": "output-uint64",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.129,
-      "min_us": 0.123,
-      "max_us": 0.177,
-      "bytes": 200.0
-    },
-    "indirect": {
-      "median_us": 0.182,
-      "min_us": 0.176,
-      "max_us": 0.228,
-      "bytes": 240.0
-    },
-    "ratio": 0.7087912087912088
-  },
-  {
-    "route": "ordinary",
-    "case": "output-intptr",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.135,
-      "min_us": 0.131,
-      "max_us": 0.184,
-      "bytes": 328.0
-    },
-    "indirect": {
-      "median_us": 0.155,
-      "min_us": 0.146,
-      "max_us": 0.2,
-      "bytes": 368.0
-    },
-    "ratio": 0.870967741935484
-  },
-  {
-    "route": "ordinary",
-    "case": "output-intptr",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.054,
-      "min_us": 0.052,
-      "max_us": 0.1,
-      "bytes": 192.0
-    },
-    "indirect": {
-      "median_us": 0.138,
-      "min_us": 0.134,
-      "max_us": 0.186,
-      "bytes": 232.0
-    },
-    "ratio": 0.3913043478260869
-  },
-  {
-    "route": "ordinary",
-    "case": "output-uintptr",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.139,
-      "min_us": 0.132,
-      "max_us": 0.175,
-      "bytes": 328.0
-    },
-    "indirect": {
-      "median_us": 0.156,
-      "min_us": 0.148,
-      "max_us": 0.198,
-      "bytes": 368.0
-    },
-    "ratio": 0.8910256410256411
-  },
-  {
-    "route": "ordinary",
-    "case": "output-uintptr",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.058,
-      "min_us": 0.054,
-      "max_us": 0.338,
-      "bytes": 192.0
-    },
-    "indirect": {
-      "median_us": 0.141,
-      "min_us": 0.139,
-      "max_us": 0.199,
-      "bytes": 232.0
-    },
-    "ratio": 0.4113475177304965
-  },
-  {
-    "route": "ordinary",
-    "case": "output-single",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.077,
-      "min_us": 0.075,
-      "max_us": 0.432,
-      "bytes": 312.0
-    },
-    "indirect": {
-      "median_us": 0.142,
-      "min_us": 0.136,
-      "max_us": 0.189,
-      "bytes": 352.0
-    },
-    "ratio": 0.5422535211267606
-  },
-  {
-    "route": "ordinary",
-    "case": "output-single",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.067,
-      "min_us": 0.066,
-      "max_us": 0.114,
       "bytes": 184.0
     },
     "indirect": {
-      "median_us": 0.134,
-      "min_us": 0.128,
-      "max_us": 0.173,
+      "median_us": 0.281,
+      "min_us": 0.268,
+      "max_us": 0.297,
       "bytes": 224.0
     },
-    "ratio": 0.5
+    "ratio": 0.6370106761565836
   },
   {
     "route": "ordinary",
-    "case": "output-double",
+    "case": "decimal-output-3",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.077,
-      "min_us": 0.075,
-      "max_us": 0.119,
-      "bytes": 312.0
-    },
-    "indirect": {
-      "median_us": 0.149,
-      "min_us": 0.134,
-      "max_us": 0.178,
-      "bytes": 352.0
-    },
-    "ratio": 0.5167785234899329
-  },
-  {
-    "route": "ordinary",
-    "case": "output-double",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.067,
-      "min_us": 0.066,
-      "max_us": 0.119,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.129,
-      "min_us": 0.125,
-      "max_us": 0.167,
-      "bytes": 224.0
-    },
-    "ratio": 0.5193798449612403
-  },
-  {
-    "route": "ordinary",
-    "case": "output-single-general",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.167,
-      "min_us": 0.165,
-      "max_us": 0.169,
-      "bytes": 328.0
-    },
-    "indirect": null,
-    "ratio": null
-  },
-  {
-    "route": "ordinary",
-    "case": "output-single-general",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.158,
-      "min_us": 0.155,
-      "max_us": 0.465,
-      "bytes": 192.0
-    },
-    "indirect": null,
-    "ratio": null
-  },
-  {
-    "route": "ordinary",
-    "case": "output-double-general",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.174,
-      "min_us": 0.173,
-      "max_us": 0.184,
-      "bytes": 352.0
-    },
-    "indirect": null,
-    "ratio": null
-  },
-  {
-    "route": "ordinary",
-    "case": "output-double-general",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.163,
-      "min_us": 0.161,
-      "max_us": 0.174,
-      "bytes": 200.0
-    },
-    "indirect": null,
-    "ratio": null
-  },
-  {
-    "route": "ordinary",
-    "case": "output-half",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.162,
-      "min_us": 0.155,
-      "max_us": 0.207,
-      "bytes": 312.0
-    },
-    "indirect": null,
-    "ratio": null
-  },
-  {
-    "route": "ordinary",
-    "case": "output-half",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.152,
-      "min_us": 0.144,
-      "max_us": 0.195,
-      "bytes": 184.0
-    },
-    "indirect": null,
-    "ratio": null
-  },
-  {
-    "route": "ordinary",
-    "case": "output-char",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.069,
-      "min_us": 0.065,
-      "max_us": 0.106,
-      "bytes": 312.0
-    },
-    "indirect": {
-      "median_us": 0.131,
-      "min_us": 0.128,
-      "max_us": 0.654,
-      "bytes": 352.0
-    },
-    "ratio": 0.5267175572519084
-  },
-  {
-    "route": "ordinary",
-    "case": "output-char",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.054,
-      "min_us": 0.051,
-      "max_us": 0.124,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.119,
-      "min_us": 0.115,
-      "max_us": 0.18,
-      "bytes": 224.0
-    },
-    "ratio": 0.453781512605042
-  },
-  {
-    "route": "ordinary",
-    "case": "output-bigint-inline",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.084,
+      "median_us": 0.081,
       "min_us": 0.077,
-      "max_us": 0.122,
+      "max_us": 0.63,
+      "bytes": 328.0
+    },
+    "indirect": {
+      "median_us": 0.167,
+      "min_us": 0.163,
+      "max_us": 0.178,
+      "bytes": 368.0
+    },
+    "ratio": 0.48502994011976047
+  },
+  {
+    "route": "ordinary",
+    "case": "decimal-output-3",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.068,
+      "min_us": 0.067,
+      "max_us": 0.069,
+      "bytes": 192.0
+    },
+    "indirect": {
+      "median_us": 0.169,
+      "min_us": 0.167,
+      "max_us": 0.182,
+      "bytes": 232.0
+    },
+    "ratio": 0.40236686390532544
+  },
+  {
+    "route": "ordinary",
+    "case": "decimal-output-4",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.086,
+      "min_us": 0.081,
+      "max_us": 0.087,
       "bytes": 344.0
     },
     "indirect": {
-      "median_us": 0.278,
-      "min_us": 0.265,
-      "max_us": 0.784,
-      "bytes": 560.0
+      "median_us": 0.206,
+      "min_us": 0.206,
+      "max_us": 0.221,
+      "bytes": 384.0
     },
-    "ratio": 0.302158273381295
+    "ratio": 0.4174757281553398
   },
   {
     "route": "ordinary",
-    "case": "output-bigint-inline",
+    "case": "decimal-output-4",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.071,
-      "min_us": 0.067,
-      "max_us": 0.113,
-      "bytes": 216.0
+      "median_us": 0.074,
+      "min_us": 0.072,
+      "max_us": 0.075,
+      "bytes": 200.0
     },
     "indirect": {
-      "median_us": 0.262,
-      "min_us": 0.243,
-      "max_us": 0.306,
-      "bytes": 432.0
+      "median_us": 0.216,
+      "min_us": 0.215,
+      "max_us": 0.244,
+      "bytes": 240.0
     },
-    "ratio": 0.2709923664122137
+    "ratio": 0.34259259259259256
   },
   {
     "route": "ordinary",
-    "case": "output-bigint-wide",
+    "case": "decimal-output-5",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.31,
-      "min_us": 0.307,
-      "max_us": 0.313,
-      "bytes": 432.0
-    },
-    "indirect": null,
-    "ratio": null
-  },
-  {
-    "route": "ordinary",
-    "case": "output-bigint-wide",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.313,
-      "min_us": 0.304,
-      "max_us": 0.322,
-      "bytes": 272.0
-    },
-    "indirect": null,
-    "ratio": null
-  },
-  {
-    "route": "ordinary",
-    "case": "output-boolean",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.064,
-      "min_us": 0.06,
-      "max_us": 0.118,
-      "bytes": 312.0
+      "median_us": 0.108,
+      "min_us": 0.104,
+      "max_us": 0.273,
+      "bytes": 368.0
     },
     "indirect": {
-      "median_us": 0.086,
-      "min_us": 0.082,
-      "max_us": 0.134,
-      "bytes": 336.0
+      "median_us": 0.239,
+      "min_us": 0.235,
+      "max_us": 0.283,
+      "bytes": 408.0
     },
-    "ratio": 0.744186046511628
+    "ratio": 0.45188284518828453
   },
   {
     "route": "ordinary",
-    "case": "output-boolean",
+    "case": "decimal-output-5",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.05,
-      "min_us": 0.047,
-      "max_us": 0.513,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.152,
-      "min_us": 0.147,
-      "max_us": 0.191,
+      "median_us": 0.092,
+      "min_us": 0.09,
+      "max_us": 0.093,
       "bytes": 208.0
     },
-    "ratio": 0.32894736842105265
+    "indirect": {
+      "median_us": 0.228,
+      "min_us": 0.227,
+      "max_us": 0.24,
+      "bytes": 248.0
+    },
+    "ratio": 0.40350877192982454
   },
   {
     "route": "ordinary",
-    "case": "guid",
+    "case": "decimal-output-6",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.175,
-      "min_us": 0.173,
-      "max_us": 0.88,
-      "bytes": 384.0
-    },
-    "indirect": {
-      "median_us": 0.143,
-      "min_us": 0.136,
-      "max_us": 0.191,
-      "bytes": 512.0
-    },
-    "ratio": 1.2237762237762237
-  },
-  {
-    "route": "ordinary",
-    "case": "guid",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.159,
-      "min_us": 0.153,
-      "max_us": 0.206,
-      "bytes": 216.0
-    },
-    "indirect": {
-      "median_us": 0.153,
-      "min_us": 0.147,
-      "max_us": 0.205,
-      "bytes": 344.0
-    },
-    "ratio": 1.0392156862745099
-  },
-  {
-    "route": "ordinary",
-    "case": "guid",
-    "operation": "read-utf16",
-    "direct": {
-      "median_us": 0.041,
-      "min_us": 0.04,
-      "max_us": 0.082,
-      "bytes": 0.0
-    },
-    "indirect": {
-      "median_us": 0.116,
-      "min_us": 0.106,
-      "max_us": 0.148,
-      "bytes": 128.0
-    },
-    "ratio": 0.35344827586206895
-  },
-  {
-    "route": "ordinary",
-    "case": "guid",
-    "operation": "read-utf8",
-    "direct": {
-      "median_us": 0.041,
-      "min_us": 0.04,
-      "max_us": 0.08,
-      "bytes": 0.0
-    },
-    "indirect": {
-      "median_us": 0.118,
-      "min_us": 0.114,
-      "max_us": 0.158,
-      "bytes": 128.0
-    },
-    "ratio": 0.3474576271186441
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-0",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.065,
-      "min_us": 0.062,
+      "median_us": 0.087,
+      "min_us": 0.084,
       "max_us": 0.106,
-      "bytes": 312.0
+      "bytes": 368.0
     },
     "indirect": {
-      "median_us": 0.099,
-      "min_us": 0.094,
-      "max_us": 0.563,
-      "bytes": 344.0
-    },
-    "ratio": 0.6565656565656566
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-0",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.054,
-      "min_us": 0.049,
-      "max_us": 0.096,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.083,
-      "min_us": 0.081,
-      "max_us": 0.129,
-      "bytes": 216.0
-    },
-    "ratio": 0.6506024096385542
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-0",
-    "operation": "read-utf16",
-    "direct": {
-      "median_us": 0.029,
-      "min_us": 0.029,
-      "max_us": 0.067,
-      "bytes": 0.0
-    },
-    "indirect": {
-      "median_us": 0.069,
-      "min_us": 0.068,
-      "max_us": 0.112,
-      "bytes": 56.0
+      "median_us": 0.207,
+      "min_us": 0.202,
+      "max_us": 0.223,
+      "bytes": 408.0
     },
     "ratio": 0.42028985507246375
   },
   {
     "route": "ordinary",
-    "case": "base64-0",
-    "operation": "read-utf8",
-    "direct": {
-      "median_us": 0.029,
-      "min_us": 0.028,
-      "max_us": 0.066,
-      "bytes": 0.0
-    },
-    "indirect": {
-      "median_us": 0.066,
-      "min_us": 0.066,
-      "max_us": 0.104,
-      "bytes": 56.0
-    },
-    "ratio": 0.4393939393939394
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-3",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.069,
-      "min_us": 0.065,
-      "max_us": 0.36,
-      "bytes": 320.0
-    },
-    "indirect": {
-      "median_us": 0.135,
-      "min_us": 0.129,
-      "max_us": 0.136,
-      "bytes": 384.0
-    },
-    "ratio": 0.5111111111111111
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-3",
+    "case": "decimal-output-6",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.055,
-      "min_us": 0.053,
-      "max_us": 0.056,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.129,
-      "min_us": 0.123,
-      "max_us": 0.135,
-      "bytes": 248.0
-    },
-    "ratio": 0.4263565891472868
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-3",
-    "operation": "read-utf16",
-    "direct": {
-      "median_us": 0.036,
-      "min_us": 0.036,
-      "max_us": 0.047,
-      "bytes": 32.0
-    },
-    "indirect": {
-      "median_us": 0.089,
-      "min_us": 0.088,
-      "max_us": 0.09,
-      "bytes": 96.0
-    },
-    "ratio": 0.4044943820224719
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-3",
-    "operation": "read-utf8",
-    "direct": {
-      "median_us": 0.038,
-      "min_us": 0.037,
-      "max_us": 0.038,
-      "bytes": 32.0
-    },
-    "indirect": {
-      "median_us": 0.098,
-      "min_us": 0.097,
-      "max_us": 0.109,
-      "bytes": 96.0
-    },
-    "ratio": 0.3877551020408163
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-64",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.093,
-      "min_us": 0.088,
-      "max_us": 0.093,
-      "bytes": 488.0
-    },
-    "indirect": {
-      "median_us": 0.207,
-      "min_us": 0.198,
-      "max_us": 0.471,
-      "bytes": 720.0
-    },
-    "ratio": 0.4492753623188406
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-64",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.071,
+      "median_us": 0.072,
       "min_us": 0.07,
-      "max_us": 0.072,
-      "bytes": 272.0
-    },
-    "indirect": {
-      "median_us": 0.21,
-      "min_us": 0.208,
-      "max_us": 0.22,
-      "bytes": 504.0
-    },
-    "ratio": 0.33809523809523806
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-64",
-    "operation": "read-utf16",
-    "direct": {
-      "median_us": 0.136,
-      "min_us": 0.132,
-      "max_us": 0.137,
-      "bytes": 88.0
-    },
-    "indirect": {
-      "median_us": 0.292,
-      "min_us": 0.282,
-      "max_us": 0.299,
-      "bytes": 320.0
-    },
-    "ratio": 0.46575342465753433
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-64",
-    "operation": "read-utf8",
-    "direct": {
-      "median_us": 0.114,
-      "min_us": 0.108,
-      "max_us": 0.118,
-      "bytes": 88.0
-    },
-    "indirect": {
-      "median_us": 0.297,
-      "min_us": 0.294,
-      "max_us": 0.301,
-      "bytes": 320.0
-    },
-    "ratio": 0.38383838383838387
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-4096",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 3.504,
-      "min_us": 3.407,
-      "max_us": 3.831,
-      "bytes": 27368.0
-    },
-    "indirect": {
-      "median_us": 4.962,
-      "min_us": 4.6,
-      "max_us": 6.178,
-      "bytes": 38632.0
-    },
-    "ratio": 0.7061668681983072
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-4096",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 2.001,
-      "min_us": 1.823,
-      "max_us": 2.343,
-      "bytes": 13712.0
-    },
-    "indirect": {
-      "median_us": 3.776,
-      "min_us": 3.604,
-      "max_us": 4.841,
-      "bytes": 24848.0
-    },
-    "ratio": 0.5299258474576272
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-4096",
-    "operation": "read-utf16",
-    "direct": {
-      "median_us": 6.893,
-      "min_us": 6.695,
-      "max_us": 7.379,
-      "bytes": 4120.0
-    },
-    "indirect": {
-      "median_us": 12.463,
-      "min_us": 11.967,
-      "max_us": 13.207,
-      "bytes": 15104.0
-    },
-    "ratio": 0.5530771082403916
-  },
-  {
-    "route": "ordinary",
-    "case": "base64-4096",
-    "operation": "read-utf8",
-    "direct": {
-      "median_us": 6.09,
-      "min_us": 5.852,
-      "max_us": 6.446,
-      "bytes": 4120.0
-    },
-    "indirect": {
-      "median_us": 12.715,
-      "min_us": 12.086,
-      "max_us": 13.921,
-      "bytes": 15104.0
-    },
-    "ratio": 0.47896185607550135
-  },
-  {
-    "route": "ordinary",
-    "case": "output-string",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.155,
-      "min_us": 0.153,
-      "max_us": 0.167,
-      "bytes": 352.0
-    },
-    "indirect": {
-      "median_us": 0.131,
-      "min_us": 0.127,
-      "max_us": 0.134,
-      "bytes": 384.0
-    },
-    "ratio": 1.1832061068702289
-  },
-  {
-    "route": "ordinary",
-    "case": "output-string",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.147,
-      "min_us": 0.145,
-      "max_us": 0.156,
+      "max_us": 0.08,
       "bytes": 208.0
     },
     "indirect": {
-      "median_us": 0.134,
-      "min_us": 0.129,
-      "max_us": 0.135,
-      "bytes": 240.0
+      "median_us": 0.192,
+      "min_us": 0.188,
+      "max_us": 0.203,
+      "bytes": 248.0
     },
-    "ratio": 1.0970149253731343
+    "ratio": 0.37499999999999994
   },
   {
     "route": "ordinary",
-    "case": "output-string",
-    "operation": "read-utf16",
+    "case": "decimal-output-7",
+    "operation": "write-utf16",
     "direct": {
-      "median_us": 0.054,
-      "min_us": 0.053,
-      "max_us": 0.066,
-      "bytes": 72.0
+      "median_us": 0.102,
+      "min_us": 0.096,
+      "max_us": 0.105,
+      "bytes": 360.0
     },
     "indirect": {
-      "median_us": 0.074,
-      "min_us": 0.073,
-      "max_us": 0.076,
-      "bytes": 104.0
+      "median_us": 0.239,
+      "min_us": 0.238,
+      "max_us": 0.244,
+      "bytes": 400.0
     },
-    "ratio": 0.7297297297297297
+    "ratio": 0.42677824267782427
   },
   {
     "route": "ordinary",
-    "case": "output-string",
-    "operation": "read-utf8",
+    "case": "decimal-output-7",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.089,
+      "min_us": 0.086,
+      "max_us": 0.094,
+      "bytes": 208.0
+    },
+    "indirect": {
+      "median_us": 0.246,
+      "min_us": 0.244,
+      "max_us": 0.28,
+      "bytes": 248.0
+    },
+    "ratio": 0.36178861788617883
+  },
+  {
+    "route": "ordinary",
+    "case": "output-byte",
+    "operation": "write-utf16",
     "direct": {
       "median_us": 0.065,
       "min_us": 0.064,
-      "max_us": 0.568,
-      "bytes": 72.0
+      "max_us": 0.105,
+      "bytes": 312.0
     },
     "indirect": {
-      "median_us": 0.084,
-      "min_us": 0.083,
-      "max_us": 0.084,
-      "bytes": 104.0
+      "median_us": 0.135,
+      "min_us": 0.131,
+      "max_us": 0.177,
+      "bytes": 352.0
     },
-    "ratio": 0.7738095238095238
+    "ratio": 0.48148148148148145
   },
   {
     "route": "ordinary",
-    "case": "output-string-unicode",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.147,
-      "min_us": 0.144,
-      "max_us": 0.156,
-      "bytes": 328.0
-    },
-    "indirect": {
-      "median_us": 0.157,
-      "min_us": 0.151,
-      "max_us": 0.171,
-      "bytes": 360.0
-    },
-    "ratio": 0.9363057324840763
-  },
-  {
-    "route": "ordinary",
-    "case": "output-string-unicode",
+    "case": "output-byte",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.074,
-      "min_us": 0.071,
-      "max_us": 0.082,
-      "bytes": 192.0
-    },
-    "indirect": {
-      "median_us": 0.162,
-      "min_us": 0.154,
-      "max_us": 0.164,
-      "bytes": 224.0
-    },
-    "ratio": 0.4567901234567901
-  },
-  {
-    "route": "ordinary",
-    "case": "output-string-unicode",
-    "operation": "read-utf16",
-    "direct": {
-      "median_us": 0.091,
-      "min_us": 0.09,
-      "max_us": 0.092,
-      "bytes": 136.0
-    },
-    "indirect": {
-      "median_us": 0.109,
-      "min_us": 0.107,
-      "max_us": 0.113,
-      "bytes": 168.0
-    },
-    "ratio": 0.8348623853211009
-  },
-  {
-    "route": "ordinary",
-    "case": "output-string-unicode",
-    "operation": "read-utf8",
-    "direct": {
-      "median_us": 0.09,
-      "min_us": 0.09,
-      "max_us": 0.093,
-      "bytes": 136.0
-    },
-    "indirect": {
-      "median_us": 0.119,
-      "min_us": 0.116,
-      "max_us": 0.547,
-      "bytes": 168.0
-    },
-    "ratio": 0.7563025210084033
-  },
-  {
-    "route": "ordinary",
-    "case": "output-model",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.604,
-      "min_us": 0.569,
-      "max_us": 0.718,
-      "bytes": 1288.0
-    },
-    "indirect": {
-      "median_us": 2.719,
-      "min_us": 2.572,
-      "max_us": 3.284,
-      "bytes": 3240.0
-    },
-    "ratio": 0.2221404928282457
-  },
-  {
-    "route": "ordinary",
-    "case": "output-model",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.465,
-      "min_us": 0.437,
-      "max_us": 0.624,
-      "bytes": 688.0
-    },
-    "indirect": {
-      "median_us": 2.871,
-      "min_us": 2.826,
-      "max_us": 6.748,
-      "bytes": 2640.0
-    },
-    "ratio": 0.16196447230929992
-  },
-  {
-    "route": "ordinary",
-    "case": "output-model",
-    "operation": "read-utf16",
-    "direct": {
-      "median_us": 1.337,
-      "min_us": 1.269,
-      "max_us": 1.435,
-      "bytes": 304.0
-    },
-    "indirect": {
-      "median_us": 3.858,
-      "min_us": 3.678,
-      "max_us": 4.262,
-      "bytes": 2920.0
-    },
-    "ratio": 0.3465526179367548
-  },
-  {
-    "route": "ordinary",
-    "case": "output-model",
-    "operation": "read-utf8",
-    "direct": {
-      "median_us": 1.362,
-      "min_us": 1.309,
-      "max_us": 1.396,
-      "bytes": 304.0
-    },
-    "indirect": {
-      "median_us": 3.514,
-      "min_us": 3.16,
-      "max_us": 3.817,
-      "bytes": 2920.0
-    },
-    "ratio": 0.38759248719408085
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-0",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.059,
-      "min_us": 0.058,
-      "max_us": 1.862,
-      "bytes": 304.0
-    },
-    "indirect": {
-      "median_us": 0.083,
-      "min_us": 0.078,
-      "max_us": 0.124,
-      "bytes": 344.0
-    },
-    "ratio": 0.7108433734939759
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-0",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.045,
-      "min_us": 0.044,
-      "max_us": 0.093,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.067,
-      "min_us": 0.065,
-      "max_us": 0.11,
-      "bytes": 224.0
-    },
-    "ratio": 0.6716417910447761
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-1",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.063,
-      "min_us": 0.06,
-      "max_us": 0.069,
-      "bytes": 304.0
-    },
-    "indirect": {
-      "median_us": 0.121,
-      "min_us": 0.118,
-      "max_us": 0.122,
-      "bytes": 344.0
-    },
-    "ratio": 0.5206611570247934
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-1",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.053,
-      "min_us": 0.052,
-      "max_us": 0.056,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.108,
-      "min_us": 0.1,
-      "max_us": 0.111,
-      "bytes": 224.0
-    },
-    "ratio": 0.49074074074074076
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-2",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.077,
-      "min_us": 0.077,
-      "max_us": 0.08,
-      "bytes": 320.0
-    },
-    "indirect": {
-      "median_us": 0.151,
-      "min_us": 0.144,
-      "max_us": 0.763,
-      "bytes": 360.0
-    },
-    "ratio": 0.5099337748344371
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-2",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.069,
-      "min_us": 0.069,
-      "max_us": 0.07,
+      "median_us": 0.081,
+      "min_us": 0.053,
+      "max_us": 0.249,
       "bytes": 184.0
     },
     "indirect": {
       "median_us": 0.123,
       "min_us": 0.122,
-      "max_us": 0.127,
+      "max_us": 0.184,
       "bytes": 224.0
     },
-    "ratio": 0.5609756097560976
+    "ratio": 0.6585365853658537
   },
   {
-    "route": "generated",
-    "case": "decimal-output-3",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.138,
-      "min_us": 0.135,
-      "max_us": 0.151,
-      "bytes": 328.0
-    },
-    "indirect": {
-      "median_us": 0.154,
-      "min_us": 0.152,
-      "max_us": 0.434,
-      "bytes": 368.0
-    },
-    "ratio": 0.8961038961038962
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-3",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.061,
-      "min_us": 0.059,
-      "max_us": 0.062,
-      "bytes": 192.0
-    },
-    "indirect": {
-      "median_us": 0.14,
-      "min_us": 0.137,
-      "max_us": 0.147,
-      "bytes": 232.0
-    },
-    "ratio": 0.43571428571428567
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-4",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.15,
-      "min_us": 0.143,
-      "max_us": 0.152,
-      "bytes": 344.0
-    },
-    "indirect": {
-      "median_us": 0.195,
-      "min_us": 0.188,
-      "max_us": 0.203,
-      "bytes": 384.0
-    },
-    "ratio": 0.7692307692307692
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-4",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.135,
-      "min_us": 0.128,
-      "max_us": 0.138,
-      "bytes": 200.0
-    },
-    "indirect": {
-      "median_us": 0.175,
-      "min_us": 0.171,
-      "max_us": 0.177,
-      "bytes": 240.0
-    },
-    "ratio": 0.7714285714285716
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-5",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.162,
-      "min_us": 0.156,
-      "max_us": 0.164,
-      "bytes": 368.0
-    },
-    "indirect": {
-      "median_us": 0.208,
-      "min_us": 0.202,
-      "max_us": 5.265,
-      "bytes": 408.0
-    },
-    "ratio": 0.7788461538461539
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-5",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.147,
-      "min_us": 0.142,
-      "max_us": 0.15,
-      "bytes": 208.0
-    },
-    "indirect": {
-      "median_us": 0.195,
-      "min_us": 0.193,
-      "max_us": 0.198,
-      "bytes": 248.0
-    },
-    "ratio": 0.7538461538461538
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-6",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.146,
-      "min_us": 0.141,
-      "max_us": 0.149,
-      "bytes": 368.0
-    },
-    "indirect": {
-      "median_us": 0.182,
-      "min_us": 0.178,
-      "max_us": 0.194,
-      "bytes": 408.0
-    },
-    "ratio": 0.8021978021978021
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-6",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.13,
-      "min_us": 0.125,
-      "max_us": 0.131,
-      "bytes": 208.0
-    },
-    "indirect": {
-      "median_us": 0.164,
-      "min_us": 0.158,
-      "max_us": 0.61,
-      "bytes": 248.0
-    },
-    "ratio": 0.7926829268292683
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-7",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.156,
-      "min_us": 0.153,
-      "max_us": 0.251,
-      "bytes": 360.0
-    },
-    "indirect": {
-      "median_us": 0.221,
-      "min_us": 0.216,
-      "max_us": 0.222,
-      "bytes": 400.0
-    },
-    "ratio": 0.7058823529411765
-  },
-  {
-    "route": "generated",
-    "case": "decimal-output-7",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.143,
-      "min_us": 0.139,
-      "max_us": 0.147,
-      "bytes": 208.0
-    },
-    "indirect": {
-      "median_us": 0.199,
-      "min_us": 0.198,
-      "max_us": 0.201,
-      "bytes": 248.0
-    },
-    "ratio": 0.7185929648241205
-  },
-  {
-    "route": "generated",
-    "case": "output-byte",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.067,
-      "min_us": 0.065,
-      "max_us": 0.122,
-      "bytes": 312.0
-    },
-    "indirect": {
-      "median_us": 0.135,
-      "min_us": 0.126,
-      "max_us": 0.171,
-      "bytes": 352.0
-    },
-    "ratio": 0.4962962962962963
-  },
-  {
-    "route": "generated",
-    "case": "output-byte",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.05,
-      "min_us": 0.048,
-      "max_us": 0.094,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.116,
-      "min_us": 0.114,
-      "max_us": 0.165,
-      "bytes": 224.0
-    },
-    "ratio": 0.4310344827586207
-  },
-  {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-sbyte",
     "operation": "write-utf16",
     "direct": {
       "median_us": 0.068,
-      "min_us": 0.066,
-      "max_us": 0.19,
+      "min_us": 0.065,
+      "max_us": 0.121,
       "bytes": 312.0
     },
     "indirect": {
-      "median_us": 0.137,
-      "min_us": 0.136,
-      "max_us": 0.188,
+      "median_us": 0.138,
+      "min_us": 0.133,
+      "max_us": 0.184,
       "bytes": 352.0
     },
-    "ratio": 0.49635036496350365
+    "ratio": 0.49275362318840576
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-sbyte",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.056,
-      "min_us": 0.054,
-      "max_us": 0.098,
+      "median_us": 0.053,
+      "min_us": 0.053,
+      "max_us": 0.115,
       "bytes": 184.0
     },
     "indirect": {
-      "median_us": 0.116,
-      "min_us": 0.109,
-      "max_us": 0.163,
+      "median_us": 0.128,
+      "min_us": 0.127,
+      "max_us": 0.168,
       "bytes": 224.0
     },
-    "ratio": 0.48275862068965514
+    "ratio": 0.4140625
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-int16",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.076,
+      "median_us": 0.069,
       "min_us": 0.067,
-      "max_us": 0.11,
+      "max_us": 0.135,
       "bytes": 320.0
     },
     "indirect": {
-      "median_us": 0.153,
-      "min_us": 0.132,
-      "max_us": 0.199,
+      "median_us": 0.161,
+      "min_us": 0.143,
+      "max_us": 0.211,
       "bytes": 360.0
     },
-    "ratio": 0.49673202614379086
+    "ratio": 0.4285714285714286
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-int16",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.078,
-      "min_us": 0.052,
-      "max_us": 0.205,
+      "median_us": 0.057,
+      "min_us": 0.054,
+      "max_us": 0.096,
       "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.14,
-      "min_us": 0.122,
-      "max_us": 0.193,
-      "bytes": 224.0
-    },
-    "ratio": 0.557142857142857
-  },
-  {
-    "route": "generated",
-    "case": "output-uint16",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.066,
-      "min_us": 0.065,
-      "max_us": 0.104,
-      "bytes": 312.0
-    },
-    "indirect": {
-      "median_us": 0.132,
-      "min_us": 0.13,
-      "max_us": 0.178,
-      "bytes": 352.0
-    },
-    "ratio": 0.5
-  },
-  {
-    "route": "generated",
-    "case": "output-uint16",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.049,
-      "min_us": 0.047,
-      "max_us": 0.093,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.117,
-      "min_us": 0.11,
-      "max_us": 0.16,
-      "bytes": 224.0
-    },
-    "ratio": 0.4188034188034188
-  },
-  {
-    "route": "generated",
-    "case": "output-int32",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.131,
-      "min_us": 0.13,
-      "max_us": 0.267,
-      "bytes": 328.0
-    },
-    "indirect": {
-      "median_us": 0.161,
-      "min_us": 0.153,
-      "max_us": 0.209,
-      "bytes": 368.0
-    },
-    "ratio": 0.8136645962732919
-  },
-  {
-    "route": "generated",
-    "case": "output-int32",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.052,
-      "min_us": 0.051,
-      "max_us": 0.094,
-      "bytes": 192.0
-    },
-    "indirect": {
-      "median_us": 0.138,
-      "min_us": 0.134,
-      "max_us": 0.187,
-      "bytes": 232.0
-    },
-    "ratio": 0.3768115942028985
-  },
-  {
-    "route": "generated",
-    "case": "output-uint32",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.134,
-      "min_us": 0.132,
-      "max_us": 0.187,
-      "bytes": 328.0
-    },
-    "indirect": {
-      "median_us": 0.16,
-      "min_us": 0.153,
-      "max_us": 0.204,
-      "bytes": 368.0
-    },
-    "ratio": 0.8375
-  },
-  {
-    "route": "generated",
-    "case": "output-uint32",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.053,
-      "min_us": 0.051,
-      "max_us": 0.172,
-      "bytes": 192.0
     },
     "indirect": {
       "median_us": 0.138,
       "min_us": 0.136,
-      "max_us": 0.188,
-      "bytes": 232.0
+      "max_us": 0.179,
+      "bytes": 224.0
     },
-    "ratio": 0.38405797101449274
+    "ratio": 0.41304347826086957
   },
   {
-    "route": "generated",
-    "case": "output-int64",
+    "route": "ordinary",
+    "case": "output-uint16",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.161,
-      "min_us": 0.159,
-      "max_us": 0.203,
-      "bytes": 344.0
+      "median_us": 0.069,
+      "min_us": 0.067,
+      "max_us": 0.107,
+      "bytes": 312.0
     },
     "indirect": {
-      "median_us": 0.204,
-      "min_us": 0.202,
-      "max_us": 0.246,
-      "bytes": 384.0
+      "median_us": 0.144,
+      "min_us": 0.143,
+      "max_us": 0.189,
+      "bytes": 352.0
     },
-    "ratio": 0.7892156862745099
+    "ratio": 0.47916666666666674
   },
   {
-    "route": "generated",
-    "case": "output-int64",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.133,
-      "min_us": 0.132,
-      "max_us": 0.186,
-      "bytes": 200.0
-    },
-    "indirect": {
-      "median_us": 0.179,
-      "min_us": 0.178,
-      "max_us": 0.233,
-      "bytes": 240.0
-    },
-    "ratio": 0.7430167597765364
-  },
-  {
-    "route": "generated",
-    "case": "output-uint64",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.141,
-      "min_us": 0.137,
-      "max_us": 0.187,
-      "bytes": 344.0
-    },
-    "indirect": {
-      "median_us": 0.196,
-      "min_us": 0.195,
-      "max_us": 0.343,
-      "bytes": 384.0
-    },
-    "ratio": 0.7193877551020407
-  },
-  {
-    "route": "generated",
-    "case": "output-uint64",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.126,
-      "min_us": 0.124,
-      "max_us": 0.18,
-      "bytes": 200.0
-    },
-    "indirect": {
-      "median_us": 0.184,
-      "min_us": 0.18,
-      "max_us": 0.223,
-      "bytes": 240.0
-    },
-    "ratio": 0.6847826086956522
-  },
-  {
-    "route": "generated",
-    "case": "output-intptr",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.14,
-      "min_us": 0.138,
-      "max_us": 0.184,
-      "bytes": 328.0
-    },
-    "indirect": {
-      "median_us": 0.164,
-      "min_us": 0.154,
-      "max_us": 0.206,
-      "bytes": 368.0
-    },
-    "ratio": 0.853658536585366
-  },
-  {
-    "route": "generated",
-    "case": "output-intptr",
+    "route": "ordinary",
+    "case": "output-uint16",
     "operation": "write-utf8",
     "direct": {
       "median_us": 0.054,
-      "min_us": 0.052,
-      "max_us": 0.193,
-      "bytes": 192.0
+      "min_us": 0.053,
+      "max_us": 0.099,
+      "bytes": 184.0
     },
     "indirect": {
-      "median_us": 0.136,
-      "min_us": 0.134,
-      "max_us": 0.194,
-      "bytes": 232.0
+      "median_us": 0.15,
+      "min_us": 0.136,
+      "max_us": 0.429,
+      "bytes": 224.0
     },
-    "ratio": 0.39705882352941174
+    "ratio": 0.36
   },
   {
-    "route": "generated",
-    "case": "output-uintptr",
+    "route": "ordinary",
+    "case": "output-int32",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.138,
-      "min_us": 0.135,
-      "max_us": 0.193,
+      "median_us": 0.076,
+      "min_us": 0.07,
+      "max_us": 0.125,
       "bytes": 328.0
     },
     "indirect": {
-      "median_us": 0.163,
-      "min_us": 0.155,
-      "max_us": 0.21,
+      "median_us": 0.177,
+      "min_us": 0.165,
+      "max_us": 0.224,
       "bytes": 368.0
     },
-    "ratio": 0.8466257668711656
+    "ratio": 0.4293785310734463
   },
   {
-    "route": "generated",
-    "case": "output-uintptr",
+    "route": "ordinary",
+    "case": "output-int32",
     "operation": "write-utf8",
     "direct": {
       "median_us": 0.058,
-      "min_us": 0.058,
+      "min_us": 0.056,
+      "max_us": 0.102,
+      "bytes": 192.0
+    },
+    "indirect": {
+      "median_us": 0.176,
+      "min_us": 0.174,
+      "max_us": 0.223,
+      "bytes": 232.0
+    },
+    "ratio": 0.3295454545454546
+  },
+  {
+    "route": "ordinary",
+    "case": "output-uint32",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.074,
+      "min_us": 0.072,
+      "max_us": 0.116,
+      "bytes": 328.0
+    },
+    "indirect": {
+      "median_us": 0.166,
+      "min_us": 0.161,
+      "max_us": 0.208,
+      "bytes": 368.0
+    },
+    "ratio": 0.4457831325301204
+  },
+  {
+    "route": "ordinary",
+    "case": "output-uint32",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.056,
+      "min_us": 0.055,
       "max_us": 0.107,
       "bytes": 192.0
     },
     "indirect": {
-      "median_us": 0.141,
-      "min_us": 0.138,
-      "max_us": 0.188,
+      "median_us": 0.182,
+      "min_us": 0.169,
+      "max_us": 0.207,
       "bytes": 232.0
     },
-    "ratio": 0.4113475177304965
+    "ratio": 0.3076923076923077
   },
   {
-    "route": "generated",
+    "route": "ordinary",
+    "case": "output-int64",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.085,
+      "min_us": 0.082,
+      "max_us": 0.393,
+      "bytes": 344.0
+    },
+    "indirect": {
+      "median_us": 0.207,
+      "min_us": 0.205,
+      "max_us": 0.251,
+      "bytes": 384.0
+    },
+    "ratio": 0.41062801932367154
+  },
+  {
+    "route": "ordinary",
+    "case": "output-int64",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.07,
+      "min_us": 0.069,
+      "max_us": 0.161,
+      "bytes": 200.0
+    },
+    "indirect": {
+      "median_us": 0.217,
+      "min_us": 0.213,
+      "max_us": 0.262,
+      "bytes": 240.0
+    },
+    "ratio": 0.32258064516129037
+  },
+  {
+    "route": "ordinary",
+    "case": "output-uint64",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.088,
+      "min_us": 0.081,
+      "max_us": 0.13,
+      "bytes": 344.0
+    },
+    "indirect": {
+      "median_us": 0.221,
+      "min_us": 0.205,
+      "max_us": 0.252,
+      "bytes": 384.0
+    },
+    "ratio": 0.39819004524886875
+  },
+  {
+    "route": "ordinary",
+    "case": "output-uint64",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.069,
+      "min_us": 0.068,
+      "max_us": 0.108,
+      "bytes": 200.0
+    },
+    "indirect": {
+      "median_us": 0.217,
+      "min_us": 0.215,
+      "max_us": 0.324,
+      "bytes": 240.0
+    },
+    "ratio": 0.31797235023041476
+  },
+  {
+    "route": "ordinary",
+    "case": "output-intptr",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.071,
+      "min_us": 0.07,
+      "max_us": 0.113,
+      "bytes": 328.0
+    },
+    "indirect": {
+      "median_us": 0.164,
+      "min_us": 0.161,
+      "max_us": 0.226,
+      "bytes": 368.0
+    },
+    "ratio": 0.4329268292682926
+  },
+  {
+    "route": "ordinary",
+    "case": "output-intptr",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.06,
+      "min_us": 0.059,
+      "max_us": 0.105,
+      "bytes": 192.0
+    },
+    "indirect": {
+      "median_us": 0.179,
+      "min_us": 0.163,
+      "max_us": 0.204,
+      "bytes": 232.0
+    },
+    "ratio": 0.33519553072625696
+  },
+  {
+    "route": "ordinary",
+    "case": "output-uintptr",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.083,
+      "min_us": 0.081,
+      "max_us": 0.859,
+      "bytes": 328.0
+    },
+    "indirect": {
+      "median_us": 0.163,
+      "min_us": 0.161,
+      "max_us": 0.225,
+      "bytes": 368.0
+    },
+    "ratio": 0.5092024539877301
+  },
+  {
+    "route": "ordinary",
+    "case": "output-uintptr",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.069,
+      "min_us": 0.067,
+      "max_us": 0.108,
+      "bytes": 192.0
+    },
+    "indirect": {
+      "median_us": 0.171,
+      "min_us": 0.17,
+      "max_us": 0.212,
+      "bytes": 232.0
+    },
+    "ratio": 0.40350877192982454
+  },
+  {
+    "route": "ordinary",
     "case": "output-single",
     "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.088,
+      "min_us": 0.087,
+      "max_us": 0.127,
+      "bytes": 312.0
+    },
+    "indirect": {
+      "median_us": 0.154,
+      "min_us": 0.153,
+      "max_us": 0.197,
+      "bytes": 352.0
+    },
+    "ratio": 0.5714285714285714
+  },
+  {
+    "route": "ordinary",
+    "case": "output-single",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.076,
+      "min_us": 0.074,
+      "max_us": 0.119,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.143,
+      "min_us": 0.141,
+      "max_us": 0.183,
+      "bytes": 224.0
+    },
+    "ratio": 0.5314685314685315
+  },
+  {
+    "route": "ordinary",
+    "case": "output-double",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.091,
+      "min_us": 0.086,
+      "max_us": 0.144,
+      "bytes": 312.0
+    },
+    "indirect": {
+      "median_us": 0.152,
+      "min_us": 0.149,
+      "max_us": 0.194,
+      "bytes": 352.0
+    },
+    "ratio": 0.5986842105263158
+  },
+  {
+    "route": "ordinary",
+    "case": "output-double",
+    "operation": "write-utf8",
     "direct": {
       "median_us": 0.077,
-      "min_us": 0.076,
-      "max_us": 0.128,
-      "bytes": 312.0
+      "min_us": 0.075,
+      "max_us": 0.127,
+      "bytes": 184.0
     },
     "indirect": {
-      "median_us": 0.142,
-      "min_us": 0.139,
+      "median_us": 0.145,
+      "min_us": 0.142,
       "max_us": 0.189,
-      "bytes": 352.0
-    },
-    "ratio": 0.5422535211267606
-  },
-  {
-    "route": "generated",
-    "case": "output-single",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.065,
-      "min_us": 0.064,
-      "max_us": 0.204,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.13,
-      "min_us": 0.128,
-      "max_us": 0.174,
       "bytes": 224.0
     },
-    "ratio": 0.5
+    "ratio": 0.5310344827586208
   },
   {
-    "route": "generated",
-    "case": "output-double",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.08,
-      "min_us": 0.076,
-      "max_us": 0.122,
-      "bytes": 312.0
-    },
-    "indirect": {
-      "median_us": 0.142,
-      "min_us": 0.128,
-      "max_us": 0.272,
-      "bytes": 352.0
-    },
-    "ratio": 0.5633802816901409
-  },
-  {
-    "route": "generated",
-    "case": "output-double",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.067,
-      "min_us": 0.065,
-      "max_us": 0.113,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.122,
-      "min_us": 0.119,
-      "max_us": 0.167,
-      "bytes": 224.0
-    },
-    "ratio": 0.5491803278688525
-  },
-  {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-single-general",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.169,
-      "min_us": 0.164,
-      "max_us": 0.175,
+      "median_us": 0.205,
+      "min_us": 0.198,
+      "max_us": 0.591,
       "bytes": 328.0
     },
     "indirect": null,
     "ratio": null
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-single-general",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.154,
-      "min_us": 0.151,
-      "max_us": 0.156,
+      "median_us": 0.19,
+      "min_us": 0.189,
+      "max_us": 0.209,
       "bytes": 192.0
     },
     "indirect": null,
     "ratio": null
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-double-general",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.176,
-      "min_us": 0.175,
-      "max_us": 0.232,
+      "median_us": 0.208,
+      "min_us": 0.205,
+      "max_us": 0.213,
       "bytes": 352.0
     },
     "indirect": null,
     "ratio": null
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-double-general",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.162,
-      "min_us": 0.157,
-      "max_us": 0.168,
+      "median_us": 0.194,
+      "min_us": 0.193,
+      "max_us": 0.197,
       "bytes": 200.0
     },
     "indirect": null,
     "ratio": null
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-half",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.17,
-      "min_us": 0.167,
-      "max_us": 0.213,
+      "median_us": 0.195,
+      "min_us": 0.193,
+      "max_us": 0.243,
       "bytes": 312.0
     },
     "indirect": null,
     "ratio": null
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-half",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.153,
-      "min_us": 0.148,
-      "max_us": 0.302,
+      "median_us": 0.188,
+      "min_us": 0.187,
+      "max_us": 0.232,
       "bytes": 184.0
     },
     "indirect": null,
     "ratio": null
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-char",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.074,
-      "min_us": 0.064,
-      "max_us": 0.104,
+      "median_us": 0.068,
+      "min_us": 0.067,
+      "max_us": 0.161,
       "bytes": 312.0
     },
-    "indirect": {
-      "median_us": 0.134,
-      "min_us": 0.127,
-      "max_us": 0.179,
-      "bytes": 352.0
-    },
-    "ratio": 0.5522388059701492
+    "indirect": null,
+    "ratio": null
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-char",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.051,
-      "min_us": 0.048,
-      "max_us": 0.101,
+      "median_us": 0.054,
+      "min_us": 0.053,
+      "max_us": 0.095,
       "bytes": 184.0
     },
-    "indirect": {
-      "median_us": 0.118,
-      "min_us": 0.114,
-      "max_us": 0.163,
-      "bytes": 224.0
-    },
-    "ratio": 0.4322033898305085
+    "indirect": null,
+    "ratio": null
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-bigint-inline",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.079,
-      "min_us": 0.076,
-      "max_us": 0.126,
+      "median_us": 0.107,
+      "min_us": 0.095,
+      "max_us": 0.142,
       "bytes": 344.0
     },
     "indirect": {
-      "median_us": 0.263,
-      "min_us": 0.25,
-      "max_us": 0.383,
+      "median_us": 0.347,
+      "min_us": 0.332,
+      "max_us": 0.402,
       "bytes": 560.0
     },
-    "ratio": 0.30038022813688214
+    "ratio": 0.30835734870317005
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-bigint-inline",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.066,
-      "min_us": 0.065,
-      "max_us": 0.111,
+      "median_us": 0.092,
+      "min_us": 0.086,
+      "max_us": 0.13,
       "bytes": 216.0
     },
     "indirect": {
-      "median_us": 0.247,
-      "min_us": 0.235,
-      "max_us": 0.28,
+      "median_us": 0.354,
+      "min_us": 0.317,
+      "max_us": 0.812,
       "bytes": 432.0
     },
-    "ratio": 0.26720647773279355
+    "ratio": 0.2598870056497175
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-bigint-wide",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.318,
-      "min_us": 0.307,
-      "max_us": 0.421,
+      "median_us": 0.297,
+      "min_us": 0.291,
+      "max_us": 0.298,
       "bytes": 432.0
     },
     "indirect": null,
     "ratio": null
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-bigint-wide",
     "operation": "write-utf8",
     "direct": {
       "median_us": 0.294,
-      "min_us": 0.288,
-      "max_us": 0.336,
+      "min_us": 0.282,
+      "max_us": 0.302,
       "bytes": 272.0
     },
     "indirect": null,
     "ratio": null
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-boolean",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.06,
-      "min_us": 0.06,
-      "max_us": 0.098,
+      "median_us": 0.064,
+      "min_us": 0.062,
+      "max_us": 0.104,
       "bytes": 312.0
     },
     "indirect": {
-      "median_us": 0.088,
-      "min_us": 0.079,
-      "max_us": 0.124,
+      "median_us": 0.087,
+      "min_us": 0.085,
+      "max_us": 0.133,
       "bytes": 336.0
     },
-    "ratio": 0.6818181818181819
+    "ratio": 0.7356321839080461
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-boolean",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.047,
-      "min_us": 0.043,
-      "max_us": 0.087,
-      "bytes": 184.0
-    },
-    "indirect": {
-      "median_us": 0.143,
-      "min_us": 0.14,
-      "max_us": 0.187,
-      "bytes": 208.0
-    },
-    "ratio": 0.3286713286713287
-  },
-  {
-    "route": "generated",
-    "case": "guid",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.181,
-      "min_us": 0.172,
-      "max_us": 0.213,
-      "bytes": 384.0
-    },
-    "indirect": {
-      "median_us": 0.149,
-      "min_us": 0.144,
-      "max_us": 0.195,
-      "bytes": 512.0
-    },
-    "ratio": 1.2147651006711409
-  },
-  {
-    "route": "generated",
-    "case": "guid",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.169,
-      "min_us": 0.159,
-      "max_us": 0.279,
-      "bytes": 216.0
-    },
-    "indirect": {
-      "median_us": 0.159,
-      "min_us": 0.157,
-      "max_us": 0.212,
-      "bytes": 344.0
-    },
-    "ratio": 1.0628930817610063
-  },
-  {
-    "route": "generated",
-    "case": "guid",
-    "operation": "read-utf16",
-    "direct": {
-      "median_us": 0.044,
-      "min_us": 0.044,
-      "max_us": 0.097,
-      "bytes": 0.0
-    },
-    "indirect": {
-      "median_us": 0.111,
-      "min_us": 0.108,
-      "max_us": 0.15,
-      "bytes": 128.0
-    },
-    "ratio": 0.39639639639639634
-  },
-  {
-    "route": "generated",
-    "case": "guid",
-    "operation": "read-utf8",
-    "direct": {
-      "median_us": 0.04,
-      "min_us": 0.039,
-      "max_us": 0.08,
-      "bytes": 0.0
-    },
-    "indirect": {
-      "median_us": 0.126,
-      "min_us": 0.125,
-      "max_us": 0.17,
-      "bytes": 128.0
-    },
-    "ratio": 0.31746031746031744
-  },
-  {
-    "route": "generated",
-    "case": "base64-0",
-    "operation": "write-utf16",
-    "direct": {
-      "median_us": 0.066,
-      "min_us": 0.064,
-      "max_us": 0.103,
-      "bytes": 312.0
-    },
-    "indirect": {
-      "median_us": 0.107,
-      "min_us": 0.095,
-      "max_us": 0.228,
-      "bytes": 344.0
-    },
-    "ratio": 0.6168224299065421
-  },
-  {
-    "route": "generated",
-    "case": "base64-0",
-    "operation": "write-utf8",
-    "direct": {
-      "median_us": 0.051,
-      "min_us": 0.049,
-      "max_us": 0.093,
+      "median_us": 0.052,
+      "min_us": 0.05,
+      "max_us": 0.099,
       "bytes": 184.0
     },
     "indirect": {
       "median_us": 0.083,
       "min_us": 0.081,
-      "max_us": 0.129,
-      "bytes": 216.0
+      "max_us": 0.142,
+      "bytes": 208.0
     },
-    "ratio": 0.6144578313253012
+    "ratio": 0.6265060240963854
   },
   {
-    "route": "generated",
-    "case": "base64-0",
-    "operation": "read-utf16",
-    "direct": {
-      "median_us": 0.028,
-      "min_us": 0.028,
-      "max_us": 0.064,
-      "bytes": 0.0
-    },
-    "indirect": {
-      "median_us": 0.059,
-      "min_us": 0.057,
-      "max_us": 0.096,
-      "bytes": 56.0
-    },
-    "ratio": 0.4745762711864407
-  },
-  {
-    "route": "generated",
-    "case": "base64-0",
-    "operation": "read-utf8",
-    "direct": {
-      "median_us": 0.028,
-      "min_us": 0.027,
-      "max_us": 0.064,
-      "bytes": 0.0
-    },
-    "indirect": {
-      "median_us": 0.055,
-      "min_us": 0.053,
-      "max_us": 0.101,
-      "bytes": 56.0
-    },
-    "ratio": 0.5090909090909091
-  },
-  {
-    "route": "generated",
-    "case": "base64-3",
+    "route": "ordinary",
+    "case": "guid",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.069,
-      "min_us": 0.064,
-      "max_us": 0.165,
-      "bytes": 320.0
-    },
-    "indirect": {
-      "median_us": 0.134,
-      "min_us": 0.133,
-      "max_us": 0.15,
+      "median_us": 0.112,
+      "min_us": 0.111,
+      "max_us": 0.152,
       "bytes": 384.0
     },
-    "ratio": 0.5149253731343284
+    "indirect": {
+      "median_us": 0.153,
+      "min_us": 0.151,
+      "max_us": 0.211,
+      "bytes": 512.0
+    },
+    "ratio": 0.7320261437908497
   },
   {
-    "route": "generated",
-    "case": "base64-3",
+    "route": "ordinary",
+    "case": "guid",
     "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.098,
+      "min_us": 0.098,
+      "max_us": 0.198,
+      "bytes": 216.0
+    },
+    "indirect": {
+      "median_us": 0.165,
+      "min_us": 0.162,
+      "max_us": 0.206,
+      "bytes": 344.0
+    },
+    "ratio": 0.593939393939394
+  },
+  {
+    "route": "ordinary",
+    "case": "guid",
+    "operation": "read-utf16",
+    "direct": {
+      "median_us": 0.055,
+      "min_us": 0.055,
+      "max_us": 0.096,
+      "bytes": 0.0
+    },
+    "indirect": {
+      "median_us": 0.189,
+      "min_us": 0.175,
+      "max_us": 0.652,
+      "bytes": 200.0
+    },
+    "ratio": 0.291005291005291
+  },
+  {
+    "route": "ordinary",
+    "case": "guid",
+    "operation": "read-utf8",
     "direct": {
       "median_us": 0.054,
       "min_us": 0.054,
-      "max_us": 0.056,
+      "max_us": 0.105,
+      "bytes": 0.0
+    },
+    "indirect": {
+      "median_us": 0.199,
+      "min_us": 0.185,
+      "max_us": 0.246,
+      "bytes": 200.0
+    },
+    "ratio": 0.271356783919598
+  },
+  {
+    "route": "ordinary",
+    "case": "base64-0",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.071,
+      "min_us": 0.069,
+      "max_us": 0.112,
+      "bytes": 312.0
+    },
+    "indirect": {
+      "median_us": 0.111,
+      "min_us": 0.108,
+      "max_us": 0.158,
+      "bytes": 344.0
+    },
+    "ratio": 0.6396396396396395
+  },
+  {
+    "route": "ordinary",
+    "case": "base64-0",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.058,
+      "min_us": 0.056,
+      "max_us": 0.101,
       "bytes": 184.0
     },
     "indirect": {
-      "median_us": 0.128,
-      "min_us": 0.126,
-      "max_us": 0.131,
-      "bytes": 248.0
+      "median_us": 0.107,
+      "min_us": 0.095,
+      "max_us": 0.188,
+      "bytes": 216.0
     },
-    "ratio": 0.421875
+    "ratio": 0.5420560747663552
   },
   {
-    "route": "generated",
+    "route": "ordinary",
+    "case": "base64-0",
+    "operation": "read-utf16",
+    "direct": {
+      "median_us": 0.041,
+      "min_us": 0.041,
+      "max_us": 0.077,
+      "bytes": 0.0
+    },
+    "indirect": {
+      "median_us": 0.119,
+      "min_us": 0.117,
+      "max_us": 0.153,
+      "bytes": 128.0
+    },
+    "ratio": 0.3445378151260505
+  },
+  {
+    "route": "ordinary",
+    "case": "base64-0",
+    "operation": "read-utf8",
+    "direct": {
+      "median_us": 0.039,
+      "min_us": 0.039,
+      "max_us": 0.074,
+      "bytes": 0.0
+    },
+    "indirect": {
+      "median_us": 0.114,
+      "min_us": 0.113,
+      "max_us": 0.177,
+      "bytes": 128.0
+    },
+    "ratio": 0.34210526315789475
+  },
+  {
+    "route": "ordinary",
+    "case": "base64-3",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.078,
+      "min_us": 0.075,
+      "max_us": 0.085,
+      "bytes": 320.0
+    },
+    "indirect": {
+      "median_us": 0.142,
+      "min_us": 0.14,
+      "max_us": 0.153,
+      "bytes": 384.0
+    },
+    "ratio": 0.5492957746478874
+  },
+  {
+    "route": "ordinary",
+    "case": "base64-3",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.066,
+      "min_us": 0.065,
+      "max_us": 0.076,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.17,
+      "min_us": 0.146,
+      "max_us": 0.191,
+      "bytes": 248.0
+    },
+    "ratio": 0.38823529411764707
+  },
+  {
+    "route": "ordinary",
     "case": "base64-3",
     "operation": "read-utf16",
     "direct": {
-      "median_us": 0.037,
-      "min_us": 0.036,
-      "max_us": 0.037,
+      "median_us": 0.052,
+      "min_us": 0.051,
+      "max_us": 0.101,
       "bytes": 32.0
     },
     "indirect": {
-      "median_us": 0.079,
-      "min_us": 0.078,
-      "max_us": 0.088,
-      "bytes": 96.0
+      "median_us": 0.15,
+      "min_us": 0.146,
+      "max_us": 0.182,
+      "bytes": 168.0
     },
-    "ratio": 0.46835443037974683
+    "ratio": 0.3466666666666667
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "base64-3",
     "operation": "read-utf8",
     "direct": {
-      "median_us": 0.037,
-      "min_us": 0.036,
-      "max_us": 0.038,
+      "median_us": 0.053,
+      "min_us": 0.053,
+      "max_us": 0.068,
       "bytes": 32.0
     },
     "indirect": {
-      "median_us": 0.088,
-      "min_us": 0.087,
-      "max_us": 0.097,
-      "bytes": 96.0
+      "median_us": 0.158,
+      "min_us": 0.149,
+      "max_us": 0.226,
+      "bytes": 168.0
     },
-    "ratio": 0.42045454545454547
+    "ratio": 0.33544303797468356
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "base64-64",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.097,
-      "min_us": 0.092,
-      "max_us": 0.208,
+      "median_us": 0.104,
+      "min_us": 0.101,
+      "max_us": 0.121,
       "bytes": 488.0
     },
     "indirect": {
-      "median_us": 0.205,
-      "min_us": 0.2,
-      "max_us": 0.279,
+      "median_us": 0.231,
+      "min_us": 0.216,
+      "max_us": 0.264,
       "bytes": 720.0
     },
-    "ratio": 0.4731707317073171
+    "ratio": 0.4502164502164502
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "base64-64",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.072,
-      "min_us": 0.07,
-      "max_us": 0.074,
+      "median_us": 0.084,
+      "min_us": 0.082,
+      "max_us": 0.108,
       "bytes": 272.0
     },
     "indirect": {
-      "median_us": 0.204,
-      "min_us": 0.199,
-      "max_us": 0.213,
+      "median_us": 0.238,
+      "min_us": 0.23,
+      "max_us": 0.267,
       "bytes": 504.0
     },
     "ratio": 0.35294117647058826
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "base64-64",
     "operation": "read-utf16",
     "direct": {
-      "median_us": 0.14,
-      "min_us": 0.138,
-      "max_us": 0.142,
+      "median_us": 0.174,
+      "min_us": 0.172,
+      "max_us": 0.189,
       "bytes": 88.0
     },
     "indirect": {
-      "median_us": 0.273,
-      "min_us": 0.272,
-      "max_us": 0.287,
-      "bytes": 320.0
+      "median_us": 0.395,
+      "min_us": 0.392,
+      "max_us": 0.401,
+      "bytes": 392.0
     },
-    "ratio": 0.5128205128205129
+    "ratio": 0.440506329113924
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "base64-64",
     "operation": "read-utf8",
     "direct": {
-      "median_us": 0.116,
-      "min_us": 0.11,
-      "max_us": 0.126,
+      "median_us": 0.152,
+      "min_us": 0.151,
+      "max_us": 0.154,
       "bytes": 88.0
     },
     "indirect": {
-      "median_us": 0.284,
-      "min_us": 0.283,
-      "max_us": 0.288,
-      "bytes": 320.0
+      "median_us": 0.416,
+      "min_us": 0.414,
+      "max_us": 0.425,
+      "bytes": 392.0
     },
-    "ratio": 0.4084507042253522
+    "ratio": 0.3653846153846154
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "base64-4096",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 2.132,
-      "min_us": 1.945,
-      "max_us": 2.597,
+      "median_us": 2.558,
+      "min_us": 2.223,
+      "max_us": 3.084,
       "bytes": 27368.0
     },
     "indirect": {
-      "median_us": 3.449,
-      "min_us": 3.019,
-      "max_us": 3.598,
+      "median_us": 4.423,
+      "min_us": 3.928,
+      "max_us": 4.553,
       "bytes": 38632.0
     },
-    "ratio": 0.6181501884604234
+    "ratio": 0.5783404928781369
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "base64-4096",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 1.45,
-      "min_us": 1.18,
-      "max_us": 1.495,
+      "median_us": 2.235,
+      "min_us": 2.133,
+      "max_us": 2.32,
       "bytes": 13712.0
     },
     "indirect": {
-      "median_us": 2.7,
-      "min_us": 2.682,
-      "max_us": 2.859,
+      "median_us": 4.431,
+      "min_us": 4.361,
+      "max_us": 4.465,
       "bytes": 24848.0
     },
-    "ratio": 0.537037037037037
+    "ratio": 0.5044008124576844
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "base64-4096",
     "operation": "read-utf16",
     "direct": {
-      "median_us": 7.126,
-      "min_us": 7.01,
-      "max_us": 8.947,
+      "median_us": 8.603,
+      "min_us": 8.536,
+      "max_us": 8.703,
       "bytes": 4120.0
     },
     "indirect": {
-      "median_us": 11.528,
-      "min_us": 11.354,
-      "max_us": 11.672,
-      "bytes": 15104.0
+      "median_us": 14.354,
+      "min_us": 14.249,
+      "max_us": 14.515,
+      "bytes": 15176.0
     },
-    "ratio": 0.618147120055517
+    "ratio": 0.5993451302772747
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "base64-4096",
     "operation": "read-utf8",
     "direct": {
-      "median_us": 5.87,
-      "min_us": 5.838,
-      "max_us": 6.124,
+      "median_us": 7.469,
+      "min_us": 7.316,
+      "max_us": 7.508,
       "bytes": 4120.0
     },
     "indirect": {
-      "median_us": 11.666,
-      "min_us": 11.311,
-      "max_us": 12.316,
-      "bytes": 15104.0
+      "median_us": 14.522,
+      "min_us": 14.399,
+      "max_us": 17.015,
+      "bytes": 15176.0
     },
-    "ratio": 0.5031716098062746
+    "ratio": 0.5143230959922875
   },
   {
-    "route": "generated",
+    "route": "ordinary",
     "case": "output-string",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.16,
-      "min_us": 0.157,
-      "max_us": 0.161,
+      "median_us": 0.117,
+      "min_us": 0.105,
+      "max_us": 0.127,
       "bytes": 352.0
+    },
+    "indirect": {
+      "median_us": 0.152,
+      "min_us": 0.151,
+      "max_us": 0.167,
+      "bytes": 384.0
+    },
+    "ratio": 0.7697368421052633
+  },
+  {
+    "route": "ordinary",
+    "case": "output-string",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.096,
+      "min_us": 0.094,
+      "max_us": 0.098,
+      "bytes": 208.0
+    },
+    "indirect": {
+      "median_us": 0.157,
+      "min_us": 0.156,
+      "max_us": 0.185,
+      "bytes": 240.0
+    },
+    "ratio": 0.6114649681528662
+  },
+  {
+    "route": "ordinary",
+    "case": "output-string",
+    "operation": "read-utf16",
+    "direct": {
+      "median_us": 0.073,
+      "min_us": 0.073,
+      "max_us": 0.074,
+      "bytes": 72.0
+    },
+    "indirect": {
+      "median_us": 0.131,
+      "min_us": 0.13,
+      "max_us": 0.147,
+      "bytes": 176.0
+    },
+    "ratio": 0.5572519083969465
+  },
+  {
+    "route": "ordinary",
+    "case": "output-string",
+    "operation": "read-utf8",
+    "direct": {
+      "median_us": 0.086,
+      "min_us": 0.086,
+      "max_us": 0.102,
+      "bytes": 72.0
+    },
+    "indirect": {
+      "median_us": 0.14,
+      "min_us": 0.139,
+      "max_us": 0.17,
+      "bytes": 176.0
+    },
+    "ratio": 0.6142857142857142
+  },
+  {
+    "route": "ordinary",
+    "case": "output-string-unicode",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.084,
+      "min_us": 0.084,
+      "max_us": 0.085,
+      "bytes": 328.0
+    },
+    "indirect": {
+      "median_us": 0.168,
+      "min_us": 0.153,
+      "max_us": 0.184,
+      "bytes": 360.0
+    },
+    "ratio": 0.5
+  },
+  {
+    "route": "ordinary",
+    "case": "output-string-unicode",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.078,
+      "min_us": 0.077,
+      "max_us": 0.104,
+      "bytes": 192.0
+    },
+    "indirect": {
+      "median_us": 0.164,
+      "min_us": 0.162,
+      "max_us": 0.186,
+      "bytes": 224.0
+    },
+    "ratio": 0.47560975609756095
+  },
+  {
+    "route": "ordinary",
+    "case": "output-string-unicode",
+    "operation": "read-utf16",
+    "direct": {
+      "median_us": 0.185,
+      "min_us": 0.174,
+      "max_us": 0.188,
+      "bytes": 208.0
+    },
+    "indirect": {
+      "median_us": 0.225,
+      "min_us": 0.222,
+      "max_us": 0.244,
+      "bytes": 336.0
+    },
+    "ratio": 0.8222222222222222
+  },
+  {
+    "route": "ordinary",
+    "case": "output-string-unicode",
+    "operation": "read-utf8",
+    "direct": {
+      "median_us": 0.163,
+      "min_us": 0.161,
+      "max_us": 0.537,
+      "bytes": 208.0
+    },
+    "indirect": {
+      "median_us": 0.233,
+      "min_us": 0.227,
+      "max_us": 0.276,
+      "bytes": 336.0
+    },
+    "ratio": 0.6995708154506438
+  },
+  {
+    "route": "ordinary",
+    "case": "output-model",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.422,
+      "min_us": 0.396,
+      "max_us": 0.457,
+      "bytes": 1288.0
+    },
+    "indirect": {
+      "median_us": 2.66,
+      "min_us": 2.608,
+      "max_us": 5.109,
+      "bytes": 3240.0
+    },
+    "ratio": 0.15864661654135337
+  },
+  {
+    "route": "ordinary",
+    "case": "output-model",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.334,
+      "min_us": 0.323,
+      "max_us": 0.356,
+      "bytes": 688.0
+    },
+    "indirect": {
+      "median_us": 3.012,
+      "min_us": 2.948,
+      "max_us": 7.275,
+      "bytes": 2640.0
+    },
+    "ratio": 0.1108897742363878
+  },
+  {
+    "route": "ordinary",
+    "case": "output-model",
+    "operation": "read-utf16",
+    "direct": {
+      "median_us": 1.356,
+      "min_us": 1.35,
+      "max_us": 1.382,
+      "bytes": 304.0
+    },
+    "indirect": {
+      "median_us": 5.297,
+      "min_us": 5.232,
+      "max_us": 5.339,
+      "bytes": 3928.0
+    },
+    "ratio": 0.25599395884462905
+  },
+  {
+    "route": "ordinary",
+    "case": "output-model",
+    "operation": "read-utf8",
+    "direct": {
+      "median_us": 1.388,
+      "min_us": 1.371,
+      "max_us": 1.423,
+      "bytes": 304.0
+    },
+    "indirect": {
+      "median_us": 4.44,
+      "min_us": 4.383,
+      "max_us": 4.492,
+      "bytes": 3928.0
+    },
+    "ratio": 0.3126126126126126
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-0",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.237,
+      "min_us": 0.228,
+      "max_us": 0.315,
+      "bytes": 304.0
+    },
+    "indirect": {
+      "median_us": 0.306,
+      "min_us": 0.279,
+      "max_us": 0.365,
+      "bytes": 344.0
+    },
+    "ratio": 0.7745098039215687
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-0",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.153,
+      "min_us": 0.152,
+      "max_us": 0.225,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.228,
+      "min_us": 0.2,
+      "max_us": 0.279,
+      "bytes": 224.0
+    },
+    "ratio": 0.6710526315789473
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-1",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.272,
+      "min_us": 0.245,
+      "max_us": 0.297,
+      "bytes": 304.0
+    },
+    "indirect": {
+      "median_us": 0.322,
+      "min_us": 0.317,
+      "max_us": 0.335,
+      "bytes": 344.0
+    },
+    "ratio": 0.84472049689441
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-1",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.166,
+      "min_us": 0.162,
+      "max_us": 0.173,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.262,
+      "min_us": 0.256,
+      "max_us": 0.302,
+      "bytes": 224.0
+    },
+    "ratio": 0.633587786259542
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-2",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.249,
+      "min_us": 0.08,
+      "max_us": 0.259,
+      "bytes": 320.0
+    },
+    "indirect": {
+      "median_us": 0.35,
+      "min_us": 0.15,
+      "max_us": 0.363,
+      "bytes": 360.0
+    },
+    "ratio": 0.7114285714285715
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-2",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.174,
+      "min_us": 0.072,
+      "max_us": 0.19,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.336,
+      "min_us": 0.161,
+      "max_us": 1.319,
+      "bytes": 224.0
+    },
+    "ratio": 0.5178571428571428
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-3",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.086,
+      "min_us": 0.081,
+      "max_us": 0.094,
+      "bytes": 328.0
+    },
+    "indirect": {
+      "median_us": 0.159,
+      "min_us": 0.159,
+      "max_us": 0.162,
+      "bytes": 368.0
+    },
+    "ratio": 0.5408805031446541
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-3",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.067,
+      "min_us": 0.066,
+      "max_us": 0.081,
+      "bytes": 192.0
+    },
+    "indirect": {
+      "median_us": 0.18,
+      "min_us": 0.177,
+      "max_us": 0.225,
+      "bytes": 232.0
+    },
+    "ratio": 0.37222222222222223
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-4",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.093,
+      "min_us": 0.087,
+      "max_us": 0.115,
+      "bytes": 344.0
+    },
+    "indirect": {
+      "median_us": 0.219,
+      "min_us": 0.207,
+      "max_us": 0.226,
+      "bytes": 384.0
+    },
+    "ratio": 0.4246575342465753
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-4",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.077,
+      "min_us": 0.075,
+      "max_us": 0.091,
+      "bytes": 200.0
+    },
+    "indirect": {
+      "median_us": 0.232,
+      "min_us": 0.228,
+      "max_us": 0.242,
+      "bytes": 240.0
+    },
+    "ratio": 0.3318965517241379
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-5",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.106,
+      "min_us": 0.103,
+      "max_us": 0.109,
+      "bytes": 368.0
+    },
+    "indirect": {
+      "median_us": 0.24,
+      "min_us": 0.236,
+      "max_us": 0.276,
+      "bytes": 408.0
+    },
+    "ratio": 0.44166666666666665
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-5",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.093,
+      "min_us": 0.092,
+      "max_us": 0.101,
+      "bytes": 208.0
+    },
+    "indirect": {
+      "median_us": 0.252,
+      "min_us": 0.249,
+      "max_us": 1.117,
+      "bytes": 248.0
+    },
+    "ratio": 0.36904761904761907
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-6",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.085,
+      "min_us": 0.082,
+      "max_us": 0.101,
+      "bytes": 368.0
+    },
+    "indirect": {
+      "median_us": 0.204,
+      "min_us": 0.201,
+      "max_us": 0.224,
+      "bytes": 408.0
+    },
+    "ratio": 0.41666666666666674
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-6",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.075,
+      "min_us": 0.069,
+      "max_us": 0.097,
+      "bytes": 208.0
+    },
+    "indirect": {
+      "median_us": 0.2,
+      "min_us": 0.195,
+      "max_us": 0.217,
+      "bytes": 248.0
+    },
+    "ratio": 0.37499999999999994
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-7",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.107,
+      "min_us": 0.102,
+      "max_us": 0.108,
+      "bytes": 360.0
+    },
+    "indirect": {
+      "median_us": 0.244,
+      "min_us": 0.24,
+      "max_us": 0.264,
+      "bytes": 400.0
+    },
+    "ratio": 0.4385245901639344
+  },
+  {
+    "route": "generated",
+    "case": "decimal-output-7",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.094,
+      "min_us": 0.092,
+      "max_us": 0.106,
+      "bytes": 208.0
+    },
+    "indirect": {
+      "median_us": 0.282,
+      "min_us": 0.266,
+      "max_us": 0.296,
+      "bytes": 248.0
+    },
+    "ratio": 0.33333333333333337
+  },
+  {
+    "route": "generated",
+    "case": "output-byte",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.069,
+      "min_us": 0.066,
+      "max_us": 0.108,
+      "bytes": 312.0
+    },
+    "indirect": {
+      "median_us": 0.134,
+      "min_us": 0.13,
+      "max_us": 0.245,
+      "bytes": 352.0
+    },
+    "ratio": 0.5149253731343284
+  },
+  {
+    "route": "generated",
+    "case": "output-byte",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.056,
+      "min_us": 0.055,
+      "max_us": 0.35,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.153,
+      "min_us": 0.143,
+      "max_us": 0.239,
+      "bytes": 224.0
+    },
+    "ratio": 0.36601307189542487
+  },
+  {
+    "route": "generated",
+    "case": "output-sbyte",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.071,
+      "min_us": 0.066,
+      "max_us": 0.109,
+      "bytes": 312.0
+    },
+    "indirect": {
+      "median_us": 0.149,
+      "min_us": 0.135,
+      "max_us": 0.183,
+      "bytes": 352.0
+    },
+    "ratio": 0.47651006711409394
+  },
+  {
+    "route": "generated",
+    "case": "output-sbyte",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.058,
+      "min_us": 0.055,
+      "max_us": 0.095,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.148,
+      "min_us": 0.145,
+      "max_us": 0.21,
+      "bytes": 224.0
+    },
+    "ratio": 0.39189189189189194
+  },
+  {
+    "route": "generated",
+    "case": "output-int16",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.072,
+      "min_us": 0.068,
+      "max_us": 0.129,
+      "bytes": 320.0
+    },
+    "indirect": {
+      "median_us": 0.144,
+      "min_us": 0.143,
+      "max_us": 0.205,
+      "bytes": 360.0
+    },
+    "ratio": 0.5
+  },
+  {
+    "route": "generated",
+    "case": "output-int16",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.057,
+      "min_us": 0.055,
+      "max_us": 0.097,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.156,
+      "min_us": 0.15,
+      "max_us": 0.189,
+      "bytes": 224.0
+    },
+    "ratio": 0.3653846153846154
+  },
+  {
+    "route": "generated",
+    "case": "output-uint16",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.067,
+      "min_us": 0.066,
+      "max_us": 0.13,
+      "bytes": 312.0
+    },
+    "indirect": {
+      "median_us": 0.14,
+      "min_us": 0.139,
+      "max_us": 0.309,
+      "bytes": 352.0
+    },
+    "ratio": 0.47857142857142854
+  },
+  {
+    "route": "generated",
+    "case": "output-uint16",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.055,
+      "min_us": 0.054,
+      "max_us": 0.1,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.142,
+      "min_us": 0.141,
+      "max_us": 0.184,
+      "bytes": 224.0
+    },
+    "ratio": 0.38732394366197187
+  },
+  {
+    "route": "generated",
+    "case": "output-int32",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.07,
+      "min_us": 0.068,
+      "max_us": 0.112,
+      "bytes": 328.0
+    },
+    "indirect": {
+      "median_us": 0.176,
+      "min_us": 0.166,
+      "max_us": 0.209,
+      "bytes": 368.0
+    },
+    "ratio": 0.39772727272727276
+  },
+  {
+    "route": "generated",
+    "case": "output-int32",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.058,
+      "min_us": 0.057,
+      "max_us": 0.097,
+      "bytes": 192.0
+    },
+    "indirect": {
+      "median_us": 0.186,
+      "min_us": 0.185,
+      "max_us": 0.287,
+      "bytes": 232.0
+    },
+    "ratio": 0.3118279569892473
+  },
+  {
+    "route": "generated",
+    "case": "output-uint32",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.07,
+      "min_us": 0.069,
+      "max_us": 0.106,
+      "bytes": 328.0
+    },
+    "indirect": {
+      "median_us": 0.16,
+      "min_us": 0.158,
+      "max_us": 0.204,
+      "bytes": 368.0
+    },
+    "ratio": 0.43750000000000006
+  },
+  {
+    "route": "generated",
+    "case": "output-uint32",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.058,
+      "min_us": 0.055,
+      "max_us": 0.126,
+      "bytes": 192.0
+    },
+    "indirect": {
+      "median_us": 0.181,
+      "min_us": 0.177,
+      "max_us": 0.23,
+      "bytes": 232.0
+    },
+    "ratio": 0.32044198895027626
+  },
+  {
+    "route": "generated",
+    "case": "output-int64",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.085,
+      "min_us": 0.084,
+      "max_us": 0.125,
+      "bytes": 344.0
+    },
+    "indirect": {
+      "median_us": 0.208,
+      "min_us": 0.206,
+      "max_us": 0.267,
+      "bytes": 384.0
+    },
+    "ratio": 0.4086538461538462
+  },
+  {
+    "route": "generated",
+    "case": "output-int64",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.073,
+      "min_us": 0.072,
+      "max_us": 0.208,
+      "bytes": 200.0
+    },
+    "indirect": {
+      "median_us": 0.224,
+      "min_us": 0.218,
+      "max_us": 0.257,
+      "bytes": 240.0
+    },
+    "ratio": 0.3258928571428571
+  },
+  {
+    "route": "generated",
+    "case": "output-uint64",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.084,
+      "min_us": 0.082,
+      "max_us": 0.121,
+      "bytes": 344.0
+    },
+    "indirect": {
+      "median_us": 0.207,
+      "min_us": 0.204,
+      "max_us": 0.251,
+      "bytes": 384.0
+    },
+    "ratio": 0.4057971014492754
+  },
+  {
+    "route": "generated",
+    "case": "output-uint64",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.07,
+      "min_us": 0.069,
+      "max_us": 0.113,
+      "bytes": 200.0
+    },
+    "indirect": {
+      "median_us": 0.229,
+      "min_us": 0.227,
+      "max_us": 0.265,
+      "bytes": 240.0
+    },
+    "ratio": 0.3056768558951965
+  },
+  {
+    "route": "generated",
+    "case": "output-intptr",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.07,
+      "min_us": 0.069,
+      "max_us": 0.111,
+      "bytes": 328.0
+    },
+    "indirect": {
+      "median_us": 0.158,
+      "min_us": 0.156,
+      "max_us": 0.22,
+      "bytes": 368.0
+    },
+    "ratio": 0.44303797468354433
+  },
+  {
+    "route": "generated",
+    "case": "output-intptr",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.06,
+      "min_us": 0.06,
+      "max_us": 0.106,
+      "bytes": 192.0
+    },
+    "indirect": {
+      "median_us": 0.176,
+      "min_us": 0.169,
+      "max_us": 0.219,
+      "bytes": 232.0
+    },
+    "ratio": 0.34090909090909094
+  },
+  {
+    "route": "generated",
+    "case": "output-uintptr",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.076,
+      "min_us": 0.075,
+      "max_us": 0.114,
+      "bytes": 328.0
+    },
+    "indirect": {
+      "median_us": 0.164,
+      "min_us": 0.162,
+      "max_us": 0.365,
+      "bytes": 368.0
+    },
+    "ratio": 0.46341463414634143
+  },
+  {
+    "route": "generated",
+    "case": "output-uintptr",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.061,
+      "min_us": 0.06,
+      "max_us": 0.118,
+      "bytes": 192.0
+    },
+    "indirect": {
+      "median_us": 0.177,
+      "min_us": 0.171,
+      "max_us": 0.216,
+      "bytes": 232.0
+    },
+    "ratio": 0.3446327683615819
+  },
+  {
+    "route": "generated",
+    "case": "output-single",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.088,
+      "min_us": 0.086,
+      "max_us": 0.131,
+      "bytes": 312.0
+    },
+    "indirect": {
+      "median_us": 0.149,
+      "min_us": 0.146,
+      "max_us": 0.222,
+      "bytes": 352.0
+    },
+    "ratio": 0.5906040268456376
+  },
+  {
+    "route": "generated",
+    "case": "output-single",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.075,
+      "min_us": 0.074,
+      "max_us": 0.117,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.166,
+      "min_us": 0.165,
+      "max_us": 0.205,
+      "bytes": 224.0
+    },
+    "ratio": 0.4518072289156626
+  },
+  {
+    "route": "generated",
+    "case": "output-double",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.089,
+      "min_us": 0.086,
+      "max_us": 0.127,
+      "bytes": 312.0
+    },
+    "indirect": {
+      "median_us": 0.151,
+      "min_us": 0.143,
+      "max_us": 0.194,
+      "bytes": 352.0
+    },
+    "ratio": 0.5894039735099338
+  },
+  {
+    "route": "generated",
+    "case": "output-double",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.075,
+      "min_us": 0.074,
+      "max_us": 0.125,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.149,
+      "min_us": 0.148,
+      "max_us": 0.204,
+      "bytes": 224.0
+    },
+    "ratio": 0.5033557046979866
+  },
+  {
+    "route": "generated",
+    "case": "output-single-general",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.202,
+      "min_us": 0.198,
+      "max_us": 0.383,
+      "bytes": 328.0
+    },
+    "indirect": null,
+    "ratio": null
+  },
+  {
+    "route": "generated",
+    "case": "output-single-general",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.204,
+      "min_us": 0.192,
+      "max_us": 0.21,
+      "bytes": 192.0
+    },
+    "indirect": null,
+    "ratio": null
+  },
+  {
+    "route": "generated",
+    "case": "output-double-general",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.208,
+      "min_us": 0.203,
+      "max_us": 0.234,
+      "bytes": 352.0
+    },
+    "indirect": null,
+    "ratio": null
+  },
+  {
+    "route": "generated",
+    "case": "output-double-general",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.193,
+      "min_us": 0.193,
+      "max_us": 0.202,
+      "bytes": 200.0
+    },
+    "indirect": null,
+    "ratio": null
+  },
+  {
+    "route": "generated",
+    "case": "output-half",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.206,
+      "min_us": 0.192,
+      "max_us": 0.232,
+      "bytes": 312.0
+    },
+    "indirect": null,
+    "ratio": null
+  },
+  {
+    "route": "generated",
+    "case": "output-half",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.187,
+      "min_us": 0.18,
+      "max_us": 0.227,
+      "bytes": 184.0
+    },
+    "indirect": null,
+    "ratio": null
+  },
+  {
+    "route": "generated",
+    "case": "output-char",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.07,
+      "min_us": 0.068,
+      "max_us": 0.109,
+      "bytes": 312.0
+    },
+    "indirect": null,
+    "ratio": null
+  },
+  {
+    "route": "generated",
+    "case": "output-char",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.055,
+      "min_us": 0.053,
+      "max_us": 0.095,
+      "bytes": 184.0
+    },
+    "indirect": null,
+    "ratio": null
+  },
+  {
+    "route": "generated",
+    "case": "output-bigint-inline",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.095,
+      "min_us": 0.094,
+      "max_us": 0.152,
+      "bytes": 344.0
+    },
+    "indirect": {
+      "median_us": 0.334,
+      "min_us": 0.312,
+      "max_us": 0.513,
+      "bytes": 560.0
+    },
+    "ratio": 0.28443113772455086
+  },
+  {
+    "route": "generated",
+    "case": "output-bigint-inline",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.086,
+      "min_us": 0.085,
+      "max_us": 0.127,
+      "bytes": 216.0
+    },
+    "indirect": {
+      "median_us": 0.351,
+      "min_us": 0.321,
+      "max_us": 0.366,
+      "bytes": 432.0
+    },
+    "ratio": 0.245014245014245
+  },
+  {
+    "route": "generated",
+    "case": "output-bigint-wide",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.3,
+      "min_us": 0.297,
+      "max_us": 0.31,
+      "bytes": 432.0
+    },
+    "indirect": null,
+    "ratio": null
+  },
+  {
+    "route": "generated",
+    "case": "output-bigint-wide",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.291,
+      "min_us": 0.29,
+      "max_us": 0.302,
+      "bytes": 272.0
+    },
+    "indirect": null,
+    "ratio": null
+  },
+  {
+    "route": "generated",
+    "case": "output-boolean",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.065,
+      "min_us": 0.062,
+      "max_us": 0.103,
+      "bytes": 312.0
+    },
+    "indirect": {
+      "median_us": 0.091,
+      "min_us": 0.086,
+      "max_us": 0.154,
+      "bytes": 336.0
+    },
+    "ratio": 0.7142857142857143
+  },
+  {
+    "route": "generated",
+    "case": "output-boolean",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.052,
+      "min_us": 0.05,
+      "max_us": 0.092,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.084,
+      "min_us": 0.081,
+      "max_us": 0.124,
+      "bytes": 208.0
+    },
+    "ratio": 0.619047619047619
+  },
+  {
+    "route": "generated",
+    "case": "guid",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.108,
+      "min_us": 0.107,
+      "max_us": 0.153,
+      "bytes": 384.0
+    },
+    "indirect": {
+      "median_us": 0.152,
+      "min_us": 0.148,
+      "max_us": 0.195,
+      "bytes": 512.0
+    },
+    "ratio": 0.7105263157894737
+  },
+  {
+    "route": "generated",
+    "case": "guid",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.096,
+      "min_us": 0.095,
+      "max_us": 0.256,
+      "bytes": 216.0
+    },
+    "indirect": {
+      "median_us": 0.157,
+      "min_us": 0.155,
+      "max_us": 0.244,
+      "bytes": 344.0
+    },
+    "ratio": 0.6114649681528662
+  },
+  {
+    "route": "generated",
+    "case": "guid",
+    "operation": "read-utf16",
+    "direct": {
+      "median_us": 0.057,
+      "min_us": 0.054,
+      "max_us": 0.1,
+      "bytes": 0.0
+    },
+    "indirect": {
+      "median_us": 0.172,
+      "min_us": 0.171,
+      "max_us": 0.212,
+      "bytes": 200.0
+    },
+    "ratio": 0.33139534883720934
+  },
+  {
+    "route": "generated",
+    "case": "guid",
+    "operation": "read-utf8",
+    "direct": {
+      "median_us": 0.055,
+      "min_us": 0.053,
+      "max_us": 0.106,
+      "bytes": 0.0
+    },
+    "indirect": {
+      "median_us": 0.181,
+      "min_us": 0.178,
+      "max_us": 0.235,
+      "bytes": 200.0
+    },
+    "ratio": 0.30386740331491713
+  },
+  {
+    "route": "generated",
+    "case": "base64-0",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.069,
+      "min_us": 0.068,
+      "max_us": 0.134,
+      "bytes": 312.0
+    },
+    "indirect": {
+      "median_us": 0.104,
+      "min_us": 0.102,
+      "max_us": 0.151,
+      "bytes": 344.0
+    },
+    "ratio": 0.6634615384615385
+  },
+  {
+    "route": "generated",
+    "case": "base64-0",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.058,
+      "min_us": 0.058,
+      "max_us": 0.1,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.091,
+      "min_us": 0.09,
+      "max_us": 0.135,
+      "bytes": 216.0
+    },
+    "ratio": 0.6373626373626374
+  },
+  {
+    "route": "generated",
+    "case": "base64-0",
+    "operation": "read-utf16",
+    "direct": {
+      "median_us": 0.041,
+      "min_us": 0.041,
+      "max_us": 0.076,
+      "bytes": 0.0
+    },
+    "indirect": {
+      "median_us": 0.131,
+      "min_us": 0.123,
+      "max_us": 0.163,
+      "bytes": 128.0
+    },
+    "ratio": 0.31297709923664124
+  },
+  {
+    "route": "generated",
+    "case": "base64-0",
+    "operation": "read-utf8",
+    "direct": {
+      "median_us": 0.041,
+      "min_us": 0.04,
+      "max_us": 0.077,
+      "bytes": 0.0
+    },
+    "indirect": {
+      "median_us": 0.106,
+      "min_us": 0.105,
+      "max_us": 0.142,
+      "bytes": 128.0
+    },
+    "ratio": 0.3867924528301887
+  },
+  {
+    "route": "generated",
+    "case": "base64-3",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.079,
+      "min_us": 0.077,
+      "max_us": 0.103,
+      "bytes": 320.0
     },
     "indirect": {
       "median_us": 0.136,
       "min_us": 0.135,
-      "max_us": 0.273,
+      "max_us": 0.139,
       "bytes": 384.0
     },
-    "ratio": 1.1764705882352942
+    "ratio": 0.5808823529411764
+  },
+  {
+    "route": "generated",
+    "case": "base64-3",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.063,
+      "min_us": 0.062,
+      "max_us": 0.065,
+      "bytes": 184.0
+    },
+    "indirect": {
+      "median_us": 0.146,
+      "min_us": 0.141,
+      "max_us": 0.309,
+      "bytes": 248.0
+    },
+    "ratio": 0.4315068493150685
+  },
+  {
+    "route": "generated",
+    "case": "base64-3",
+    "operation": "read-utf16",
+    "direct": {
+      "median_us": 0.052,
+      "min_us": 0.051,
+      "max_us": 0.079,
+      "bytes": 32.0
+    },
+    "indirect": {
+      "median_us": 0.145,
+      "min_us": 0.143,
+      "max_us": 0.172,
+      "bytes": 168.0
+    },
+    "ratio": 0.3586206896551724
+  },
+  {
+    "route": "generated",
+    "case": "base64-3",
+    "operation": "read-utf8",
+    "direct": {
+      "median_us": 0.053,
+      "min_us": 0.053,
+      "max_us": 0.06,
+      "bytes": 32.0
+    },
+    "indirect": {
+      "median_us": 0.146,
+      "min_us": 0.145,
+      "max_us": 0.161,
+      "bytes": 168.0
+    },
+    "ratio": 0.363013698630137
+  },
+  {
+    "route": "generated",
+    "case": "base64-64",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.108,
+      "min_us": 0.102,
+      "max_us": 0.15,
+      "bytes": 488.0
+    },
+    "indirect": {
+      "median_us": 0.227,
+      "min_us": 0.217,
+      "max_us": 0.253,
+      "bytes": 720.0
+    },
+    "ratio": 0.47577092511013214
+  },
+  {
+    "route": "generated",
+    "case": "base64-64",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 0.082,
+      "min_us": 0.081,
+      "max_us": 0.087,
+      "bytes": 272.0
+    },
+    "indirect": {
+      "median_us": 0.241,
+      "min_us": 0.24,
+      "max_us": 0.254,
+      "bytes": 504.0
+    },
+    "ratio": 0.34024896265560167
+  },
+  {
+    "route": "generated",
+    "case": "base64-64",
+    "operation": "read-utf16",
+    "direct": {
+      "median_us": 0.179,
+      "min_us": 0.172,
+      "max_us": 0.182,
+      "bytes": 88.0
+    },
+    "indirect": {
+      "median_us": 0.392,
+      "min_us": 0.383,
+      "max_us": 0.419,
+      "bytes": 392.0
+    },
+    "ratio": 0.45663265306122447
+  },
+  {
+    "route": "generated",
+    "case": "base64-64",
+    "operation": "read-utf8",
+    "direct": {
+      "median_us": 0.139,
+      "min_us": 0.139,
+      "max_us": 0.141,
+      "bytes": 88.0
+    },
+    "indirect": {
+      "median_us": 0.402,
+      "min_us": 0.39,
+      "max_us": 0.463,
+      "bytes": 392.0
+    },
+    "ratio": 0.345771144278607
+  },
+  {
+    "route": "generated",
+    "case": "base64-4096",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 2.771,
+      "min_us": 2.217,
+      "max_us": 3.146,
+      "bytes": 27368.0
+    },
+    "indirect": {
+      "median_us": 4.83,
+      "min_us": 4.208,
+      "max_us": 5.151,
+      "bytes": 38632.0
+    },
+    "ratio": 0.5737060041407868
+  },
+  {
+    "route": "generated",
+    "case": "base64-4096",
+    "operation": "write-utf8",
+    "direct": {
+      "median_us": 2.256,
+      "min_us": 2.09,
+      "max_us": 2.327,
+      "bytes": 13712.0
+    },
+    "indirect": {
+      "median_us": 4.369,
+      "min_us": 4.168,
+      "max_us": 4.404,
+      "bytes": 24848.0
+    },
+    "ratio": 0.5163653009842069
+  },
+  {
+    "route": "generated",
+    "case": "base64-4096",
+    "operation": "read-utf16",
+    "direct": {
+      "median_us": 9.177,
+      "min_us": 9.122,
+      "max_us": 9.398,
+      "bytes": 4120.0
+    },
+    "indirect": {
+      "median_us": 14.3,
+      "min_us": 14.11,
+      "max_us": 14.547,
+      "bytes": 15176.0
+    },
+    "ratio": 0.6417482517482517
+  },
+  {
+    "route": "generated",
+    "case": "base64-4096",
+    "operation": "read-utf8",
+    "direct": {
+      "median_us": 7.333,
+      "min_us": 7.242,
+      "max_us": 7.611,
+      "bytes": 4120.0
+    },
+    "indirect": {
+      "median_us": 14.526,
+      "min_us": 14.192,
+      "max_us": 16.915,
+      "bytes": 15176.0
+    },
+    "ratio": 0.5048189453393914
+  },
+  {
+    "route": "generated",
+    "case": "output-string",
+    "operation": "write-utf16",
+    "direct": {
+      "median_us": 0.101,
+      "min_us": 0.099,
+      "max_us": 0.127,
+      "bytes": 352.0
+    },
+    "indirect": {
+      "median_us": 0.138,
+      "min_us": 0.134,
+      "max_us": 0.151,
+      "bytes": 384.0
+    },
+    "ratio": 0.7318840579710145
   },
   {
     "route": "generated",
     "case": "output-string",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.155,
-      "min_us": 0.152,
-      "max_us": 0.165,
+      "median_us": 0.095,
+      "min_us": 0.093,
+      "max_us": 0.096,
       "bytes": 208.0
     },
     "indirect": {
-      "median_us": 0.134,
-      "min_us": 0.127,
-      "max_us": 0.136,
+      "median_us": 0.15,
+      "min_us": 0.146,
+      "max_us": 0.152,
       "bytes": 240.0
     },
-    "ratio": 1.1567164179104477
+    "ratio": 0.6333333333333334
   },
   {
     "route": "generated",
     "case": "output-string",
     "operation": "read-utf16",
     "direct": {
-      "median_us": 0.055,
-      "min_us": 0.054,
-      "max_us": 0.069,
+      "median_us": 0.074,
+      "min_us": 0.073,
+      "max_us": 0.091,
       "bytes": 72.0
     },
     "indirect": {
-      "median_us": 0.076,
-      "min_us": 0.073,
-      "max_us": 0.077,
-      "bytes": 104.0
+      "median_us": 0.131,
+      "min_us": 0.13,
+      "max_us": 0.166,
+      "bytes": 176.0
     },
-    "ratio": 0.7236842105263158
+    "ratio": 0.564885496183206
   },
   {
     "route": "generated",
     "case": "output-string",
     "operation": "read-utf8",
     "direct": {
-      "median_us": 0.067,
-      "min_us": 0.066,
-      "max_us": 0.068,
+      "median_us": 0.089,
+      "min_us": 0.088,
+      "max_us": 0.089,
       "bytes": 72.0
     },
     "indirect": {
-      "median_us": 0.09,
-      "min_us": 0.088,
-      "max_us": 0.09,
-      "bytes": 104.0
+      "median_us": 0.138,
+      "min_us": 0.138,
+      "max_us": 0.139,
+      "bytes": 176.0
     },
-    "ratio": 0.7444444444444445
+    "ratio": 0.6449275362318839
   },
   {
     "route": "generated",
     "case": "output-string-unicode",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.145,
-      "min_us": 0.14,
-      "max_us": 0.156,
+      "median_us": 0.083,
+      "min_us": 0.082,
+      "max_us": 0.092,
       "bytes": 328.0
     },
     "indirect": {
-      "median_us": 0.166,
-      "min_us": 0.16,
-      "max_us": 0.169,
+      "median_us": 0.144,
+      "min_us": 0.142,
+      "max_us": 0.159,
       "bytes": 360.0
     },
-    "ratio": 0.8734939759036143
+    "ratio": 0.576388888888889
   },
   {
     "route": "generated",
     "case": "output-string-unicode",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.066,
-      "min_us": 0.065,
-      "max_us": 0.069,
+      "median_us": 0.077,
+      "min_us": 0.075,
+      "max_us": 0.09,
       "bytes": 192.0
     },
     "indirect": {
       "median_us": 0.155,
-      "min_us": 0.152,
+      "min_us": 0.154,
       "max_us": 0.159,
       "bytes": 224.0
     },
-    "ratio": 0.42580645161290326
+    "ratio": 0.4967741935483871
   },
   {
     "route": "generated",
     "case": "output-string-unicode",
     "operation": "read-utf16",
     "direct": {
-      "median_us": 0.089,
-      "min_us": 0.087,
-      "max_us": 0.099,
-      "bytes": 136.0
+      "median_us": 0.153,
+      "min_us": 0.152,
+      "max_us": 0.298,
+      "bytes": 208.0
     },
     "indirect": {
-      "median_us": 0.125,
-      "min_us": 0.123,
-      "max_us": 0.134,
-      "bytes": 168.0
+      "median_us": 0.218,
+      "min_us": 0.218,
+      "max_us": 0.235,
+      "bytes": 336.0
     },
-    "ratio": 0.712
+    "ratio": 0.7018348623853211
   },
   {
     "route": "generated",
     "case": "output-string-unicode",
     "operation": "read-utf8",
     "direct": {
-      "median_us": 0.099,
-      "min_us": 0.095,
-      "max_us": 0.214,
-      "bytes": 136.0
+      "median_us": 0.152,
+      "min_us": 0.151,
+      "max_us": 0.153,
+      "bytes": 208.0
     },
     "indirect": {
-      "median_us": 0.127,
-      "min_us": 0.12,
-      "max_us": 0.133,
-      "bytes": 168.0
+      "median_us": 0.216,
+      "min_us": 0.214,
+      "max_us": 0.221,
+      "bytes": 336.0
     },
-    "ratio": 0.7795275590551182
+    "ratio": 0.7037037037037037
   },
   {
     "route": "generated",
     "case": "output-model",
     "operation": "write-utf16",
     "direct": {
-      "median_us": 0.609,
-      "min_us": 0.602,
-      "max_us": 0.654,
+      "median_us": 0.395,
+      "min_us": 0.386,
+      "max_us": 0.582,
       "bytes": 1288.0
     },
     "indirect": {
-      "median_us": 2.804,
-      "min_us": 2.614,
-      "max_us": 2.83,
+      "median_us": 2.662,
+      "min_us": 2.641,
+      "max_us": 2.686,
       "bytes": 3240.0
     },
-    "ratio": 0.21718972895863053
+    "ratio": 0.14838467317806162
   },
   {
     "route": "generated",
     "case": "output-model",
     "operation": "write-utf8",
     "direct": {
-      "median_us": 0.491,
-      "min_us": 0.486,
-      "max_us": 0.734,
+      "median_us": 0.333,
+      "min_us": 0.327,
+      "max_us": 0.359,
       "bytes": 688.0
     },
     "indirect": {
-      "median_us": 2.841,
-      "min_us": 2.771,
-      "max_us": 2.958,
+      "median_us": 2.984,
+      "min_us": 2.915,
+      "max_us": 3.343,
       "bytes": 2640.0
     },
-    "ratio": 0.1728264695529743
+    "ratio": 0.11159517426273459
   },
   {
     "route": "generated",
     "case": "output-model",
     "operation": "read-utf16",
     "direct": {
-      "median_us": 1.326,
-      "min_us": 1.294,
-      "max_us": 1.332,
+      "median_us": 1.292,
+      "min_us": 1.283,
+      "max_us": 1.336,
       "bytes": 304.0
     },
     "indirect": {
-      "median_us": 3.882,
-      "min_us": 3.844,
-      "max_us": 4.052,
-      "bytes": 2920.0
+      "median_us": 5.126,
+      "min_us": 5.124,
+      "max_us": 5.35,
+      "bytes": 3928.0
     },
-    "ratio": 0.34157650695517777
+    "ratio": 0.2520483808037456
   },
   {
     "route": "generated",
     "case": "output-model",
     "operation": "read-utf8",
     "direct": {
-      "median_us": 1.349,
-      "min_us": 1.316,
-      "max_us": 1.521,
+      "median_us": 1.356,
+      "min_us": 1.342,
+      "max_us": 1.386,
       "bytes": 304.0
     },
     "indirect": {
-      "median_us": 3.409,
-      "min_us": 3.346,
-      "max_us": 3.592,
-      "bytes": 2920.0
+      "median_us": 4.478,
+      "min_us": 4.419,
+      "max_us": 4.581,
+      "bytes": 3928.0
     },
-    "ratio": 0.39571721912584334
+    "ratio": 0.3028137561411345
   }
 ]

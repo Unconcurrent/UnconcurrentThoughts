@@ -95,7 +95,7 @@ internal static partial class TypedJsonComparison
     {
         var tree=JsonValue.Serialize(value);
         Span<char> destination=Span<char>.Empty;
-        var count=JsonValue.WriteJson(tree,ref destination);
+        var count=JsonValue.WriteJson(ref tree,ref destination);
         return new string(destination[..count]);
     }
 
@@ -103,7 +103,7 @@ internal static partial class TypedJsonComparison
     {
         var tree=JsonValue.Serialize(value);
         Span<byte> destination=Span<byte>.Empty;
-        var count=JsonValue.WriteJson(tree,ref destination);
+        var count=JsonValue.WriteJson(ref tree,ref destination);
         return destination[..count].ToArray();
     }
 
@@ -117,11 +117,12 @@ internal static partial class TypedJsonComparison
         Func<string> treeChars=()=>TreeText(value);
         Func<byte[]> treeBytes=()=>TreeBytes(value);
         checkChars(directChars());checkBytes(directBytes());
-        var treeMatches=true;
+        var treeMatches=true; var treeReason="tree-precision-or-range-does-not-match";
         try { treeMatches=treeChars()==text && treeBytes().AsSpan().SequenceEqual(input); }
         catch (OverflowException) { treeMatches=false; }
+        catch (InvalidCastException) { treeMatches=false; treeReason="tree-serialize-raises-InvalidCastException"; }
         Console.WriteLine($"OUTPUT_CASE name={name} chars={text.Length} indirect-wire-match={treeMatches}");
-        if(!treeMatches) Console.WriteLine($"OMITTED case={name} engine=indirect reason=tree-precision-or-range-does-not-match");
+        if(!treeMatches) Console.WriteLine($"OMITTED case={name} engine=indirect reason={treeReason}");
         Func<T> readChars=()=>JsonValue.ParseInto<T>(text.AsSpan());
         Func<T> readBytes=()=>JsonValue.ParseInto<T>(input.AsSpan());
         Func<T> treeReadChars=()=>JsonValue.Parse(text.AsSpan()).ToObject<T>();

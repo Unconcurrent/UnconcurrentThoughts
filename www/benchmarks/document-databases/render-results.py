@@ -3,7 +3,8 @@ from pathlib import Path
 import argparse
 from report_reduction import main_medians,file_medians,public_block,best_variant
 parser=argparse.ArgumentParser()
-parser.add_argument('--candidate-solo',type=Path,help='SoloDB 1.4 main-run prefix; writes only the new comparison outputs')
+parser.add_argument('--release',type=Path,help='Prefix of the SoloDB 1.4 release comparison runs; writes only its reports and article include')
+parser.add_argument('--environment',type=Path,help='Measured environment facts for the release comparison')
 parser.add_argument('--runs',type=Path,help='Prefix used in /tmp, for example /tmp/document')
 parser.add_argument('--file-runs',type=Path,help='Prefix of file-only forward/reverse runs, for example /tmp/document-files')
 parser.add_argument('--output',type=Path,default=None)
@@ -14,9 +15,9 @@ published=root/'published-reports'
 engines=['solo','lite','mongo'];data={}
 
 
-if args.candidate_solo:
- from render_candidate import render_candidate
- render_candidate(root,args.candidate_solo,args.file_runs,args.output)
+if args.release:
+ from render_release import render_release
+ render_release(root,args.release,args.file_runs,args.environment,args.output)
  raise SystemExit(0)
 
 evidence.mkdir(exist_ok=True)

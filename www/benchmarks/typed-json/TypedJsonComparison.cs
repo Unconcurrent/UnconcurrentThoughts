@@ -69,7 +69,6 @@ internal static partial class TypedJsonComparison
         if (generated) {
             var clock = Stopwatch.StartNew();
             SoloDBAOT.Register();
-            JsonComparisonFixture.Register();
             Console.WriteLine($"SETUP generated-registration-ms={clock.Elapsed.TotalMilliseconds:F3}");
         }
         if(byteOutputsOnly) { ByteOutputs(measure); return; }
@@ -253,8 +252,8 @@ internal static partial class TypedJsonComparison
         clock.Stop();allocated=GC.GetAllocatedBytesForCurrentThread()-allocated;sink+=count;verify(last);
         Console.WriteLine(FormattableString.Invariant($"SAMPLE case={name} engine={engine} operation={operation} sample={sample} iterations={iterations} us={clock.Elapsed.TotalMilliseconds*1000/iterations:F3} bytes={(double)allocated/iterations:F1}"));
     }
-    private static string SoloText<T>(T value) { Span<char> span=Span<char>.Empty;var count=JsonValue.WriteJson(value,ref span);return new string(span[..count]); }
-    private static byte[] SoloBytes<T>(T value) { Span<byte> span=Span<byte>.Empty;var count=JsonValue.WriteJson(value,ref span);return span[..count].ToArray(); }
+    private static string SoloText<T>(T value) { Span<char> span=Span<char>.Empty;var count=JsonValue.WriteJson(ref value,ref span);return new string(span[..count]); }
+    private static byte[] SoloBytes<T>(T value) { Span<byte> span=Span<byte>.Empty;var count=JsonValue.WriteJson(ref value,ref span);return span[..count].ToArray(); }
     private static byte[] StjWriter<T>(T value,JsonTypeInfo<T> type)
     {
         var output=new ArrayBufferWriter<byte>();
