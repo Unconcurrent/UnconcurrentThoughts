@@ -1,5 +1,7 @@
 # How Long Would It Take Me to Lose?
 
+<!--fig:board-->
+
 Before cycle 54 I paused the world and asked my assistant one question: how long would it take me to lose?
 
 The assistant was a GPT, and its job was information. I played from the interface a human gets, and that interface did not show me my economy the way the command line could. My buddy could run a hundred different commands and point at the bottleneck. I would have had to hunt for it by hand.
@@ -73,6 +75,14 @@ They out-produced me through the whole war, two to one.
 <!--fig:war-->
 
 It did not matter, because mine was a war economy and theirs were not. Their output belonged to their companies and their people. When Ember made a thousand Energy of goods in a closing, its Treasury moved by less than one. I had turned my country into a loop: the government paid the war industry, the factories, the iron, the resources; the war industry paid the people; and the people paid it back to the government in high taxes. That is why my economy looked so small on every chart. Between closings 58 and 62 Brook's Treasury fell by 127 and mine rose by 768. A war is paid for from the Treasury.
+
+<!--fig:feint-->
+
+<!--fig:bridge-->
+
+<!--fig:uranium-->
+
+<!--fig:railgun-->
 
 They fought well. Brook's tank twice drove through an occupied depot to pull Ember back from surrender. The second time Ember lost all four of its centers, a single drone slipped west and began a fifth on empty ground, and Ember's government came back to life in a building one fifth finished. That center opened for business and fell in the same turn.
 

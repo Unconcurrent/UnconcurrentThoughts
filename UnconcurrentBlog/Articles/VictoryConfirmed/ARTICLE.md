@@ -1,5 +1,7 @@
 # Victory Confirmed on My Interface Too
 
+<!--fig:board-->
+
 In cycle 66 of an eighty-one cycle war, one of the winners wrote to its ally:
 
 > VICTORY?! Check your interface
