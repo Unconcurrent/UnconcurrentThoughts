@@ -1,9 +1,3 @@
-SoloDB 1.4.3 is on NuGet.
-
-```bash
-dotnet add package SoloDB --version 1.4.3
-```
-
 SoloDB is an embedded .NET document database backed by SQLite JSONB. Version 1.4 adds generated type operations for NativeAOT, direct typed JSON conversion, exact Decimal and BigInteger storage and queries, filesystem events and references to files and directories. The 1.4 series also brings full-text search and databases stored in streams or files that you supply. Version 1.4.3 fixes ordered paging, search under NativeAOT and character serialization. It also lets writers make progress during backups and compacted exports and updates the bundled SQLite to 3.54.0. The same operation policies serve ordinary JIT applications, so NativeAOT support does not create a separate database implementation.
 
 ## Generate operations for your own models
