@@ -21,7 +21,7 @@
 
 Milliseconds; lower is faster. The fastest column is bold.
 
-† The ordinary call supplied the result. Other cells use the retained or hinted alternative. Each API has six samples, three per block; the lower of the two medians is shown. The reports keep both APIs and both blocks.
+Each cell is the faster of the ordinary and the compiled call, as a median of six samples; † marks the ordinary call.
 
 ### Writes and file transfers
 
@@ -51,8 +51,6 @@ Milliseconds; lower is faster. The fastest column is bold.
 
 Milliseconds; lower is faster. The fastest column is bold.
 
-Both rows keep their named APIs, and each read returns the same checked 1 KiB.
-
 ### Separate preparation observations
 
 <div style="overflow-x: auto;">
@@ -66,7 +64,7 @@ Both rows keep their named APIs, and each read returns the same checked 1 KiB.
 
 Milliseconds; lower is faster. The fastest column is bold.
 
-Two observations each, one per block. Preparation is different client work: SoloDB translates retained queries, LiteDB constructs native builders and MongoDB constructs client definitions.
+Preparation is different work in each engine: SoloDB translates the queries, LiteDB and MongoDB only build client objects.
 
 ### Separate file-edit workloads
 
@@ -83,7 +81,7 @@ Two observations each, one per block. Preparation is different client work: Solo
 
 Milliseconds; lower is faster. The fastest column is bold.
 
-Each sample starts from the same verified 6.25 MiB file. SoloDB writes at the offset and resizes in place; LiteDB and MongoDB read, modify and replace the whole file. The resulting bytes are equal; atomicity and sparse storage are not.
+Each sample starts from the same 6.25 MiB file. SoloDB writes at the offset and resizes in place; LiteDB and MongoDB read, change and replace the whole file.
 
 ### Direct typed JSON and the tree route
 
@@ -102,4 +100,4 @@ Each sample starts from the same verified 6.25 MiB file. SoloDB writes at the of
 
 </div>
 
-A 225-character model, one case from the full report. Each cell is the median of five rotated 1,000-operation batches after 64 warm-ups. Bytes are managed allocations per call on the measuring thread.
+A 225-character model. Each time is the median of five batches of 1,000 operations; bytes are managed allocations per call.

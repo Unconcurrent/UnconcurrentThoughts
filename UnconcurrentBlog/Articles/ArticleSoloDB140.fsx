@@ -32,8 +32,8 @@ let internal get() = {
     Id = "SoloDB140"
     Date = DateTimeOffset(2026, 12, 16, 0, 0, 0, TimeSpan.Zero)
     Tags = ["SoloDB"; "Release"; "NativeAOT"; "JSON"; "Search"; "FileSystem"]
-    Title = "SoloDB 1.4.3: NativeAOT, direct JSON, search and filesystem integration"
+    Title = "SoloDB 1.4: Moving the Runtime to the Build"
     Authors = [Authors.Unconcurrent]
-    Description = "SoloDB 1.4.3 brings generated type operations for NativeAOT, direct JSON, exact numbers, full-text search, supplied storage and filesystem references, measured against SoloDB 1.3, LiteDB and MongoDB."
+    Description = "SoloDB 1.4 runs under NativeAOT by learning your models at build time, and that knowledge brings direct JSON and exact numbers, with search, nested databases, file references and much faster paging beside them."
     Body = body
 }
