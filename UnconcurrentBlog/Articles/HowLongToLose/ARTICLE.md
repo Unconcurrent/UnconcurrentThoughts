@@ -66,7 +66,7 @@ The reply was longer than mine.
 
 Then I absorbed its country.
 
-## The nine closings
+## The war
 
 So, cycle 54. I struck first and by surprise, toward the center, with my assistant beside me reading the economy off the command line. My side by then was one human, one swallowed Qwen and one GPT with the numbers, against two GPTs.
 
