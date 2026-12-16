@@ -1,6 +1,10 @@
-SoloDB 1.4 is being prepared. The published package is still 1.3.0; the examples below describe the upcoming version and should be used with that version once it is released. This article is a development preview; it does not announce a published package.
+SoloDB 1.4 is on NuGet. The current release is 1.4.2.
 
-SoloDB is an embedded .NET document database backed by SQLite JSONB. The upcoming version adds generated type operations for NativeAOT, direct typed JSON conversion, exact Decimal and BigInteger storage and queries, filesystem events and references to files and directories. The same operation policies serve ordinary JIT applications, so NativeAOT support does not create a separate database implementation.
+```bash
+dotnet add package SoloDB
+```
+
+SoloDB is an embedded .NET document database backed by SQLite JSONB. Version 1.4 adds generated type operations for NativeAOT, direct typed JSON conversion, exact Decimal and BigInteger storage and queries, filesystem events and references to files and directories. 1.4.2 adds full-text search and databases stored in streams or files that you supply. The same operation policies serve ordinary JIT applications, so NativeAOT support does not create a separate database implementation.
 
 ## Generate operations for your own models
 
@@ -30,13 +34,15 @@ internal static class Program
 }
 ```
 
-The typed collection use supplies an inferred root. An explicit model attribute can select a root when needed. Each project registers its own operations, including libraries used by an application. Successful repeated registration is a no-op. Keep package build assets and generated runtime helpers; compiler tooling is not copied into application output.
+The generator discovers `Person` from the typed collection use. A model chosen only at runtime needs `[SoloDBAOT]` on its declaration; `SOLO003` warnings point at those calls. Each project registers its own operations, so a library can expose an initialization method that calls its own registration. Successful repeated registration is a no-op. Wrap the call in `#if !DEBUG` to keep generation out of Debug builds, which then use runtime discovery. The generated helper assembly ships beside the application; the compiler tooling is needed only during the build.
 
-Ordinary JIT applications may also register generated operations, or discover supported operations lazily when generation is inactive. Generated member, constructor and codec operations share policies with runtime discovery. Registration does not pregenerate SQL: LINQ still passes through the common translator and query planner. The existing Compile API, released in 1.3, retains query translation while binding live invocation values. Keep its collection alive and recompile after changing the model, indexes or statistics you want it to use.
+Registration does not pregenerate SQL: LINQ still passes through the common translator and query planner. The Compile API, released in 1.3, retains query translation while binding live invocation values. Keep its collection alive and recompile after changing the model or indexes, or to use refreshed statistics.
+
+For NativeAOT, put `PublishAot` on the executable project and publish for the target platform.
 
 ## F# queries under NativeAOT
 
-F# ordinary lambda-to-LINQ conversion can fail inside FSharp.Core under NativeAOT, before SoloDB receives the expression. The upcoming CompileQuotation captures the whole query before that conversion, with ordinary marker-free lambdas:
+F# ordinary lambda-to-LINQ conversion can fail inside FSharp.Core under NativeAOT, before SoloDB receives the expression. CompileQuotation captures the whole query before that conversion, with ordinary marker-free lambdas:
 
 ```fsharp
 namespace Example
@@ -58,15 +64,13 @@ module Program =
         let people = db.GetCollection<Person>()
         people.Insert(Person(Name = "Ada")) |> ignore
         let count = people.CompileQuotation(fun query -> Queryable.Count(query))
-        printfn "%d" (count.Invoke())
+        System.Console.WriteLine(count.Invoke())
         0
 ```
 
-Keep nested Where, OrderBy and Select lambdas inside the outer CompileQuotation lambda. Existing Compile remains usable on JIT, and already constructed LINQ expressions retain their API. Put PublishAot on the consuming executable project.
+Keep nested Where, OrderBy and Select lambdas inside the outer CompileQuotation lambda. The example prints with Console.WriteLine because formatted printfn needs generic code that NativeAOT does not produce. Sequence, ordered, scalar and client-result forms take up to three invocation arguments. Existing Compile remains usable on JIT, and already constructed LINQ expressions retain their API.
 
-Some F# union libraries require a metadata flag correction for native quotation reconstruction. The package prepares private native compiler-input copies automatically for affected unsigned libraries; original DLLs, model signatures and bodies remain unchanged. FSharp.Core is not patched. An affected signed library stops with SOLO005, while unrelated signed libraries remain supported.
-
-Historical compatibility checks now use the exact deployed library versions and original application types to create old stores, then verify fresh copies with 1.4. The original upgrade and business assertions pass in ordinary managed, supplied-operation and selected linux-x64 NativeAOT delivery, including values, files, queries, rollback and reopen. Package-only checks also verify migration and reopen of an older database. Trim and AOT analysis warnings remain documented. These results cover the exercised contracts and platform. The current implementation passes a complete managed regression run of 8,032 tests with no failures or skips. Publication remains a separate release decision.
+Some F# union libraries need a metadata correction before NativeAOT can rebuild their quotations. The package prepares affected unsigned libraries automatically without changing the original model libraries. If a signed library needs that preparation, publishing stops with SOLO005; other signed libraries remain supported.
 
 ## Direct JSON, with explicit ownership
 
@@ -77,13 +81,14 @@ using System;
 using SoloDatabase.JsonSerializator;
 
 Span<byte> output = Span<byte>.Empty;
-int written = JsonValue.WriteJson(new[] { 1, 2, 3 }, ref output);
+int[] source = { 1, 2, 3 };
+int written = JsonValue.WriteJson(ref source, ref output);
 ReadOnlySpan<byte> json = output.Slice(0, written);
 int[] values = JsonValue.ParseInto<int[]>(json);
 Console.WriteLine(values.Length);
 ```
 
-The returned count identifies the written prefix of the final span. Default growth allocates managed arrays; custom growth and release callbacks retain their documented ownership obligations. Explicit Parse and Serialize tree APIs remain useful. Typed JSON operations stay fixed after their first initialization.
+Writers take the value by `ref`, class references included, and write from the location you supply. The returned count identifies the written prefix of the final span. Default growth allocates managed arrays; custom growth and release callbacks retain their documented ownership obligations. List overloads append to an existing `IList<byte>` or `IList<char>` and return the added count. Explicit Parse and Serialize tree APIs remain useful.
 
 Forward object readers convert recognized properties in input order. Each duplicate converts, so an invalid earlier occurrence fails even if a later value would be valid. Setters can run before a later malformed value or trailing input fails. Immutable constructors run after the object ends. Exceptional late runtime-type selection may replay conversion without undoing earlier effects. Tree conversion, optional wrappers, unions and directional collections retain their distinct policies.
 
@@ -97,7 +102,14 @@ Typed documents store Decimal and BigInteger values as canonical comparable stri
 
 Decimal and BigInteger queries retain exact coefficients and exponents until an operation or conversion applies its requested rounding and range rules. BigInteger values avoid a Decimal range ceiling. Decimal results retain the native Decimal domain; exact intermediates do not make every result representable. The public DecimalMath class supplies decimal square-root, logarithmic, trigonometric and related operations without first converting the operands to Double.
 
-When an existing typed collection needs numerical migration, opening it converts its declared Decimal and BigInteger values, including nested fields and collection elements, in a transaction before returning the collection. Unrelated content remains intact. A migration failure rolls back the changes and fails collection initialization. After successful migration, stored numerical readers use the canonical representation rather than retrying legacy formats during queries.
+A database written by 1.3 opens with its schema changes applied automatically. Its Decimal and BigInteger fields still hold JSON numbers, and converting them is one explicit call per affected collection before those fields are read:
+
+```csharp
+using var db = new SoloDB("app.db");
+db.MigrateDecimal<Invoice>("invoices");
+```
+
+Despite its name, MigrateDecimal covers BigInteger as well. It checks the first stored value of each declared numerical field and converts the model's numerical fields in one transaction, or in a savepoint when called inside one. A failure leaves the original values unchanged, and a missing collection raises KeyNotFoundException. After conversion, stored numerical reads use the canonical representation rather than retrying legacy formats during queries.
 
 ## Filesystem changes and protected references
 
@@ -109,22 +121,66 @@ Documents can now hold FileRef, DirectoryRef and their Many forms. References re
 
 New document-reference edges must leave affected persisted paths acyclic and at most ten hops long; existing deep or cyclic reference graphs remain readable and repairable by removal. Nontransactional saves are last-writer-wins, and failed saves require reloading before retry where documented. Explicit membership patches retain their meanings; they are not automatic merging of arbitrary read/modify/write intentions.
 
+## Full-text search in 1.4.2
+
+Declare the stored string fields to search, with a weight for each. SoloDB builds the index from existing documents and maintains it in the same transaction as every insert, update and delete:
+
+```csharp
+var articles = db.GetCollection<Article>("articles");
+articles.EnsureSearchIndex("text", 1, builder => {
+    builder.Field(article => article.Title, 4.0, "title")
+           .Field(article => article.Body, 1.0, "body");
+});
+
+var matches = articles.SearchIn("text", SearchQuery.TypeAhead("sqlite pag"))
+    .Where(hit => hit.Item.Tenant == 3)
+    .Take(10)
+    .Select(hit => new {
+        hit.Item.Id,
+        hit.Score,
+        Preview = hit.Snippet(article => article.Body, "[", "]", 24)
+    })
+    .ToArray();
+```
+
+Search runs on SQLite FTS5 and composes with ordinary LINQ filters, paging, set operations and Compile. Hits carry the original document and a score taken from SQLite's BM25 rank; Text and Snippet belong inside the database projection. Literal modes escape their input, while Fts5Syntax accepts SQLite's own query grammar. Changing a declaration needs a larger version number, and the replacement is built and backfilled before the old index is retired, in one transaction. Search in 1.4.2 runs in JIT applications; in a NativeAOT executable SearchIn raises NotSupportedException, because it builds its default rank ordering with a runtime-generic Queryable.OrderBy call that has no native code.
+
+## Databases in supplied storage
+
+SqliteStorage lets an ordinary SoloDB keep its bytes in streams or in your own implementation of five positional file operations. Collections, transactions, search and borrowed connections use the normal APIs. One use is a database kept inside another database's filesystem:
+
+```csharp
+using var tenant = new SoloDB("tenant.db");
+using var main = tenant.FileSystem.OpenOrCreateAt("/articles.main");
+using var log = tenant.FileSystem.OpenOrCreateAt("/articles.wal");
+using var storage = SqliteStorage.Wal(main, log, leaveOpen: true,
+    coordination: SqliteStorageCoordination.SingleProcessInMemory);
+using var child = new SoloDB(storage);
+child.GetCollection<Article>().Insert(new Article { Title = "First title" });
+```
+
+The parent's file streams write only the affected chunks; the child is not copied or reopened per update. Writable storage requires an explicit coordination choice. SingleProcessInMemory covers one process sharing the same supplied object, File coordination covers separate participants on one host, and the coordination interface is public. Keep the main image and its journal or log together across reopenings. For an ordinary database file, `new SoloDB("app.db")` remains the way to open it.
+
 ## Performance with the requested work intact
 
-The measurements below describe an earlier development build. Later runtime and generation changes have separate correctness validation; these samples do not measure the current implementation or establish equivalent performance.
+The database comparison repeats the original 200,000-event workload with the published packages from NuGet: SoloDB 1.4.2 and 1.3.0, LiteDB 5.0.21, and MongoDB Community 8.3.11 through driver 3.11.2. All four columns were measured in one session on 16 December 2026, on an AMD Ryzen 9 5950X with 16 cores, under WSL2 with Ubuntu 24.04 and .NET 9.0.23, with every database, journal and MongoDB data file on tmpfs. Ordinary and retained calls return the same 100 complete models in the same timestamp order, and every field is checked. Counts are exact and fresh, point reads use the same existing IDs, and grouping checks complete keys and totals.
 
-The database comparison repeats the original 200,000-event workload with the private 1.4 candidate package. Both ordinary and retained calls return the same 100 complete models in the same timestamp order; every field is checked. Counts are exact and fresh, point reads use the same existing IDs, and grouping checks complete keys and totals. The source, measurement policy and raw reports are linked below.
+Each engine ran two blocks of three samples per operation, the second block in reverse engine order. Each query cell shows the lower of the ordinary and retained medians; the reports keep both populations. Insertions have six samples. Index construction and preparation have two observations.
 
-The 1.4 column has two blocks of three samples per operation. Each displayed query selects the lower pooled median of its ordinary and retained APIs; the reports keep both populations and identify the selected API. Insertions have six samples. Index construction and preparation have two separate observations. The 1.3, LiteDB and MongoDB columns retain their original measurements; they were not rerun alongside this candidate. The current database process uses .NET 9.0.20 and sixteen logical CPUs, while the historical reports record .NET 9.0.19 and four. These are descriptive observations with different environments, not a controlled whole-engine ranking.
+Against 1.3.0, the release reads files twice as fast, uploads them almost five times as fast and edits them in place 1.6 to 3.8 times as fast. The 1,000 point lookups and the indexed tag count take about a third less time. Counts, grouping, insertion and the complex update stay within a few percent of 1.3.0. Building the common indexes takes 18% longer, and preparing the seven retained read shapes 56% longer.
 
-The separate typed JSON pair compares direct typed operations with SoloDB's explicit JsonValue tree path. UTF-8 and UTF-16 writes publish owning outputs; reads check complete values. Ordinary discovery and generated registration run separately on .NET 10.0.12, using the net6.0 library target and disabled tiered compilation only in those two processes. This pair does not measure NativeAOT throughput, System.Text.Json or Newtonsoft.Json performance.
-
-Both routes preserve all 35 output admissions and their omissions. Across 156 matched operation cells, direct conversion is slower in eight; improvements vary by type and operation. The full report also retains sixteen direct-only cells. A small inline BigInteger matches the tree wire format, while the wide value exceeds the tree's Decimal number domain and is not an equivalent tree denominator. Maximum finite floating-point wire differences are also kept outside matched comparisons. The model below illustrates one admitted case without hiding the remaining results.
+Paged reads are slower in 1.4.2. A page attaches its 100 documents through a join that SQLite drives from the collection side, so every page reads all 200,000 rows: the first page takes 78.59 ms against 6.86 ms in 1.3.0, and ten sequential pages take 826.05 ms against 95.27 ms. 1.3.0 fetched each of the 100 documents by its primary key.
 
 <!-- comparison-results -->
 
-The separate file-edit rows compare the work needed to produce equal final bytes. SoloDB uses native offset writes and resizing; the retained competitor measurements read, modify and replace the complete file. They do not establish equal atomicity or sparse allocation. Managed allocations do not include SQLite native memory or MongoDB server memory.
+The reports also record managed client allocations; they do not include SQLite native memory or MongoDB server memory.
 
-Download the [measurement method](/benchmarks/document-databases/METHODOLOGY.md), [unchanged database runner](/benchmarks/document-databases/Program.cs), [project](/benchmarks/document-databases/DocumentDatabases.csproj), [candidate database samples](/benchmarks/document-databases/evidence/solo-1.4.json), [file-edit samples](/benchmarks/document-databases/evidence/solo-1.4-file-edits.json) and [typed JSON report](/benchmarks/typed-json/comparison.md). The [renderer](/benchmarks/document-databases/render-results.py) uses the same pooled-median and API-selection functions for the retained historical reports and this comparison. Historical articles and reports remain unchanged.
+The typed JSON pair compares direct typed operations with SoloDB's explicit JsonValue tree route in the same 1.4.2 package and environment, on .NET 10.0.16. Ordinary discovery and generated registration run in separate processes with tiered compilation disabled. UTF-8 and UTF-16 writes publish owning outputs, and reads check complete values. This pair does not measure NativeAOT throughput, System.Text.Json or Newtonsoft.Json performance.
 
-The upcoming [documentation](https://solodb.org/docs.html) supplies registration, direct JSON and filesystem recipes. The [source repository](https://github.com/Unconcurrent/SoloDB) remains the home for the library. Use the stable 1.3 package until 1.4 is published, then follow the versioned recipes for your actual deployment target.
+Both routes cover the same 35 output cases. Direct conversion is faster in all 152 matched operation cells, taking between 11% and 84% of the tree route's time. Twenty cells are direct-only: the tree's Decimal numbers cannot represent the widest floating-point, Half and BigInteger values, and JsonValue.Serialize raises InvalidCastException for a Char. The model below is one of the matched cases.
+
+<!-- typed-json-results -->
+
+Download the [measurement method](/benchmarks/document-databases/METHODOLOGY.md), [database runner](/benchmarks/document-databases/Program.cs), [project](/benchmarks/document-databases/DocumentDatabases.csproj), the samples for [SoloDB 1.4.2](/benchmarks/document-databases/release-1.4/solodb-1.4.2.json), [SoloDB 1.3.0](/benchmarks/document-databases/release-1.4/solodb-1.3.0.json), [LiteDB 5.0.21](/benchmarks/document-databases/release-1.4/litedb-5.0.21.json) and [MongoDB 8.3.11](/benchmarks/document-databases/release-1.4/mongodb-8.3.11.json), and the [typed JSON report](/benchmarks/typed-json/comparison.md) with its [runner](/benchmarks/typed-json/TypedJsonComparison.cs). The [renderer](/benchmarks/document-databases/render-results.py) uses the same pooled-median and API-selection functions for the historical reports and this comparison.
+
+The [changelog](https://github.com/Unconcurrent/SoloDB/blob/master/CHANGELOG.md) lists the 1.4.2 changes with examples, and the [documentation](https://solodb.org/docs.html) supplies registration, direct JSON, search, storage and filesystem recipes. The [source repository](https://github.com/Unconcurrent/SoloDB) remains the home for the library.
