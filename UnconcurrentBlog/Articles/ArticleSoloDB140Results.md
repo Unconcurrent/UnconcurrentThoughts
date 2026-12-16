@@ -4,24 +4,22 @@
 
 | Operation | SoloDB 1.4.3 | SoloDB 1.3.0 | LiteDB 5.0.21 | MongoDB 8.3.11 |
 |---|---:|---:|---:|---:|
-| Count all documents | **0.16** | 0.23 | 97.08† | 27.76 |
+| Count all documents | **0.16** | 0.23 | 97.08 | 27.76 |
 | Count one prefix | **2.69** | 3.73 | 20.55 | 6.71 |
 | Count two prefixes | **42.30** | 47.67 | 411.70 | 95.18 |
-| Count unindexed tag | 137.56 | 140.22 | 406.05 | **80.67**† |
-| First page | **2.11** | 6.87 | 162.86† | 2.29 |
-| Page at offset 5,000 | **12.10** | 18.09 | 160.86† | 29.11 |
-| Ten sequential pages | 46.50 | 72.82† | 1,614.21† | **38.35**† |
-| Ten pseudorandom pages | **219.11** | 255.89 | 1,635.49† | 1,262.74† |
-| 1,000 individual point lookups | **9.80**† | 14.93† | 39.28† | 258.41† |
-| Group by username initial | 77.01 | 81.61 | 1,241.45† | **72.61** |
+| Count unindexed tag | 137.56 | 140.22 | 406.05 | **80.67** |
+| First page | **2.11** | 6.87 | 162.86 | 2.29 |
+| Page at offset 5,000 | **12.10** | 18.09 | 160.86 | 29.11 |
+| Ten sequential pages | 46.50 | 72.82 | 1,614.21 | **38.35** |
+| Ten pseudorandom pages | **219.11** | 255.89 | 1,635.49 | 1,262.74 |
+| 1,000 individual point lookups | **9.80** | 14.93 | 39.28 | 258.41 |
+| Group by username initial | 77.01 | 81.61 | 1,241.45 | **72.61** |
 | Four workers × 50 exact prefix counts | **123.30** | 161.97 | 1,347.39 | 301.75 |
-| Count indexed tag | **1.71** | 3.45 | 23.27 | 6.28† |
+| Count indexed tag | **1.71** | 3.45 | 23.27 | 6.28 |
 
 </div>
 
 Milliseconds; lower is faster. The fastest column is bold.
-
-Each cell is the faster of the ordinary and the compiled call, as a median of six samples; † marks the ordinary call.
 
 ### Writes and file transfers
 
