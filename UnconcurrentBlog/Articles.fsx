@@ -20,7 +20,7 @@
 #load "Articles/ArticleSoloDB100.fsx"
 #endif
 
-let internal allArticles = [
+let private articles = [
     ArticleHowLongToLose.get()
     ArticleVictoryConfirmed.get()
     ArticleRepairDrone.get()
@@ -36,6 +36,8 @@ let internal allArticles = [
     ArticleSoloDBvsLiteDB.get()
     ArticleTypeProvider.get()
 ]
+
+let internal allArticles = articles |> List.sortByDescending (fun article -> article.Date)
 
 let internal staticFiles = [
     yield! ArticleCommonUnderground.staticFiles
