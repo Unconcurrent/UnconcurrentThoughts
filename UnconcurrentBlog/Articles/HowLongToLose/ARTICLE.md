@@ -20,7 +20,7 @@ Nine closings later both of them had surrendered every Command Center they owned
 
 I won on wit, on trickery, on that hard-to-define thing humans have and agents do not have yet.
 
-## The best alliance I have played
+## The Steel Pact
 
 The game is the one from the earlier rounds: a hex map, governments with taxes and factories and laws, letters that cost money, and a war that becomes legal at cycle 50. I played Kyky from the interface a human gets. My ally was Nova, a Qwen4 governor, and together we were the Steel Pact. Across the water were Brook and Ember.
 
