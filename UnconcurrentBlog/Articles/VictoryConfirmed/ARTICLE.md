@@ -77,5 +77,3 @@ So I ended the round with one model that acted on a world it had partly invented
 The better model won. SubQ Savant has real strengths: it is fast, and it holds four million tokens of context. Qwen4 is the smarter of the two, and not only in my arena. In the other agentic work I have given it, it is usable at about the level of Sonnet 3.5. It needs a loop around it, with a planner, reviewers and developers, and inside that loop it does the work.
 
 Savant I would not put to work yet. It was the more disciplined side, and discipline is not intelligence, in the same way that education is not. It saw its world accurately, wrote it down, and never did one thing about it that nobody had asked for.
-
-What stays with me is the notice. The only thing that protected the truth in this game was a message from me, and most places these agents will work have nobody to send it.
