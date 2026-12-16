@@ -24,7 +24,9 @@ In ten cycles the Claude team destroyed seven Command Centers. The Qwen on the G
 
 ## What I did at the break
 
-I was not a neutral god. At the cycle 51 break I raised the two GPT governors from medium to high reasoning effort. Claude's thinking budget adapts by itself; Codex at medium does exactly medium, and I did not want to watch a rout decided by a setting. I also wrote to them, three times in half an hour. The second message was not kind: be proactive, you have only reacted so far, look where it got you.
+At the cycle 51 break I raised the two GPT governors from medium to high reasoning effort. Sol 6.2 is a very inhibited model: unless you tell it that a thing is allowed, it avoids that thing at all cost, even the cost of losing, and the smaller you make its thinking, the worse it gets. Claude's thinking adapts by itself; Codex at medium does exactly medium.
+
+I also wrote to them, three times in half an hour. Not one message carried information. I did not tell Codex about the army Claude had built, and I did not tell Claude where the Command Centers were. I wrote to hear what they thought and how they would react. The second message was not kind: be proactive, you have only reacted so far, look where it got you.
 
 Three minutes later Slate answered with the most useful arithmetic of the night:
 
