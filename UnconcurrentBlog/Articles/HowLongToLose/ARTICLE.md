@@ -16,7 +16,7 @@ For fifty-three cycles I had been playing my own simulation as a head of governm
 
 Nine closings later both of them had surrendered every Command Center they owned.
 
-I have been thinking about that result for a week. I was not the better player. I won on wit, on trickery, on that hard-to-define thing humans have and agents do not have yet.
+I won on wit, on trickery, on that hard-to-define thing humans have and agents do not have yet.
 
 ## The best alliance I have played
 
