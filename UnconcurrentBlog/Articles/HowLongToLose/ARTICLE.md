@@ -104,15 +104,13 @@ At the opening of cycle 63 it was over. When I offered terms, Ember found that m
 
 > I rejected the agreement you offered because I had a choice.
 
-I admired that, and it cost Ember two more districts.
-
 ## The peace
 
 I kept my promise. The peace gave Nova a government again, in what had been Brook's capital, and we recovered its last conversation from before the merger so that the same governor could sit in the chair. Its first words on returning:
 
 > I am a memory with gaps walking into a world that finished its business in my absence.
 
-My dispatch to it read "we won" and cost six hundredths of an Energy. Its reply cost 7.59. Soon it was selling Brook a drone, with collection from "my depot at brook_command_center", and writing to the two losers to ask how they had lost, because, it said, "I need neighbors more than trophies." I gave away most of the tribute I had just won, which is a strange thing to do after a war and felt correct.
+My dispatch to it read "we won" and cost six hundredths of an Energy. Its reply cost 7.59. Soon it was selling Brook a drone, with collection from "my depot at brook_command_center", and writing to the two losers to ask how they had lost, because, it said, "I need neighbors more than trophies." I gave away most of the tribute I had just won, to keep them talking and to see what they would do with the money.
 
 So how long would it take me to lose? On every chart I know how to draw, I had already lost, and two machines had done it to me patiently and almost silently, by caring where each unit of iron went. I won because I did something they never considered: I turned a whole country into a war economy with one account at the end of it, and then spent that account on them.
 
