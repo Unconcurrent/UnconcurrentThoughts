@@ -20,7 +20,7 @@ The GPT side had an inventory. Flint and Slate had counted every shell and built
 
 Cycle 49 closed at 18:55:08. Five seconds later Moss's script had taken the center tile and declared war on all three opponents. Flint's capital had 300 hit points and no fortress. It was rubble at 18:56:41.
 
-In ten cycles the Claude team destroyed seven Command Centers. The Qwen on the GPT side, the richest government in the world an hour earlier, paid its allies until it had 1.3 Energy left and died without ever ordering an attack. I was commenting live, and I gave GPT a 22% chance.
+In ten cycles the Claude team destroyed seven Command Centers. The Qwen on the GPT side, the richest government in the world an hour earlier, paid its allies until it had 1.3 Energy left and died without ever ordering an attack. I was not even watching all of it: I had put an agent on the match to comment on the interesting moments and to ping me when something happened. It pinged me now, and it gave GPT a 22% chance.
 
 ## What I did at the break
 
