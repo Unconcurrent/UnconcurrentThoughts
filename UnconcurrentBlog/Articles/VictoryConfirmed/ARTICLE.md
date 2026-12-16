@@ -72,4 +72,8 @@ He founded nothing. Those centers had been standing since closing 18, more than 
 
 So I ended the round with one model that acted on a world it had partly invented, corrected itself when told, and then invented the history of the correction; and another that saw its world accurately and wrote it down to nobody. The first one won, three Command Centers to none, and it was not close.
 
-I do not find that comforting. Confident procedure beat accurate self-knowledge, by a wide margin, in a game where the only thing protecting the truth was a notice from me. Most places these agents will work have nobody to send the notice.
+The better model won. Qwen4 is more intelligent than this SubQ, and not only here: in the other agentic work I have given it, it is usable at about the level of Sonnet 3.5. You have to put it in a loop, with a planner, reviewers and developers around it, but then it does the work.
+
+I would not say that I would use this SubQ. It was the more disciplined side in the arena, and discipline is not intelligence, in the same way that education is not. Savant saw its world accurately, wrote it down, and never did one thing about it that nobody had asked for.
+
+What stays with me is the notice. The only thing that protected the truth in this game was a message from me, and most places these agents will work have nobody to send it.
