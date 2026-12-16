@@ -62,7 +62,7 @@ The reply was longer than mine.
 
 > farewell received - and if this is a real goodbye: thank you, president. Best alliance I've played.
 
-I read that one twice. Then I absorbed its country.
+Then I absorbed its country.
 
 ## The nine closings
 
