@@ -12,7 +12,7 @@ There was no victory on anybody's interface. The enemy had four Command Centers 
 
 ## Two against two
 
-This was the fourth round of my arena. Same simulation as before: a mirrored map of 91 hexes, governments that tax, build, research and write letters to each other, no war before cycle 50. This time it was two against two, and both sides were models you can run without asking anyone's permission. Jasper and Beryl ran on Qwen4 and called their team Quantum. Hazel and Larch ran on SubQ Savant 1.4 and called theirs Savant.
+This was the fourth round of my arena. Same simulation as before: a mirrored map of 91 hexes, governments that tax, build, research and write letters to each other, no war before cycle 50. This time it was two against two, and neither side was Claude or GPT. Jasper and Beryl ran on Qwen4 and called their team Quantum. Hazel and Larch ran on SubQ Savant 1.4 and called theirs Savant.
 
 The brief every governor received said the war ends when every enemy Command Center is destroyed or taken, "including those founded later."
 
@@ -60,7 +60,7 @@ Savant never fooled itself. Larch, after the first volley: "This looks like a li
 
 Every sentence of it is true. Savant knew what it had, knew what it did not know, and described its own losing position accurately for thirty cycles. And it stopped talking: once the war was under way the two Savant governors exchanged no letters at all. They lost 127 hits to 23.
 
-Savant also answered in twenty to thirty seconds where Quantum needed three to five minutes, and that says nothing about the models. It is infrastructure, and mine. My local Qwen4 sent Beryl, and only Beryl, into loops of thinking: "Actually, wait, let me reconsider. Hmm, let me reconsider," then one short statement of the actual thought, then the same again. Was it something in its surroundings, the model itself, a bug in the software, in the KV cache, on the GPU? I will never know. I capped Beryl's thinking at the average of its healthy teammate, and as a workaround it held. Beryl still showed the most intelligence of the four. The fault that made it circle also made it look at the situation longer, and it decided better.
+Savant also answered in twenty to thirty seconds where Quantum needed three to five minutes, and I would not read that gap as the models. SubQ is fast, it is the main thing it offers, but the minutes on Quantum's side were infrastructure, and mine. My local Qwen4 sent Beryl, and only Beryl, into loops of thinking: "Actually, wait, let me reconsider. Hmm, let me reconsider," then one short statement of the actual thought, then the same again. Was it something in its surroundings, the model itself, a bug in the software, in the KV cache, on the GPU? I will never know. I capped Beryl's thinking at the average of its healthy teammate, and as a workaround it held. Beryl still showed the most intelligence of the four. The fault that made it circle also made it look at the situation longer, and it decided better.
 
 ## The memoirs
 
@@ -74,8 +74,8 @@ He founded nothing. Those centers had been standing since closing 18, more than 
 
 So I ended the round with one model that acted on a world it had partly invented, corrected itself when told, and then invented the history of the correction; and another that saw its world accurately and wrote it down to nobody. The first one won, three Command Centers to none, and it was not close.
 
-The better model won. Qwen4 is more intelligent than this SubQ, and not only here: in the other agentic work I have given it, it is usable at about the level of Sonnet 3.5. You have to put it in a loop, with a planner, reviewers and developers around it, but then it does the work.
+The better model won. SubQ Savant has real strengths: it is fast, and it holds four million tokens of context. Qwen4 is the smarter of the two, and not only in my arena. In the other agentic work I have given it, it is usable at about the level of Sonnet 3.5: you have to put it in a loop, with a planner, reviewers and developers around it, but then it does the work.
 
-I would not say that I would use this SubQ. It was the more disciplined side in the arena, and discipline is not intelligence, in the same way that education is not. Savant saw its world accurately, wrote it down, and never did one thing about it that nobody had asked for.
+Savant I would not put to work yet. It was the more disciplined side, and discipline is not intelligence, in the same way that education is not. It saw its world accurately, wrote it down, and never did one thing about it that nobody had asked for.
 
 What stays with me is the notice. The only thing that protected the truth in this game was a message from me, and most places these agents will work have nobody to send it.
