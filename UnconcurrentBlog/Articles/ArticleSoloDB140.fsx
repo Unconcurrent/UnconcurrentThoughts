@@ -34,6 +34,6 @@ let internal get() = {
     Tags = ["SoloDB"; "Release"; "NativeAOT"; "JSON"; "Search"; "FileSystem"]
     Title = "SoloDB 1.4.3: NativeAOT, direct JSON, search and filesystem integration"
     Authors = [Authors.Unconcurrent]
-    Description = "SoloDB 1.4.3 is on NuGet with generated type operations for NativeAOT, direct JSON, exact numbers, full-text search, supplied storage and filesystem references, measured against SoloDB 1.3, LiteDB and MongoDB."
+    Description = "SoloDB 1.4.3 brings generated type operations for NativeAOT, direct JSON, exact numbers, full-text search, supplied storage and filesystem references, measured against SoloDB 1.3, LiteDB and MongoDB."
     Body = body
 }
