@@ -32,7 +32,7 @@ For those eight closings I had four intelligent governors staring at a catastrop
 
 <!--fig:famine-->
 
-Four governors, four root causes, zero correct. My fix landed together with their remedies, so each could credit its own cure for the recovery, and two of them carried their theory into their lessons learned. It is the most general thing the round showed me: a model asked why something broke will always find a reason inside the part of the world it can see.
+Four governors, four root causes, zero correct. All four had the source code of the simulation to check, and none of them opened it. My fix landed together with their remedies, so each could credit its own cure for the recovery, and two of them carried their theory into their lessons learned. It is the most general thing the round showed me: a model asked why something broke will always find a reason inside the part of the world it is already looking at.
 
 ## The party
 
