@@ -36,5 +36,6 @@ let internal get() = {
     Title = "SoloDB vs LiteDB vs MongoDB"
     Authors = [Authors.Unconcurrent]
     Description = "Three document databases from C#: ordinary and optimized queries, 200,000 events, native updates, file storage, and checked results."
+    CardImage = None
     Body = body
 }

@@ -19,5 +19,6 @@ let internal get() = {
     Title = "SoloDB 1.0: Production Ready"
     Authors = [Authors.Unconcurrent]
     Description = "After two years of production deployment managing a 1.5TB database, SoloDB reaches version 1.0 with the new Events API."
+    CardImage = None
     Body = body
 }

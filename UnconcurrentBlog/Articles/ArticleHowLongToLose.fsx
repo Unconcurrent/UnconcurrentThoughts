@@ -12,5 +12,6 @@ let get () = {
     Title = "How Long Would It Take Me to Lose?"
     Authors = [Authors.Unconcurrent]
     Description = "I played my own simulation against two GPT governors. They beat me at everything the game measures, and nine closings after I attacked they had surrendered every Command Center."
+    CardImage = None
     Body = illustratedEssay (Path.Combine(__SOURCE_DIRECTORY__, "HowLongToLose"))
 }

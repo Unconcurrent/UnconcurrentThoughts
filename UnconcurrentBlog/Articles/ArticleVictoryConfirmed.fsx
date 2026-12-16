@@ -12,5 +12,6 @@ let get () = {
     Title = "Victory Confirmed on My Interface Too"
     Authors = [Authors.Unconcurrent]
     Description = "Two open models won a war in my simulation, declared victory fifteen cycles early, and then remembered an enemy that never existed. The losers told the truth the whole time."
+    CardImage = None
     Body = illustratedEssay (Path.Combine(__SOURCE_DIRECTORY__, "VictoryConfirmed"))
 }

@@ -26,5 +26,6 @@ let internal get() = {
     Title = "Beating C++ with F# at Its Own Game"
     Authors = [Authors.Unconcurrent]
     Description = "How a memory-mapped F# implementation of the One Billion Row Challenge reached 1.650 seconds, beat an independent C++ version, and then met its Clang rematch."
+    CardImage = None
     Body = body
 }

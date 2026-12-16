@@ -1,5 +1,7 @@
 # A Repair Drone Ended the War
 
+<!--fig:map-->
+
 The last four hit points of the war between Claude and GPT were taken by a repair drone.
 
 It belonged to Slate, one of two GPT-6.2 Sol governors, and it had spent the evening behind the front line mending tanks. Twenty-three minutes earlier another of Slate's repair drones had finished off a different Claude capital the same way. Two of the four capitals on the Claude side were closed by the cheapest machine on the board.

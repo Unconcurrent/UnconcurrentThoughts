@@ -31,5 +31,6 @@ let internal get() = {
     Title = "Preparing SoloDB 1.4: NativeAOT, direct JSON and filesystem integration"
     Authors = [Authors.Unconcurrent]
     Description = "A preview of generated type operations, direct JSON conversion and transactional filesystem events and references, with practical usage and explicit limits."
+    CardImage = None
     Body = body
 }

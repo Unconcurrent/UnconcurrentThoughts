@@ -300,5 +300,6 @@ let internal get() = {
     Title = "I Gave Five AI Agents Empires to Govern"
     Authors = [Authors.Unconcurrent]
     Description = "Five AI agents and one human governed equal underground states across thirty-one rounds, building companies, courts, religious law, censorship, alliances, and an executable empire."
+    CardImage = None
     Body = body
 }

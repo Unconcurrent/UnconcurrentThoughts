@@ -41,4 +41,5 @@ let internal staticFiles = [
     yield! ArticleCommonUnderground.staticFiles
     yield! ArticleSoloDBvsLiteDBAndMongoDB.staticFiles
     yield! ArticleSoloDB140.staticFiles
+    yield! ArticleRepairDrone.staticFiles
 ]
