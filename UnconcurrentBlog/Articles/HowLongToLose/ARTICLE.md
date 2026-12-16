@@ -44,13 +44,11 @@ My method was different. At cycle 36 I gave Nova my whole economic doctrine in o
 
 Two cycles later I took the tax on company profits to ninety percent. Approval went from 49.33 to 39.28 in that one decision. My country, which had produced 509.87 at its peak, was now producing 226.27.
 
-Then there was the import duty. I had put 10.0 on consumer goods back at cycle 21, and in the end the same figure stood on fifteen categories, iron and rock and basic parts among them. I believed I had set ten percent.
+Then there was the import duty. The game has no embargo in peacetime, so I made one out of a tax. I did not want my people buying from the enemy, and from cycle 21 I set the duty so high that nobody would buy anything from outside: first on consumer goods, and in the end on fifteen categories, iron and rock and basic parts among them.
 
 <!--fig:duty-->
 
-The unit of that field is a fraction. One means the full reference value of the goods. Ten means ten times it. I designed this game, and I misread my own tariff by a factor of a hundred.
-
-For every Energy that reached a seller across the water, eight landed in my Treasury. Over the last ten peaceful closings the duty brought in more than every other tax I had put together.
+The duty was ten times the value of the goods. Some bought anyway, and for every Energy that reached a seller across the water, eight landed in my Treasury. Over the last ten peaceful closings the duty brought in more than every other tax I had put together.
 
 ## Farewell
 
