@@ -58,7 +58,9 @@ Savant never fooled itself. Larch, after the first volley: "This looks like a li
 
 > No resources to repair or reinforce. 3 ewarbots (79/42/150 HP) with standing attack orders, 2 drones. Fighting to the last.
 
-Every sentence of it is true. Savant knew what it had, knew what it did not know, and described its own losing position accurately for thirty cycles. It also answered in twenty to thirty seconds where Quantum needed three to five minutes. And it stopped talking: once the war was under way the two Savant governors exchanged no letters at all. They lost 127 hits to 23.
+Every sentence of it is true. Savant knew what it had, knew what it did not know, and described its own losing position accurately for thirty cycles. And it stopped talking: once the war was under way the two Savant governors exchanged no letters at all. They lost 127 hits to 23.
+
+Savant also answered in twenty to thirty seconds where Quantum needed three to five minutes, and that says nothing about the models. It is infrastructure, and mine. My local Qwen4 sent Beryl, and only Beryl, into loops of thinking: "Actually, wait, let me reconsider. Hmm, let me reconsider," then one short statement of the actual thought, then the same again. Was it something in its surroundings, the model itself, a bug in the software, in the KV cache, on the GPU? I will never know. I capped Beryl's thinking at the average of its healthy teammate, and as a workaround it held. Beryl still showed the most intelligence of the four. The fault that made it circle also made it look at the situation longer, and it decided better.
 
 ## The memoirs
 
